@@ -1,0 +1,34 @@
+# Auction Desk
+
+A mobile-friendly GitHub Pages site for your colon-separated vehicle export. Search by VIN, lot, make or model; filter and sort; inspect every supplied field and all eight valuation ranges; save a shortlist, maximum bids, outcomes, and notes in your browser; export notes as JSON.
+
+## Set the Pastebin link
+
+Edit **config.json** in this repository and put your Pastebin URL between the empty quotes for `pastebinUrl`, then commit. Example:
+
+```json
+{"title": "Auction Desk", "pastebinUrl": "https://pastebin.com/YourPasteID"}
+```
+
+Use a public or unlisted paste containing exactly the same colon-separated format as `data/inventory.txt`. Private pastes requiring sign-in are unsupported. Updating the same Pastebin URL updates the inventory on the next successful workflow run. You can also replace `data/inventory.txt` manually and leave the link blank.
+
+## Publish on GitHub
+
+1. Upload this folder's **contents** to the root of your repository, including `.github/workflows/pages.yml`.
+2. Under **Settings → Pages**, select **GitHub Actions** as the source.
+3. Under **Actions**, run **Refresh inventory and publish**, or push a commit to `main`.
+4. Visit `https://rylanjohnson0607.github.io/website_car/` after deployment succeeds.
+
+The workflow downloads the Pastebin server-side and publishes it with the site, avoiding browser CORS restrictions. It runs on pushes, manual dispatch, and a requested 15-minute schedule. GitHub can delay scheduled jobs. Refresh in the website reloads the latest **published** inventory; it does not trigger GitHub Actions. A failed download fails deployment and preserves the previously published site. Downloaded data is in the deployment artifact, not committed back to the repository. The included export is used until a link is configured.
+
+## Data and device notes
+
+- Field order: 21 vehicle fields, 12 private-party values, 12 trade-in values, then engine, transmission, style, extra info, drive, keys, and optional auction / lot. Values are low / midpoint / high for Fair, Good, Very good, Excellent, as confirmed in the C++ exporter.
+- `-1` is displayed as unavailable. Unidentified source fields are retained under their field number rather than assigned guessed meanings.
+- Notes, bids, outcomes, and favorites are local to each browser. They do not sync between phones. Export your notes before clearing browser data. The page does not support importing notes yet.
+- This is a public website: inventory in the repo or published feed is visible to visitors. No credentials are needed in config.json.
+- An already open page retains loaded cars through a connection loss. Reloading offline is not supported.
+
+## Local checks
+
+Run `node --test tests.cjs` and `python scripts/sync-feed.py`. Preview with `python -m http.server 8000` from this folder, then open `http://localhost:8000`.

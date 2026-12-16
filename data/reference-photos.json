@@ -1,10 +1,32 @@
 {
-  "checkedAt": "2026-12-16T05:17:08.098838+00:00",
+  "checkedAt": "2026-12-16T05:20:57.360956+00:00",
   "vehicles": {
     "JTEZU14R430016065": {
       "image": "https://carfax-vrs.imgix.net/2003-Toyota-4Runner-EX-Marketing-04.jpg",
       "source": "https://www.carfax.com/Research-2003-Toyota-4Runner_z14890",
       "title": "2003 Toyota 4Runner Review, Pricing, and Specs | CARFAX",
+      "alternates": [
+        {
+          "image": "https://cdn05.carsforsale.com/00b101725b2a4f083ed1e3d1dbe876a7bf/800x600/2003-toyota-4runner-sr5-sport-utility-4d.jpg",
+          "title": "2003 Toyota 4Runner For Sale In San Diego, CA - Carsforsale.com\u00ae",
+          "source": "https://www.carsforsale.com/2003-toyota-4runner-for-sale-in-san-diego-ca-C140823-L123738"
+        },
+        {
+          "image": "https://cdn05.carsforsale.com/0595a54f7c3f0763a8eae5777f9dc3bf/800x600/2003-toyota-4runner-sr5-sport-utility-4d.jpg",
+          "title": "2003 Toyota 4Runner For Sale In Dallas, TX - Carsforsale.com\u00ae",
+          "source": "https://www.carsforsale.com/2003-toyota-4runner-for-sale-in-dallas-tx-C140823-L106458"
+        },
+        {
+          "image": "https://images.dealersync.com/2738/Photos/809944/20220414193135040_DSC_0231.jpg?_=20f77a936afc40110f12a03a30ea9bc27fa64e98",
+          "title": "Sold 2003 Toyota 4Runner SR5 in Sacramento",
+          "source": "https://www.916auto.com/pre-owned-cars/detail/2003-Toyota-4Runner/809944"
+        },
+        {
+          "image": "https://media.toyota.ca/content/dam/media-toyota/toyota-models/4runner/2003-toyota-4runner/2003_Toyota_4Runner_01.jpg",
+          "title": "2003 Toyota 4Runner",
+          "source": "https://media.toyota.ca/en/albums/2003/2003-toyota-4runner.html"
+        }
+      ],
       "matchedYear": 2003,
       "matchedMake": "Toyota",
       "matchedModel": "4Runner",
@@ -12,9 +34,16 @@
       "verifiedYearModel": true
     },
     "5XYKU4A73EG468399": {
-      "image": "https://gordknight.com/img/containers/main/for-sale/sunp0426.JPG/aad7b13b2a730a987fb1fcc3f67871cc.JPG",
-      "source": "https://gordknight.com/vehicles/5327",
-      "title": "2014 Kia Sorento - Gord Knight Auto Sales & Service, Campbell River, BC",
+      "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2014KIA006a_640/2014KIA006a_640_05.png",
+      "source": "https://www.jdpower.com/cars/2014/kia/sorento/utility-4d-sx-awd-v6/exterior-photos",
+      "title": "2014 Kia Sorento Utility 4D SX AWD V6 Exterior Photos | JD Power",
+      "alternates": [
+        {
+          "image": "https://gordknight.com/img/containers/main/for-sale/sunp0426.JPG/aad7b13b2a730a987fb1fcc3f67871cc.JPG",
+          "title": "2014 Kia Sorento - Gord Knight Auto Sales & Service, Campbell River, BC",
+          "source": "https://gordknight.com/vehicles/5327"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Kia",
       "matchedModel": "Sorento",
@@ -22,9 +51,31 @@
       "verifiedYearModel": true
     },
     "JTDZN3EU3EJ002140": {
-      "image": "https://vexstockimages.fastly.carvana.io/stockimages/2014_TOYOTA_PRIUS%20V_TWO%20WAGON%204D_BLUE_stock_desktop_1920x1080.png?v=1649254933.085%3Fwidth%3D600",
-      "source": "https://www.carvana.com/vehicle/2752169",
-      "title": "2014 Toyota Prius v | Carvana",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/6ccb94b3-6b25-4ead-973c-54afcabe1a97/5c249a68-6c2f-4639-892a-0acd1ed4e0b3.png",
+      "source": "https://www.cars.com/research/toyota-prius_v-2014/trims/",
+      "title": "2014 Toyota Prius v Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/7e5c1204-c4a4-4f8c-950f-ab44eccbdceb/f806a4d1-decb-4976-b7cd-46dde26cdf51.png",
+          "title": "2014 Toyota Prius v - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/toyota-prius_v-2014/"
+        },
+        {
+          "image": "https://vexstockimages.fastly.carvana.io/stockimages/2014_TOYOTA_PRIUS%20V_TWO%20WAGON%204D_BLUE_stock_desktop_1920x1080.png?v=1649254933.085%3Fwidth%3D600",
+          "title": "2014 Toyota Prius v | Carvana",
+          "source": "https://www.carvana.com/vehicle/2752169"
+        },
+        {
+          "image": "https://www.autodetective.com/uploads/photos/toyota/prius%20v/2014/299362.jpg",
+          "title": "2014 Toyota Prius V Specs, Prices, VINs & Recalls - AutoDetective",
+          "source": "https://www.autodetective.com/directory/2014/toyota/prius-v/"
+        },
+        {
+          "image": "https://cdn05.carsforsale.com/00d19d7d0f72b5d9273ec1d36ffb30b9f3/00d19d7d0f72b5d9273ec1d36ffb30b9f3.jpg?format=&height=960&sig=4825a79758abb280&width=1280",
+          "title": "2014 Toyota Prius v for sale in Everett, WA - Spencers Auto Sales",
+          "source": "https://www.spencersautosale.com/Inventory/Details/682caa60-125c-4a5b-9a77-7fcefac7d202"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Toyota",
       "matchedModel": "Prius V",
@@ -35,6 +86,13 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/5003d37f-14e0-4893-9977-03bd3dd61ca1/a6c13a69-9b3f-43cf-bfcf-57d5d5f6aa26.png",
       "source": "https://www.cars.com/research/nissan-pathfinder-2005/",
       "title": "2005 Nissan Pathfinder - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://crdms.images.consumerreports.org/c_lfill%2Cw_768%2Cq_auto%2Cf_auto/prod/cars/chrome-historical/white/USB50NIS072B0112",
+          "title": "Photos & Video: 2005 Nissan Pathfinder Photos & Video - Consumer Reports",
+          "source": "https://www.consumerreports.org/cars/nissan/pathfinder/2005/photos-and-video/"
+        }
+      ],
       "matchedYear": 2005,
       "matchedMake": "Nissan",
       "matchedModel": "Pathfinder",
@@ -45,6 +103,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/cad6ee08-5c1b-4ff3-97fe-b87d4db2faf9/329966a1-cdbe-4135-a997-a6814835ba73.png",
       "source": "https://www.cars.com/research/honda-cr_v-2005/",
       "title": "2005 Honda CR-V - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/e8ad127f-f47f-4d5b-87b1-764365d6a288/d315b50b-9c8d-4974-8101-66bea70d373e.png",
+          "title": "2005 Honda CR-V - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/honda-cr_v-2005/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/e8ad127f-f47f-4d5b-87b1-764365d6a288/0ffcc90f-3b48-496b-9dac-783c75284a69.png",
+          "title": "2005 Honda CR-V - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/honda-cr_v-2005/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/e8ad127f-f47f-4d5b-87b1-764365d6a288/7409de32-95ad-41ca-9198-8d5f1ea19d27.png",
+          "title": "2005 Honda CR-V - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/honda-cr_v-2005/"
+        },
+        {
+          "image": "https://carfax-vrs.imgix.net/2005-Honda-CR-V-EX-Marketing-04.jpg",
+          "title": "2005 Honda CR-V Review, Pricing, and Specs | CARFAX",
+          "source": "https://www.carfax.com/Research-2005-Honda-CR-V_z422"
+        }
+      ],
       "matchedYear": 2005,
       "matchedMake": "Honda",
       "matchedModel": "CR-V",
@@ -52,9 +132,31 @@
       "verifiedYearModel": true
     },
     "1C4PJLCB6EW126703": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9320/2014-Jeep-Cherokee-front_9320_032_1815x861_PSC_cropped.png?downsize=750%3A%2A",
-      "source": "https://www.kbb.com/jeep/cherokee/2014/",
-      "title": "2014 Jeep Cherokee Price, Value, Depreciation & Reviews | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3e466e8b-7aed-4c63-a94a-98f8bf8c2a51/fc224dc3-f929-475f-a8e5-38cb48363300.png",
+      "source": "https://www.cars.com/research/jeep-cherokee-2014/specs/",
+      "title": "2014 Jeep Cherokee Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/2c61f4ad-9429-41c0-813c-5bed516eacda/3af87676-c459-49c5-a519-31fc7ceaf388.png",
+          "title": "2014 Jeep Cherokee - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/jeep-cherokee-2014/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9320/2014-Jeep-Cherokee-front_9320_032_1815x861_PSC_cropped.png?downsize=750%3A%2A",
+          "title": "2014 Jeep Cherokee Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/cherokee/2014/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9434/2014-Jeep-Cherokee-front_9434_032_1822x862_PXR_cropped.png?downsize=391%3A%2A",
+          "title": "2014 Jeep Cherokee Specs & Feature Comparisons | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/cherokee/2014/specs/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2014JEE007b_640/2014JEE007b_640_05.png",
+          "title": "2014 Jeep Cherokee-4 Cyl. Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2014/jeep/cherokee-4-cyl/exterior-photos"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Jeep",
       "matchedModel": "Cherokee",
@@ -65,6 +167,7 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/a509e6a8-7f5b-48d8-8a06-a2fd97587c69/3189fb7b-9f94-4310-b0f2-aa6ac02e4b53.png",
       "source": "https://www.cars.com/research/chevrolet-tahoe-2013/trims/",
       "title": "2013 Chevrolet Tahoe Trim Levels & Configurations | Cars.com",
+      "alternates": [],
       "matchedYear": 2013,
       "matchedMake": "Chevrolet",
       "matchedModel": "Tahoe",
@@ -72,9 +175,31 @@
       "verifiedYearModel": true
     },
     "2T2ZK1BA5FC156879": {
-      "image": "https://www.edmunds.com/assets/m/for-sale/4f-2t2zk1ba5fc184844/img-1-600x400.jpg",
-      "source": "https://www.edmunds.com/used-2015-lexus-rx-350-silver-spring-md/",
-      "title": "Used 2015 Lexus RX 350 for Sale in Silver Spring, MD | Edmunds",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/f7bad972-0e2e-41c1-995f-380c1b52e519/6377c79d-b80b-4c48-a728-a4f243899739.png",
+      "source": "https://www.cars.com/research/lexus-rx_350-2015/specs/",
+      "title": "2015 Lexus RX 350 Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/0b184436-5d08-4bb7-8008-6aa6d904bffb/531975cc-727c-4572-83f0-2f8016733237.png",
+          "title": "2015 Lexus RX 350 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/lexus-rx_350-2015/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2015LEX012b_640/2015LEX012b_640_01.png",
+          "title": "Used 2015 Lexus RX350 Utility 4D AWD V6 Specs | JD Power",
+          "source": "https://www.jdpower.com/cars/2015/lexus/rx350/utility-4d-awd-v6/specs"
+        },
+        {
+          "image": "https://www.platinumautohaus.com/imagetag/13117/31/l/Used-2015-Lexus-RX350.jpg",
+          "title": "2015 Lexus RX350   Stock # 6472 for sale near Redondo Beach, CA | CA Lexus Dealer",
+          "source": "https://www.platinumautohaus.com/2015-lexus-rx350--c-13117.htm"
+        },
+        {
+          "image": "https://cdn05.carsforsale.com/4a6e55afcc2c90bed6c58d91ee6db097/2015-lexus-rx-252520350-base.jpg?format=&height=480&sig=3554a9dd270d12f4&width=640",
+          "title": "2015 Lexus RX 350 for sale in Frisco, TX - Auto Haven Frisco",
+          "source": "https://www.autohavenfrisco.com/Inventory/Details/10db8194-c54a-4b10-a456-bf930e14b400"
+        }
+      ],
       "matchedYear": 2015,
       "matchedMake": "Lexus",
       "matchedModel": "RX 350",
@@ -85,6 +210,28 @@
       "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8500/2013-Honda-CR-V-front_8500_032_2400x1800_WA.png",
       "source": "https://www.kbb.com/honda/cr-v/2013/ex-sport-utility-4d/",
       "title": "2013 Honda CR-V EX Sport Utility 4D Price, Listings & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2013HON007c_640/2013HON007c_640_01.png",
+          "title": "2013 Honda CR-V Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2013/honda/cr-v"
+        },
+        {
+          "image": "https://static.cargurus.com/images/site/2013/06/04/17/03/2013_honda_cr-v-pic-1428555646461052945.jpeg",
+          "title": "2013 Honda CR-V: Prices, Reviews & Pictures - CarGurus",
+          "source": "https://www.cargurus.com/Cars/2013-Honda-CR-V-Overview-c23593"
+        },
+        {
+          "image": "https://static.tcimg.net/vehicles/primary/321c6e6954ea0a60/2013-Honda-CR-V-silver-full_color-driver_side_front_quarter.png",
+          "title": "Used 2013 Honda CR-V for Sale in El Paso, TX (with Photos)  - TrueCar",
+          "source": "https://www.truecar.com/used-cars-for-sale/listings/honda/cr-v/year-2013/location-el-paso-tx/"
+        },
+        {
+          "image": "https://www.groovecar.com/stock/images/color/2013/honda/cr-v/ex-4dr-suv/2013-honda-cr-v-ex-4dr-suv-twilight-blue-metallic-front-3-4-large.jpg",
+          "title": "2013 Honda CR-V EX at Honda Morristown - Research - GrooveCar",
+          "source": "https://www.groovecar.com/inventory/2013-honda-cr-v-ex-8688549.html"
+        }
+      ],
       "matchedYear": 2013,
       "matchedMake": "Honda",
       "matchedModel": "CR-V",
@@ -92,9 +239,31 @@
       "verifiedYearModel": true
     },
     "1C6RR7NT9ES427589": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9143/2014-Ram-1500%20Quad%20Cab-front_9143_032_2400x1800_PX8.png",
-      "source": "https://www.kbb.com/ram/1500-quad-cab/2014/tradesman-pickup-4d-6-1-3-ft/",
-      "title": "2014 Ram 1500 Quad Cab Tradesman Pickup 4D 6 1/3 ft Price, Listings & Reviews | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9c0bd098-7ce2-4121-bb7c-f6a801f36a6b/8b84b8e0-d666-4789-a5a8-5b55d1987290.png",
+      "source": "https://www.cars.com/research/ram-1500-2014/trims/",
+      "title": "2014 RAM 1500 Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/90baad64-aeca-4a7a-818e-a322be7558bc/422e3893-9654-4f24-a732-58d27e652fc2.png",
+          "title": "2014 RAM 1500 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ram-1500-2014/trims/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9143/2014-Ram-1500%20Quad%20Cab-front_9143_032_2400x1800_PX8.png",
+          "title": "2014 Ram 1500 Quad Cab Tradesman Pickup 4D 6 1/3 ft Price, Listings & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/ram/1500-quad-cab/2014/tradesman-pickup-4d-6-1-3-ft/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/9053/2014-Ram-1500%20Crew%20Cab-front-angle4-low_9053_090_640x480.jpg",
+          "title": "Used 2014 Ram 1500 Crew Cab Price, Reviews, Pictures & More",
+          "source": "https://www.kbb.com/ram/1500-crew-cab/2014/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9143/2014-Ram-1500%20Quad%20Cab-front_9143_032_1849x828_PAR_cropped.png",
+          "title": "2014 Ram 1500 Quad Cab Specs & Feature Comparisons | Kelley Blue Book",
+          "source": "https://www.kbb.com/ram/1500-quad-cab/2014/specs/"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Ram",
       "matchedModel": "1500",
@@ -105,6 +274,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b0f7b667-24f7-4226-8935-7f800a73742b/2c015727-5fdd-4c06-a704-8946a12b7253.png",
       "source": "https://www.cars.com/research/honda-civic-2016/specs/",
       "title": "2016 Honda Civic Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdcssl.ibsrv.net/autodata/images/?img=USC60HOC021D01326.jpg&width=536",
+          "title": "2016 Honda Civic Exterior Pictures",
+          "source": "https://www.carsdirect.com/honda/civic/2016/pictures/exterior"
+        },
+        {
+          "image": "https://cdcssl.ibsrv.net/autodata/images/?img=CDC_CC_E8E5D3_2016HOC020002.jpg&width=536",
+          "title": "2016 Honda Civic Exterior Pictures",
+          "source": "https://www.carsdirect.com/honda/civic/2016/pictures/exterior"
+        },
+        {
+          "image": "https://zopsoftware-asset.b-cdn.net/upload/572ae68fa187b3a994c06398dac342be/1774472434_a1d3e484371cf6aab451.jpeg?auto_optimize=medium",
+          "title": "2016\ufeff \ufeffHonda\ufeff \ufeffCivic\ufeff \ufeffLX\ufeff - TOWN CAR SALES LTD",
+          "source": "https://www.towncarsales.ca/inventory/2016-honda-civic-lx/769/"
+        },
+        {
+          "image": "https://cdn-ds.com/chrome/2016-HONDA-CIVIC-LX-Gainesville-FL/seo/MzI0ODgwXk1lZGlhIEdhbGxlcnk/ndVn-tPwPFu9dbPYnUt2TD8zI79Ai-xYolZmFct16r2bH__bqMq7DWwLy0_6IfMT8EpDZzK4OWF57hcqCMTqBzGrWLcwM2dPKbiz-Pxdo-G1imGchYm51zrn28a219gkVBgpVxo_zC8/2016HOC020001_1280_05.jpg",
+          "title": "Used 2016 HONDA CIVIC LX in Gainesville FL",
+          "source": "https://www.indicarcredit.com/vehicle-details/used-2016-honda-civic-lx-gainesville-fl-id-63667923"
+        }
+      ],
       "matchedYear": 2016,
       "matchedMake": "Honda",
       "matchedModel": "Civic",
@@ -115,6 +306,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/cbc430c0-7a0b-4d06-91f3-1dba45be0e65/d70d126d-d5d8-4718-a96d-852b602807ee.png",
       "source": "https://www.cars.com/research/toyota-sienna-2017/",
       "title": "2017 Toyota Sienna - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/cbc430c0-7a0b-4d06-91f3-1dba45be0e65/1cc87276-5cd1-4061-a03f-3ba02493feb7.png",
+          "title": "2017 Toyota Sienna - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/toyota-sienna-2017/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2017TOV110002_640/2017TOV110002_640_05.png",
+          "title": "2017 Toyota Sienna Wagon 5D LE V6 Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2017/toyota/sienna/wagon-5d-le-v6"
+        },
+        {
+          "image": "https://vehicle-images.dealerinspire.com/7b4f-110012318/5TDKZ3DC9HS842722/ca2028bdc9d22a56c1f30385ce83c791.jpg",
+          "title": "Pre-Owned 2017 Toyota Sienna LE 4D Passenger Van in Menomonee Falls #T68189A | Russ Darrow Automotive Group",
+          "source": "https://www.russdarrow.com/inventory/used-2017-toyota-sienna-le-fwd-4d-passenger-van-5tdkz3dc9hs842722/"
+        },
+        {
+          "image": "https://img.autobytel.com/chrome/colormatched_01/white/640/cc_2017tov110003_01_640/cc_2017tov110003_01_640_218.jpg",
+          "title": "2017 Toyota Sienna Color, Specs, Pricing | Autoweb",
+          "source": "https://www.autoweb.com/toyota/sienna/2017"
+        }
+      ],
       "matchedYear": 2017,
       "matchedMake": "Toyota",
       "matchedModel": "Sienna",
@@ -125,6 +338,23 @@
       "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13029/2019-Kia-Forte-front_13029_032_2400x1800_UD.png?crop=1.0xw%3A0.90xh%3Bleft%2Ctop&downsize=600%3A%2A&interpolation=high-quality",
       "source": "https://www.kbb.com/kia/forte/2019/fe-sedan-4d/",
       "title": "2019 Kia Forte FE Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://carfax-vrs.imgix.net/2019-Kia-Forte-EX-400901737-30.png",
+          "title": "2019 Kia Forte Review, Pricing, and Specs | CARFAX",
+          "source": "https://www.carfax.com/Research-2019-Kia-Forte_z36894"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/dealer/2019-Kia-Forte-LXS-3KPF24AD9KE017502-HN3rdParty_3KPF24AD9KE017502_45416-4a1a2187810f59232a07ff2c97eee19c.jpg?height=480&width=640",
+          "title": "Used 2019 Kia Forte For Sale in San Antonio, TX | Auto Navigator",
+          "source": "https://www.capitalone.com/cars/used-2019-kia-forte/in-san-antonio-tx"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/dealer/2019-Kia-Forte-LXS_Sedan_4D-3KPF24AD1KE011595-dealercenter_3KPF24AD1KE011595_2228888-e5e53e42e26a9f73eecc927c8cd3be6d.jpg?height=480&width=640",
+          "title": "Used 2019 Kia Forte Sedan For Sale in Queens, NY | Auto Navigator",
+          "source": "https://www.capitalone.com/cars/used-2019-kia-forte/sedan-in-queens-ny"
+        }
+      ],
       "matchedYear": 2019,
       "matchedMake": "Kia",
       "matchedModel": "Forte",
@@ -135,6 +365,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/5c146428-a43a-46cb-9fe5-a7aa0f15bcd9/32936b7a-5bb8-44a0-8889-3572a112e3ab.png",
       "source": "https://www.cars.com/research/ram-1500-2018/trims/",
       "title": "2018 RAM 1500 Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/a7f9a2aa-3b64-4b28-b6c6-a0f2c50ef5b3/48119022-537e-47da-8596-2539566295eb.png",
+          "title": "2018 RAM 1500 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ram-1500-2018/trims/"
+        },
+        {
+          "image": "https://mkt-vehicleimages-prd.autotradercdn.ca/photos/chrome/Expanded/White/2018RMT110010/2018RMT11001001.jpg",
+          "title": "2018  Ram  1500 in Canada - Canadian Prices, Trims, Specs, Photos, Recalls | AutoTrader.ca",
+          "source": "https://www.autotrader.ca/research/ram/1500/2018/"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/stock-media/evox/2018-Ram-1500-Express-PW7-12303_cc2400_032_PW7-PUW.png",
+          "title": "Used 2018 Ram 1500 Big Horn For Sale  in Miami Lakes, FL | Capital One Auto Navigator",
+          "source": "https://www.capitalone.com/cars/vehicle-details/2018/Ram/1500/Big%2BHorn/1C6RR6LT0JS275404"
+        },
+        {
+          "image": "https://dealerimages.dealereprocess.com/image/upload/1829349.jpg",
+          "title": "2018 Ram 1500 Houston",
+          "source": "https://www.tomballdodge.com/2018-ram-1500-houston/"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Ram",
       "matchedModel": "1500",
@@ -142,9 +394,31 @@
       "verifiedYearModel": true
     },
     "JTHBW1GG6E2048354": {
-      "image": "https://www.edmunds.com/assets/m/for-sale/fe-jthbw1gg6e2050895/img-1-600x400.jpg",
-      "source": "https://www.edmunds.com/used-2014-lexus-es-300h-fayetteville-ar/",
-      "title": "Used 2014 Lexus ES 300h for Sale in Fayetteville, AR | Edmunds",
+      "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/122c32b6-0ba1-410b-af13-157df3ae3aca/0dfa5434-2256-40d9-904d-8c0948a1b4df.png",
+      "source": "https://www.cars.com/research/lexus-es_300h-2014/",
+      "title": "2014 Lexus ES 300h - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/122c32b6-0ba1-410b-af13-157df3ae3aca/0b8def6c-2d9a-4eb6-8c0b-d962ba5e11c6.png",
+          "title": "2014 Lexus ES 300h - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/lexus-es_300h-2014/"
+        },
+        {
+          "image": "https://cdcssl.ibsrv.net/autodata/images/?img=CDC_CC_281917_2014LEX001b.jpg&width=536",
+          "title": "2014 Lexus ES 300h Exterior Pictures",
+          "source": "https://www.carsdirect.com/lexus/es-300h/2014/pictures/exterior"
+        },
+        {
+          "image": "https://vehicle-images.dealerinspire.com/05d9-110004938/JTHBW1GGXE2055372/6262f2c4cf521612a15c5f2a1c699d39.jpg",
+          "title": "Pre-Owned 2014 Lexus ES 300h Hybrid 4dr Car in Webster #E2055372 | Mercedes-Benz of Clear Lake",
+          "source": "https://www.mercedesbenzclearlake.com/inventory/used-2014-lexus-es-300h-hybrid-fwd-4dr-car-jthbw1ggxe2055372/"
+        },
+        {
+          "image": "https://images.dealersync.com/2781/Photos/1144727/20240603233413721_DSC_3921.jpg?_=a02cbafb6710dcb04989e277656bc09761c2dd10",
+          "title": "Sold 2014 Lexus ES 300h Hybrid in Hawthorne",
+          "source": "https://www.carworldautomotive.com/pre-owned-cars/detail/2014-Lexus-ES-300h/1144727"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Lexus",
       "matchedModel": "ES 300h",
@@ -152,9 +426,31 @@
       "verifiedYearModel": true
     },
     "1G1PG5SB1F7187196": {
-      "image": "https://vexstockimages.fastly.carvana.io/stockimages/2015_CHEVROLET_CRUZE_1LT%20SEDAN%204D_SILVER_stock_desktop_1920x1080.png?v=1645461827.552%3Fwidth%3D600",
-      "source": "https://www.carvana.com/vehicle/3624311",
-      "title": "2015 Chevrolet Cruze | Carvana",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/e25fe3b3-3b6f-4e91-b7b9-d01b7662562f/7d826dbd-5062-4dfb-b031-669cf6c56748.png",
+      "source": "https://www.cars.com/research/chevrolet-cruze-2015/specs/",
+      "title": "2015 Chevrolet Cruze Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2015CHE022a_640/2015CHE022a_640_05.png",
+          "title": "2015 Chevrolet Cruze Sedan 4D L I4 Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2015/chevrolet/cruze/sedan-4d-l-i4"
+        },
+        {
+          "image": "https://vexstockimages.fastly.carvana.io/stockimages/2015_CHEVROLET_CRUZE_1LT%20SEDAN%204D_SILVER_stock_desktop_1920x1080.png?v=1645461827.552%3Fwidth%3D600",
+          "title": "2015 Chevrolet Cruze | Carvana",
+          "source": "https://www.carvana.com/vehicle/3624311"
+        },
+        {
+          "image": "https://vexstockimages.fastly.carvana.io/stockimages/2015_CHEVROLET_CRUZE_LS%20SEDAN%204D_BLUE_stock_desktop_1920x1080.png?v=1645461460.047%3Fwidth%3D600",
+          "title": "2015 Chevrolet Cruze | Carvana",
+          "source": "https://www.carvana.com/vehicle/2601063"
+        },
+        {
+          "image": "https://vexstockimages.fastly.carvana.io/stockimages/2015_CHEVROLET_CRUZE_1LT%20SEDAN%204D_RED_stock_desktop_1920x1080.png?v=1645461285.117%3Fwidth%3D600",
+          "title": "2015 Chevrolet Cruze | Carvana",
+          "source": "https://www.carvana.com/vehicle/2568280?ct=1"
+        }
+      ],
       "matchedYear": 2015,
       "matchedMake": "Chevrolet",
       "matchedModel": "Cruze",
@@ -162,9 +458,31 @@
       "verifiedYearModel": true
     },
     "JTDEPRAE9LJ060776": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13483/2020-Toyota-Corolla-front_13483_032_2400x1800_070.png",
-      "source": "https://www.kbb.com/toyota/corolla/2020/consumer-reviews/",
-      "title": "2020 Toyota Corolla Consumer Reviews & Ratings | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/8846c3e8-64b9-42ee-a8dd-abac32f32a99/e33908da-6382-474b-853a-36700bf1fa70.png",
+      "source": "https://storage.googleapis.com/f3yf1sxee16j/toyota-corolla-2020-dimensions.html",
+      "title": "Toyota Corolla 2020 Dimensions",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13483/2020-Toyota-Corolla-front_13483_032_2400x1800_070.png",
+          "title": "2020 Toyota Corolla Consumer Reviews & Ratings | Kelley Blue Book",
+          "source": "https://www.kbb.com/toyota/corolla/2020/consumer-reviews/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2020TOC04_640/2020TOC040155_640_05.png",
+          "title": "2020 Toyota Corolla Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2020/toyota/corolla/exterior-photos"
+        },
+        {
+          "image": "https://imagesexport.autoaubaine.com/dealer/4445/13583450/1.jpg?cargurus_image_modified_date=459C4F7006146AB3F03D99264C6A2284&dt=2026-04-10+16%3A00%3A20&exportID=carGurus-0ae71d63",
+          "title": "Used 2020 Toyota Corolla for Sale near Toronto, ON - CarGurus.ca",
+          "source": "https://www.cargurus.ca/Cars/l-Used-2020-Toyota-Corolla-Toronto-c28917_L414276"
+        },
+        {
+          "image": "https://static.overfuel.com/photos/19/12279/image-5.jpg?q=80&w=1920",
+          "title": "Used 2020 Toyota Corolla LE for sale in Randallstown, MD at Exclusive Motorcars | VIN: 5YFEPRAE6LP012809",
+          "source": "https://www.exclusivemotorcarsmd.com/inventory/2020-toyota-corolla-le-5YFEPRAE6LP012809"
+        }
+      ],
       "matchedYear": 2020,
       "matchedMake": "Toyota",
       "matchedModel": "Corolla",
@@ -175,6 +493,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/8084e3fc-468f-4a1f-a502-ef5792b19f78/cc4a182e-a028-485d-9b58-2b22eff71c2d.png",
       "source": "https://www.cars.com/research/chevrolet-silverado_2500-2018/specs/",
       "title": "2018 Chevrolet Silverado 2500 Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/fcff8e75-4ed0-42ab-9037-7c69dba38da0/23412883-9882-414d-bb92-e88f79616b31.png",
+          "title": "2018 Chevrolet Silverado 2500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-silverado_2500-2018/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/b31d8c5d-595d-4d0a-a9be-07f82163af95/63ba755b-d000-4807-9588-fc465993a501.png",
+          "title": "2018 Chevrolet Silverado 2500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-silverado_2500-2018/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/8084e3fc-468f-4a1f-a502-ef5792b19f78/454fee9f-f19d-4412-a57e-c75f18ea1ac8.png",
+          "title": "2018 Chevrolet Silverado 2500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-silverado_2500-2018/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/12371/2018-Chevrolet-Silverado%202500%20HD%20Double%20Cab-front_12371_032_2400x1800_G1K_nologo.png?downsize=382%3A%2A",
+          "title": "2018 Chevrolet Silverado 2500 Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/silverado-2500/2018/"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Chevrolet",
       "matchedModel": "Silverado 2500",
@@ -182,9 +522,31 @@
       "verifiedYearModel": true
     },
     "1C4PJLAB6FW596492": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9816/2015-Jeep-Cherokee-front_9816_032_1833x868_PAU_cropped.png?downsize=391%3A%2A",
-      "source": "https://www.kbb.com/jeep/cherokee/2015/specs/",
-      "title": "2015 Jeep Cherokee Specs & Feature Comparisons | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/fdb3b431-4548-435e-aaa9-02afac5d6773/1359685f-2c81-42e2-ad9f-d85bb7c68c35.png",
+      "source": "https://www.cars.com/research/jeep-cherokee-2015/",
+      "title": "2015 Jeep Cherokee - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9816/2015-Jeep-Cherokee-front_9816_032_1833x868_PAU_cropped.png?downsize=391%3A%2A",
+          "title": "2015 Jeep Cherokee Specs & Feature Comparisons | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/cherokee/2015/specs/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9816/2015-Jeep-Cherokee-front_9816_032_1833x868_PXR_cropped.png?downsize=750%3A%2A",
+          "title": "2015 Jeep Cherokee Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/cherokee/2015/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/9320/2015-Jeep-Cherokee-front-angle3_9320_089_640x480.jpg",
+          "title": "2015 Jeep Cherokee Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/cherokee/2015/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/9816/2015-Jeep-Cherokee-front-view_9816_118_640x480.jpg?downsize=175%3A%2A",
+          "title": "2015 Jeep Cherokee Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/cherokee/2015/"
+        }
+      ],
       "matchedYear": 2015,
       "matchedMake": "Jeep",
       "matchedModel": "Cherokee",
@@ -195,6 +557,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/38c13ff4-a4dc-4b5c-bee0-ad8324a9d448/f4c060ad-b09f-4327-a8b9-a090d22f5abc.png",
       "source": "https://www.cars.com/research/honda-accord-2017/specs/",
       "title": "2017 Honda Accord Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://img2.icarros.com/dbimg/galeriaimgmodelo/0/98160_1.jpg",
+          "title": "Honda Accord Sedan EX 3.5 V6 I-VTEC\t 2017 - Cat\u00e1logo de carros 0km - iCarros",
+          "source": "https://www.icarros.com.br/catalogo-zero-km/marcas/honda/accord/sedan-ex-3.5-v6-i-vtec-2017-2017"
+        },
+        {
+          "image": "https://static.cargurus.com/images/forsale/2026/03/04/00/32/2017_honda_accord-pic-4864065866658323743-1024x768.jpeg",
+          "title": "Used 2017 Honda Accord for Sale near Austin, TX - CarGurus",
+          "source": "https://www.cargurus.com/Cars/l-Used-2017-Honda-Accord-Austin-c25963_L34938"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/dealer/2017-Honda-Accord_Sedan-LX-1HGCR2F39HA287958-hnetauto_1HGCR2F39HA287958_10848-b463fe767f220b8df6e5c79533cf5449.jpg?height=480&width=640",
+          "title": "Used 2017 Honda Accord Sedan For Sale in Mankato, MN | Auto Navigator",
+          "source": "https://www.capitalone.com/cars/used-2017-honda-accord/sedan-in-mankato-mn"
+        },
+        {
+          "image": "https://images.dealersync.com/2872/Photos/1182355/20240901024613329_IMG_4453.jpg?_=1633ca06654b1ce102733d3454ee214634cd1186",
+          "title": "Sold 2017 Honda Accord Sedan LX in Rancho Cordova",
+          "source": "https://www.highclassautosales1.com/pre-owned-cars/detail/2017-Honda-Accord-Sedan/1182355"
+        }
+      ],
       "matchedYear": 2017,
       "matchedMake": "Honda",
       "matchedModel": "Accord",
@@ -205,6 +589,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9eb880fa-f0d3-4471-8c23-547b5d1fb3a9/3fba41df-5999-4ad5-96dc-459b3f4b78ee.png",
       "source": "https://www.cars.com/research/toyota-camry-2021/",
       "title": "2021 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9eb880fa-f0d3-4471-8c23-547b5d1fb3a9/f4a5cfca-aa2d-46f8-95bf-3299c3882ffe.png",
+          "title": "2021 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/toyota-camry-2021/"
+        },
+        {
+          "image": "https://images.turo.com/media/vehicle/images/_PCjra00SnerGYEyliufOA.1200x630.jpg",
+          "title": "Toyota Camry 2021 rental in San Antonio, TX by Ryan | Turo",
+          "source": "https://turo.com/us/en/car-rental/united-states/san-antonio-tx/toyota/camry/2752912"
+        },
+        {
+          "image": "https://carsales.pxcrush.net/carsales/cars/dealer/2oghqrbfr63j1ttbnexu7e1w2.jpg?pxc_bgtype=self&pxc_method=fitfill&pxc_size=720%2C480",
+          "title": "2021 Toyota Camry Silver cars for sale in Australia - carsales.com.au",
+          "source": "https://www.carsales.com.au/cars/2021/toyota/camry/silver-colour/"
+        },
+        {
+          "image": "https://content.homenetiol.com/2003378/2257896/0x0/stock_images/5/2021TOC02_640/2021TOC020001_640_01.jpg",
+          "title": "Used Predawn Gray Mica 2021 Toyota Camry LE for Sale in Tampa, FL | 4T1R11AK7MU456503 | Toyota of Tampa Bay",
+          "source": "https://www.toyotaoftampabay.com/viewdetails/used/4t1r11ak7mu456503/2021-toyota-camry-4dr-car"
+        }
+      ],
       "matchedYear": 2021,
       "matchedMake": "Toyota",
       "matchedModel": "Camry",
@@ -212,9 +618,31 @@
       "verifiedYearModel": true
     },
     "1FM5K7D86JGA33792": {
-      "image": "https://vexgateway.fastly.carvana.io/executions/165763143/SPIN_VIDEO_FLOOR_CLEANER/output.gif?v=1734187522.520%3Fwidth%3D600",
-      "source": "https://www.carvana.com/vehicle/3373296",
-      "title": "2018 Ford Explorer | Carvana",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/ea87cc2e-d7b7-4123-b72f-26d096c516f3/cc3f490c-b95a-4b6e-addf-8fdb7795a159.png",
+      "source": "https://www.cars.com/research/ford-explorer-2018/specs/",
+      "title": "2018 Ford Explorer Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2018FOS10_640/2018FOS100005_640_05.png",
+          "title": "2018 Ford Explorer Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/Cars/2018/Ford/Explorer"
+        },
+        {
+          "image": "https://static.overfuel.com/photos/1142/1153412/USC80FOS101A01300.webp",
+          "title": "Used 2018 Ford Explorer for sale in Fort Wayne, IN at True North Auto Sales | VIN: 1FM5K7B8XJGC13098",
+          "source": "https://www.drivenorthauto.com/inventory/used-2018-ford-explorer-base-1fm5k7b8xjgc13098-in-fort-wayne-in"
+        },
+        {
+          "image": "https://images.leprixdugros.com/occasion/2025/35/5lmJXKM603Wzqk3E.jpg",
+          "title": "Ford Explorer 2018 BASE usag\u00e9e et d\u2019occasion \u00e0 vendre chez HGregoire",
+          "source": "https://www.hgregoire.com/auto-usage/ford-explorer-2018-a-vendre-2206150153"
+        },
+        {
+          "image": "https://www.darioautosales.com/uploads/autos/3545/2018_Ford_Explorer_3545_33930.aiimg-h1080w1920.jpg",
+          "title": "Dario Auto Sales - 2018 Ford Explorer XLT",
+          "source": "https://www.darioautosales.com/autos/2018-Ford-Explorer-Grand-Prairie-TX-3545"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Ford",
       "matchedModel": "Explorer",
@@ -225,6 +653,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/a9cfd04d-bfbe-409a-9787-8782258c5f5c/898e22f8-4c44-46fa-83ab-d71152b93143.png",
       "source": "https://www.cars.com/research/kia-telluride-2023/specs/",
       "title": "2023 Kia Telluride Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://vehicle-images.dealerinspire.com/stock-images/chrome/3a21534e367fc6e7a09ab7779dc816c6.png",
+          "title": "Certified Pre-Owned 2023 Kia Telluride S 4D Sport Utility in Elk River #KU3387 | Cornerstone Kia",
+          "source": "https://www.cornerstonekia.com/inventory/used-2023-kia-telluride-s-awd-4d-sport-utility-5xyp6dgc3pg372876/"
+        },
+        {
+          "image": "https://crdms.images.consumerreports.org/c_lfill%2Cw_768%2Cq_auto%2Cf_auto/prod/cars/chrome/white/2023KIS060165_1280_05",
+          "title": "Photos & Video: 2023 Kia Telluride Photos & Video - Consumer Reports",
+          "source": "https://www.consumerreports.org/cars/kia/telluride/2023/photos-and-video/"
+        },
+        {
+          "image": "https://www.autonationbuickcorpuschristi.com/inventoryphotos/21043/5xyp6dgc4pg346657/ip/1.jpg?bg-color=FFFFFF&timestamp=2026-02-22T17%3A03%3A41Z&width=400+400w",
+          "title": "2023 Kia Telluride S AWD Portland TX | AutoNation Buick GMC Corpus Christi 5XYP6DGC4PG346657",
+          "source": "https://www.autonationbuickcorpuschristi.com/used-Portland-2023-Kia-Telluride-S%2BAWD-5XYP6DGC4PG346657"
+        },
+        {
+          "image": "https://vehicle-images.dealerinspire.com/6254-18003204/5XYP24GC8PG371525/b4e3ef3a8fd1a4be30387f687fe8d89d.jpg",
+          "title": "Pre-Owned 2023 Kia Telluride LX Sport Utility in Houston #PG371525 | Group 1 Automotive",
+          "source": "https://www.group1auto.com/inventory/used-2023-kia-telluride-lx-fwd-sport-utility-5xyp24gc8pg371525/"
+        }
+      ],
       "matchedYear": 2023,
       "matchedMake": "Kia",
       "matchedModel": "Telluride",
@@ -232,9 +682,21 @@
       "verifiedYearModel": true
     },
     "4T1DAACK9TU767758": {
-      "image": "https://cloudflareimages.dealereprocess.com/resrc/images/c_limit%2Cfl_lossy%2Cw_auto/v1/dvp/2297/56424248283-aHR0cHM6Ly9pbWFnZXMudW5pdHNpbnZlbnRvcnkuY29tL3VwbG9hZHMvc3RvY2tfaW1hZ2VzLzIwMjYtMDktMjkvZTdkNzFmMDZkODVkNmFmYWRhYWMyYTE2ZjZlOGRhMWMuanBn",
-      "source": "https://www.northridgetoyota.com/auto/new-2026-toyota-camry/126084168/",
-      "title": "New 2026 Toyota Camry SE in Northridge, CA - Northridge Toyota",
+      "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2026TOC02_640/2026TOC021978161_640_05.png",
+      "source": "https://www.jdpower.com/cars/2026/toyota/camry/le",
+      "title": "2026 Toyota Camry LE  Average Price & Local Incentives",
+      "alternates": [
+        {
+          "image": "https://cloudflareimages.dealereprocess.com/resrc/images/c_limit%2Cfl_lossy%2Cw_auto/v1/dvp/2297/56424248283-aHR0cHM6Ly9pbWFnZXMudW5pdHNpbnZlbnRvcnkuY29tL3VwbG9hZHMvc3RvY2tfaW1hZ2VzLzIwMjYtMDktMjkvZTdkNzFmMDZkODVkNmFmYWRhYWMyYTE2ZjZlOGRhMWMuanBn",
+          "title": "New 2026 Toyota Camry SE in Northridge, CA - Northridge Toyota",
+          "source": "https://www.northridgetoyota.com/auto/new-2026-toyota-camry/126084168/"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/dealer/2026-Toyota-Camry-XLE-4T1DAACKXTU213564-hnetauto_4T1DAACKXTU213564_10340-f589ee16638e2408d10a57475ee582c0.jpg?height=480&width=640",
+          "title": "New 2026 Toyota Camry Sedan with Sunroof For Sale in Salt Lake City, UT | Auto Navigator",
+          "source": "https://www.capitalone.com/cars/new-2026-toyota-camry/sedan-sunroof-in-salt-lake-city-ut"
+        }
+      ],
       "matchedYear": 2026,
       "matchedMake": "Toyota",
       "matchedModel": "Camry",
@@ -245,6 +707,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/7a773a0d-5ec9-4bfa-a9c1-f49ec410d782/0ab214a1-11e4-40e6-ab4f-768c017ab6e1.png",
       "source": "https://www.cars.com/research/bmw-x5-2019/specs/",
       "title": "2019 BMW X5 Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9914087d-bf43-4db2-a918-3a841b43ba0c/7f735c48-0b98-46ea-bc9b-c70d374fe474.png",
+          "title": "2019 BMW X5 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/bmw-x5-2019/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2019BMS19_640/2019BMS190001_640_01.png",
+          "title": "2019 BMW X5 Utility 4D 40i AWD Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2019/bmw/x5/utility-4d-40i-awd"
+        },
+        {
+          "image": "https://static.overfuel.com/photos/1016/602164/202506-e818c5729a7d48739d17ca3b443d5c47.webp?q=80&w=1920",
+          "title": "Used 2019 BMW X5 xDrive40i Sport Utility 4D for sale in Fredericksburg, VA at Auto Fanatics | VIN: 5UXCR6C56KLL14135",
+          "source": "https://www.autofanaticsusa.com/inventory/used-2019-bmw-x5-xdrive40i-sport-utility-4d-5uxcr6c56kll14135-in-fredericksburg-va"
+        },
+        {
+          "image": "https://images.dealer.com/autodata/us/color/2019/USC90BMS191B0/475.jpg",
+          "title": "Used 2019 BMW X5 For Sale at Herb Chambers Chevrolet | VIN: 5UXJU2C54KLN67551",
+          "source": "https://www.herbchamberschevrolet.com/used/BMW/2019-BMW-X5-414210c1ac18168a1686c879bb17508d.htm"
+        }
+      ],
       "matchedYear": 2019,
       "matchedMake": "BMW",
       "matchedModel": "X5",
@@ -255,6 +739,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/466a4927-89d3-43ec-b900-5cfebf6aa558/10b813a5-945b-4942-bf7c-a0e1116b2235.png",
       "source": "https://www.cars.com/research/hyundai-sonata-2018/",
       "title": "2018 Hyundai SONATA - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2018HYC03_640/2018HYC030004_640_05.png",
+          "title": "2018 Hyundai Sonata Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2018/hyundai/sonata/exterior-photos"
+        },
+        {
+          "image": "https://mkt-vehicleimages-prd.autotradercdn.ca/photos/chrome/Expanded/White/2018HYC030001/2018HYC03000101.jpg",
+          "title": "2018  Hyundai  Sonata in Canada - Canadian Prices, Trims, Specs, Photos, Recalls | AutoTrader.ca",
+          "source": "https://www.autotrader.ca/research/hyundai/sonata/2018/?srsltid=AfmBOorIUK99il30SZiyaaqkyZ2mHYWhkdCKx1_K6NmJLymbwRYeMruk"
+        },
+        {
+          "image": "https://crdms.images.consumerreports.org/c_lfill%2Cw_768%2Cq_auto%2Cf_auto/prod/cars/chrome/white/2018HYC030020_1280_05",
+          "title": "Photos & Video: 2018 Hyundai Sonata Photos & Video - Consumer Reports",
+          "source": "https://www.consumerreports.org/cars/hyundai/sonata/2018/photos-and-video/"
+        },
+        {
+          "image": "https://www.dubicars.com/images/90ce43/w_1300x760/al-sayed-khamis-br-3/e01e720e-404d-4b68-858a-86ca9b521d19.jpg",
+          "title": "Used Hyundai Sonata GL very good condition without accident original paint 2018 2018 for sale in Sharjah - 731573",
+          "source": "https://www.dubicars.com/2018-hyundai-sonata-gl-very-good-condition-without-accident-original-paint-2018-731573.html"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Hyundai",
       "matchedModel": "Sonata",
@@ -265,6 +771,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/73ac998a-1ac5-4a18-88fb-66bafd4b3892/78cf08b3-26fe-474f-9c14-f14177cd3178.png",
       "source": "https://www.cars.com/research/chevrolet-traverse-2012/trims/",
       "title": "2012 Chevrolet Traverse Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b8c79cac-39ae-4da6-94c8-886e25d55103/c6cefeac-6982-48ad-9bb2-b3fac43e2830.png",
+          "title": "2012 Chevrolet Traverse - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-traverse-2012/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b8c79cac-39ae-4da6-94c8-886e25d55103/f1fc85f1-5edd-45a6-9287-5299436befcb.png",
+          "title": "2012 Chevrolet Traverse - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-traverse-2012/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/b8c79cac-39ae-4da6-94c8-886e25d55103/00100a36-21b5-4d58-9586-3d5c6fbcabd1.png",
+          "title": "2012 Chevrolet Traverse - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-traverse-2012/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/b8c79cac-39ae-4da6-94c8-886e25d55103/39b4d1f8-ebcd-416d-949d-d77ce3d3799f.png",
+          "title": "2012 Chevrolet Traverse - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-traverse-2012/"
+        }
+      ],
       "matchedYear": 2012,
       "matchedMake": "Chevrolet",
       "matchedModel": "Traverse",
@@ -275,6 +803,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/531194ab-54de-4186-816f-d30e2f6775f7/e300c978-0bac-4bc5-ba1a-734a9dbb01e8.png",
       "source": "https://www.cars.com/research/kia-soul-2015/",
       "title": "2015 Kia Soul - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/531194ab-54de-4186-816f-d30e2f6775f7/871321c7-835d-41df-8a1b-1d55edf575e2.png",
+          "title": "2015 Kia Soul - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/kia-soul-2015/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/531194ab-54de-4186-816f-d30e2f6775f7/98b951df-a3ba-42da-a9b8-0a084171f745.png",
+          "title": "2015 Kia Soul - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/kia-soul-2015/"
+        },
+        {
+          "image": "https://vexstockimages.fastly.carvana.io/stockimages/2015_KIA_SOUL_WAGON%204D_BLACK_stock_desktop_1920x1080.png?quality=100&v=1645443567.895&width=1080",
+          "title": "2015 Kia Soul: What's New, Specs & Features | Carvana",
+          "source": "https://www.carvana.com/buy/2015-kia-soul"
+        },
+        {
+          "image": "https://img.autobytel.com/chrome/colormatched_01/white/1280/cc_2015kic10_01_1280/cc_2015kic100001_01_1280_aye.jpg",
+          "title": "2015 Kia Soul Color, Specs, Pricing | Autoweb",
+          "source": "https://www.autoweb.com/kia/soul/2015"
+        }
+      ],
       "matchedYear": 2015,
       "matchedMake": "Kia",
       "matchedModel": "Soul",
@@ -285,6 +835,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/966934e9-2fac-40c1-a842-1ccd141d32f2/b603def5-2ea3-41a8-b4dc-419b2022abf3.png",
       "source": "https://www.cars.com/research/ford-mustang-2018/specs/",
       "title": "2018 Ford Mustang Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://autoimage.capitalone.com/dealer/2018-Ford-Mustang-EcoBoost-1FA6P8TH5J5184612-vauto_1FA6P8TH5J5184612_MP14690-731ac76764522263ccde81017b3ef6ab.png?height=480&width=640",
+          "title": "Used 2018 Red Ford Mustang Coupe For Sale Near Me | Auto Navigator",
+          "source": "https://www.capitalone.com/cars/used-2018-ford-mustang/coupe-red"
+        },
+        {
+          "image": "https://mkt-vehicleimages-prd.autotradercdn.ca/photos/chrome/Expanded/White/2018FOC050002/2018FOC05000201.jpg",
+          "title": "2018  Ford  Mustang in Canada - Canadian Prices, Trims, Specs, Photos, Recalls | AutoTrader.ca",
+          "source": "https://www.autotrader.ca/research/ford/mustang/2018/?srsltid=AfmBOorQc5UOtHEScpsJXnoFiyp6ckVPH1mwMPDshvU6wIfVYS0gSGYD"
+        },
+        {
+          "image": "https://vehicle-images.carscommerce.inc/d470-110004847/1FA6P8TH5J5121140/c256e34bdebf6606ec1171c26b7a8c4e.jpg",
+          "title": "Pre-Owned 2018 Ford Mustang EcoBoost Premium 2dr Car in West Palm Beach #J5121140 | Lexus of Palm Beach",
+          "source": "https://www.lexusofpalmbeach.com/inventory/vehicledetails-1fa6p8th5j5121140/"
+        },
+        {
+          "image": "https://static.cargurus.com/images/forsale/2025/12/14/09/04/2018_ford_mustang-pic-2431638743358518751-1024x768.jpeg",
+          "title": "Used 2018 Ford Mustang EcoBoost Coupe RWD for Sale near Dallas, TX - CarGurus",
+          "source": "https://www.cargurus.com/Cars/l-Used-2018-Ford-Mustang-EcoBoost-Coupe-RWD-Dallas-t73250_L33702"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Ford",
       "matchedModel": "Mustang",
@@ -295,6 +867,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/1b20e877-d6db-4c5a-a48e-f08379d9c296/c4d31200-2dda-44ea-9099-ae247b448619.png",
       "source": "https://www.cars.com/research/chevrolet-suburban-2019/",
       "title": "2019 Chevrolet Suburban - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/936e162d-a708-4cbb-a99b-43c5104578d8/5d94f2eb-b72e-4aba-9619-ce14a3835533.png",
+          "title": "2019 Chevrolet Suburban - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-suburban-2019/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/9d03d4a2-05e0-4806-9790-fd2927bb6fed/41c9a6ad-1ce5-4afe-b85c-44451433e5a1.png",
+          "title": "2019 Chevrolet Suburban - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-suburban-2019/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/12976/2019-Chevrolet-Suburban-front_12976_032_2400x1800_GAZ_nologo.png",
+          "title": "2019 Chevrolet Suburban Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/suburban/2019/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2019CHS33_640/2019CHS330002_640_01.png",
+          "title": "2019 Chevrolet Suburban Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2019/chevrolet/suburban"
+        }
+      ],
       "matchedYear": 2019,
       "matchedMake": "Chevrolet",
       "matchedModel": "Suburban",
@@ -305,6 +899,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c03c33b4-016b-4e5b-805a-8bf7df1ebade/7278d47a-f79b-4879-a260-20a786b5054f.png",
       "source": "https://www.cars.com/research/gmc-yukon-2021/trims/",
       "title": "2021 GMC Yukon Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/97061c83-5417-4de4-bfa7-8fea5a06de6f/c7d7106b-57fe-4e43-b3ca-a4849885984f.png",
+          "title": "2021 GMC Yukon - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/gmc-yukon-2021/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/14603/2021-GMC-Yukon-front_14603_032_1842x916_GBA_cropped.png?downsize=382%3A%2A",
+          "title": "2021 GMC Yukon Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/gmc/yukon/2021/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2021GMS03_640/2021GMS030001_640_01.png",
+          "title": "2021 GMC Yukon Utility 4D SLT 4WD Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2021/gmc/yukon/utility-4d-slt-4wd"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2021GMS03_640/2021GMS030122_640_02.png",
+          "title": "2021 GMC Yukon Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2021/gmc/yukon/exterior-photos"
+        }
+      ],
       "matchedYear": 2021,
       "matchedMake": "GMC",
       "matchedModel": "Yukon",
@@ -315,6 +931,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/9372da7b-29e3-4a71-9f1c-56f94c4f4ded/f54898e2-6189-4512-81b3-59f543e45c8a.png",
       "source": "https://www.cars.com/research/chevrolet-sonic-2013/",
       "title": "2013 Chevrolet Sonic - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/54d04b22-d8eb-4d18-baae-e9df79e96716/7046efd4-51a7-4cc3-8218-f9056f0da078.png",
+          "title": "2013 Chevrolet Sonic - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-sonic-2013/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/54d04b22-d8eb-4d18-baae-e9df79e96716/e57bca67-cb3f-4e3e-aa57-c4f84d827689.png",
+          "title": "2013 Chevrolet Sonic Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-sonic-2013/specs/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8479/2013-Chevrolet-Sonic-front_8479_032_1835x887_GAN_cropped.png?downsize=391%3A%2A",
+          "title": "2013 Chevrolet Sonic Specs & Feature Comparisons | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/sonic/2013/specs/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2013CHE026b_640/2013CHE026b_640_05.png",
+          "title": "2013 Chevrolet Sonic Hatchback 5D LS I4 Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2013/chevrolet/sonic/hatchback-5d-ls-i4"
+        }
+      ],
       "matchedYear": 2013,
       "matchedMake": "Chevrolet",
       "matchedModel": "Sonic",
@@ -325,6 +963,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/53cb111d-6f61-4ddc-b429-8ea6574c82e1/74e2dcb9-2a79-461f-8137-db181ec9af67.png",
       "source": "https://www.cars.com/research/jeep-liberty-2011/",
       "title": "2011 Jeep Liberty - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/53cb111d-6f61-4ddc-b429-8ea6574c82e1/49927caa-df88-417e-9220-a01933f9d17b.png",
+          "title": "2011 Jeep Liberty - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/jeep-liberty-2011/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/53cb111d-6f61-4ddc-b429-8ea6574c82e1/45c2269f-1ea2-45ca-82d2-d0022c588719.png",
+          "title": "2011 Jeep Liberty - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/jeep-liberty-2011/"
+        },
+        {
+          "image": "https://cdn.dealrimages.com/0U/F1/GX/B5YPTJ8GP4UVG6.jpg?h=1000",
+          "title": "2011 Jeep Liberty Sport | Victory Motors of Colorado",
+          "source": "https://www.victorymotorsofcolorado.com/inventory/2011-jeep-liberty-sport/576334"
+        },
+        {
+          "image": "https://cdn.dealrimages.com/HC/3E/QV/MW6RXV74EDULMK.jpg?h=1000",
+          "title": "2011 Jeep Liberty Sport | Victory Motors of Colorado",
+          "source": "https://www.victorymotorsofcolorado.com/inventory/2011-jeep-liberty-/801669"
+        }
+      ],
       "matchedYear": 2011,
       "matchedMake": "Jeep",
       "matchedModel": "Liberty",
@@ -335,6 +995,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3d0875b2-99fb-4e2e-b7a3-f54aad167559/55f4f5b7-14fe-4487-843e-e718ab51cda1.png",
       "source": "https://www.cars.com/research/lexus-rx_350-2010/",
       "title": "2010 Lexus RX 350 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3d0875b2-99fb-4e2e-b7a3-f54aad167559/25b02361-de9a-4f51-a340-56b2b760d09a.png",
+          "title": "2010 Lexus RX 350 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/lexus-rx_350-2010/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3d0875b2-99fb-4e2e-b7a3-f54aad167559/8cdc6b91-b356-4395-b9b4-a1d762b7a581.png",
+          "title": "2010 Lexus RX 350 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/lexus-rx_350-2010/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3d0875b2-99fb-4e2e-b7a3-f54aad167559/f0a64637-ef93-4c97-addd-fd983df085c5.png",
+          "title": "2010 Lexus RX 350 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/lexus-rx_350-2010/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/3d0875b2-99fb-4e2e-b7a3-f54aad167559/69495d32-d27b-456f-b517-26e0dc122480.png",
+          "title": "2010 Lexus RX 350 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/lexus-rx_350-2010/"
+        }
+      ],
       "matchedYear": 2010,
       "matchedMake": "Lexus",
       "matchedModel": "RX 350",
@@ -342,9 +1024,31 @@
       "verifiedYearModel": true
     },
     "2HGFG3B58CH514731": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/7565/2012-Honda-Civic-front_7565_032_1836x784_SI_cropped.png?downsize=600%3A%2A&interpolation=high-quality",
-      "source": "https://www.kbb.com/honda/civic/2012/lx-sedan-4d/",
-      "title": "2012 Honda Civic LX Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c8a3a582-db3e-49ba-93a9-3575d34bfaf6/6d261d80-eb98-47ac-b1fc-9311ad55efae.png",
+      "source": "https://www.cars.com/shopping/honda-civic-2012/",
+      "title": "Used 2012 Honda Civic for Sale Near Me | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/132f06ef-5af4-4592-a296-6abc33554957/11a95b4b-3e22-474b-8a14-4e6d82673383.png",
+          "title": "2012 Honda Civic - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/honda-civic-2012/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/7565/2012-Honda-Civic-front_7565_032_1836x784_SI_cropped.png?downsize=600%3A%2A&interpolation=high-quality",
+          "title": "2012 Honda Civic LX Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/honda/civic/2012/lx-sedan-4d/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/7472/2012-Honda-Civic-front_7472_032_2400x1800_SI.png",
+          "title": "2012 Honda Civic EX Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/honda/civic/2012/ex-sedan-4d/"
+        },
+        {
+          "image": "https://zopsoftware-asset.b-cdn.net/upload/29e60434a57136f57f9cbb89f72dd6b6/1666146037_6292f415b3fc601a7f99.png",
+          "title": "2012 Honda Civic Sedan Automatic  - Streetside Motors",
+          "source": "https://www.streetsidemotors.ca/inventory/2012-honda-civic-lx/258/"
+        }
+      ],
       "matchedYear": 2012,
       "matchedMake": "Honda",
       "matchedModel": "Civic",
@@ -355,6 +1059,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/90acae21-fa2b-4bac-87f7-522822fbea05/4d43997e-5ab9-4211-bac0-c69aa1fbffc6.png",
       "source": "https://www.cars.com/research/toyota-highlander-2020/specs/",
       "title": "2020 Toyota Highlander Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/172cd5fe-ce4f-49c4-af5d-27e45046585e/4784f20a-a497-4c50-8186-4a1deb7797d4.png",
+          "title": "2020 Toyota Highlander - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/toyota-highlander-2020/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2020TOS14_640/2020TOS140073_640_05.png",
+          "title": "2020 toyota highlander utility-4d-limited-awd-v6 Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2020/toyota/highlander/utility-4d-limited-awd-v6/specs/exterior-photos"
+        },
+        {
+          "image": "https://images.carpages.ca/inventory/12983464.751031719?fit=max&h=960&q=75&s=f3fcc88770489388a8f8f69cb8d733e2&w=1280",
+          "title": "Used 2020 Toyota Highlander in Toronto, Ontario. Selling for $34,450 with only 99,000 KM. View this Used SUV / Crossover and contact Autorama.",
+          "source": "https://ontariocars.ca/inventory/2020-toyota-highlander/12983464"
+        },
+        {
+          "image": "https://www.oremtoyota.com/assets/stock/colormatched_01/transparent/1280/cc_2020tos14_01_1280/cc_2020tos140080_01_1280_070.png",
+          "title": "2020 Toyota Highlander XLE Orem UT | Orem Toyota 5TDHZRBH9LS003044",
+          "source": "https://www.oremtoyota.com/used-Orem-2020-Toyota-Highlander-XLE-5TDHZRBH9LS003044"
+        }
+      ],
       "matchedYear": 2020,
       "matchedMake": "Toyota",
       "matchedModel": "Highlander",
@@ -365,6 +1091,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b3f14a65-399b-47c5-9990-de68b2d5d7a3/0f0a0c51-c429-48ba-a397-cc42b1cf275c.png",
       "source": "https://www.cars.com/research/gmc-sierra_1500-2020/specs/",
       "title": "2020 GMC Sierra 1500 Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/f249c20d-45de-46e9-b7ea-14977c168f95/5a634309-5e77-4e93-ba70-d18b4906f506.png",
+          "title": "2020 GMC Sierra 1500 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/gmc-sierra_1500-2020/trims/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/f249c20d-45de-46e9-b7ea-14977c168f95/faddbd72-9297-44c2-9cce-01696f2d6b34.png",
+          "title": "2020 GMC Sierra 1500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/gmc-sierra_1500-2020/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/95be603c-99d9-4a2d-aa9b-aaf3e61b10a6/3a9d5742-a34f-4115-8eca-8492ecc5310c.png",
+          "title": "2020 GMC Sierra 1500 Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/gmc-sierra_1500-2020/specs/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13133/2020-GMC-Sierra%201500%20Crew%20Cab-front_13133_032_2400x1800_GAZ_nologo.png",
+          "title": "Used 2020 GMC Sierra 1500 Crew Cab Price, Reviews, Pictures & More",
+          "source": "https://www.kbb.com/gmc/sierra-1500-crew-cab/2020/"
+        }
+      ],
       "matchedYear": 2020,
       "matchedMake": "GMC",
       "matchedModel": "Sierra 1500",
@@ -375,6 +1123,28 @@
       "image": "https://vexstockimages.fastly.carvana.io/stockimages/2011_TOYOTA_RAV4_SPORT%20UTILITY%204D_SILVER_stock_desktop_1920x1080.png?v=1645499423.608%3Fwidth%3D600",
       "source": "https://www.carvana.com/vehicle/3549876",
       "title": "2011 Toyota RAV4 | Carvana",
+      "alternates": [
+        {
+          "image": "https://images.classic.com/vehicles/b06baa0b2ddd147380216ddda763f2f4.jpeg?fit=crop&h=676&w=1200",
+          "title": "2011 Toyota RAV4 VIN: 2T3ZF4DVXBW062751 - CLASSIC.COM",
+          "source": "https://www.classic.com/veh/2011-toyota-rav4-standard-2t3zf4dvxbw062751-Wvva77W/"
+        },
+        {
+          "image": "https://images.autotrader.com/hn/c/d2b136fdb6fe410bb1c34c922288ed83.jpg",
+          "title": "Used 2011 Toyota RAV4 for Sale Near Me - Autotrader",
+          "source": "https://www.autotrader.com/cars-for-sale/2011/toyota/rav4"
+        },
+        {
+          "image": "https://media.autoplicity.com/content/vehicle/134981.jpg",
+          "title": "2011 Toyota RAV4 Base Parts & Accessories | Autoplicity.com | Autoplicity",
+          "source": "https://autoplicity.com/2011-toyota-rav4-base-parts"
+        },
+        {
+          "image": "https://photos.carspecs.us/ead138b3414fc1fe603e1f1adad326d849d70a86-2000.jpg",
+          "title": "2011 Toyota RAV4 FWD 4-Door 4-cyl 4-Speed AT Ltd",
+          "source": "https://www.carspecs.us/cars/2011/toyota/rav4/64378"
+        }
+      ],
       "matchedYear": 2011,
       "matchedMake": "Toyota",
       "matchedModel": "RAV4",
@@ -385,6 +1155,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/1323c6cf-6c5d-4f9c-891b-5ffef072d44e/87e91d91-c6ed-4383-8b0b-1f0ac855c09b.png",
       "source": "https://www.cars.com/research/buick-encore_gx-2021/trims/",
       "title": "2021 Buick Encore GX Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/2241ff62-b095-4891-a399-f5c4658ca7b8/4a4da4b6-5b5b-49f6-9c18-e0556dc04bd0.png",
+          "title": "2021 Buick Encore GX Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/buick-encore_gx-2021/specs/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/292e26cd-fd73-4d6d-9392-0b9a663c49f9/ec834db1-5d33-44c3-8b80-54c184d4b9cd.png",
+          "title": "2021 Buick Encore GX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/buick-encore_gx-2021/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/14372/2021-Buick-Encore%20GX-front_14372_032_1845x927_GYM_cropped.png",
+          "title": "2021 Buick Encore GX Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/buick/encore-gx/2021/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/14326/2021-Buick-Encore%20GX-front_14326_032_1845x923_GAZ_cropped.png",
+          "title": "2021 Buick Encore GX Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/buick/encore-gx/2021/"
+        }
+      ],
       "matchedYear": 2021,
       "matchedMake": "Buick",
       "matchedModel": "Encore GX",
@@ -395,6 +1187,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/e596960b-c978-4891-a071-99bd88fe5e04/5013263d-25a1-455b-bac0-c6400a8cfa12.png",
       "source": "https://www.cars.com/research/buick-encore_gx-2023/",
       "title": "2023 Buick Encore GX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/7e50959e-435f-48a8-95de-ca6d4afe1b0a/c34ffa59-f2bc-458a-bf09-9ce786c10088.png",
+          "title": "2023 Buick Encore GX Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/buick-encore_gx-2023/specs/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/b94a7575-5b30-4a4b-8c15-5cec71673566/02ea257b-09bb-4dc6-a9d9-be03800b0215.png",
+          "title": "2023 Buick Encore GX Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/buick-encore_gx-2023/trims/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/e596960b-c978-4891-a071-99bd88fe5e04/8c96f43f-6bde-4b4d-acee-f9d29d91c583.png",
+          "title": "2023 Buick Encore GX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/buick-encore_gx-2023/"
+        },
+        {
+          "image": "https://content.homenetiol.com/6aff1044e8ee47d3a771e056b91746a5.jpg",
+          "title": "Pre-Owned 2023 Buick Encore GX Essence SUV in Cary #P57808 | Hendrick Buick GMC Cary",
+          "source": "https://www.hendrickbuickgmccary.com/inventory/used-2023-buick-encore-gx-essence-all-wheel-drive-suv-kl4mmgsl3pb057808/"
+        }
+      ],
       "matchedYear": 2023,
       "matchedMake": "Buick",
       "matchedModel": "Encore GX",
@@ -405,6 +1219,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/eeb43424-1458-4ac4-951d-cfaa7d3eb5e6/f8e3094f-04c6-4dae-8c65-a2c1f8320a43.png",
       "source": "https://www.cars.com/research/ford-f_150-2019/",
       "title": "2019 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/e00ab909-c260-4aa6-ad90-ce53bfad8234/ce2f175f-9865-4054-995e-a3d6a8586b6f.png",
+          "title": "2019 Ford F-150 Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/specs/403556/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3be5aa02-1e03-4237-9307-473cda9fe69c/354e1c99-5a2b-4aed-ac6c-9211f428404f.png",
+          "title": "2019 Ford F-150 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/trims/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/e00ab909-c260-4aa6-ad90-ce53bfad8234/6e165e91-977a-4ac9-b039-1087eaa97200.png",
+          "title": "2019 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3a67706a-896a-4ec8-a80d-5ebdb0df2328/c5f034b0-eeef-4b3f-8ff6-a0c61cbad581.png",
+          "title": "2019 Ford F-150 Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/specs/"
+        }
+      ],
       "matchedYear": 2019,
       "matchedMake": "Ford",
       "matchedModel": "F150",
@@ -415,6 +1251,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/7f103756-ad4c-4f5f-9f46-7fd481d325a8/665f5e14-8c34-43f9-b038-26569cdb11d0.png",
       "source": "https://www.cars.com/research/nissan-juke-2013/specs/",
       "title": "2013 Nissan Juke Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://www.magnoliabox.com/cdn/shop/products/2644959_1024x1024.jpg?v=1539256085",
+          "title": "2013 Nissan Juke posters & prints by Unknown",
+          "source": "https://www.magnoliabox.com/products/2013-nissan-juke-2644959"
+        },
+        {
+          "image": "https://hips.hearstapps.com/amv-prod-cad-assets.s3.amazonaws.com/vdat/submodels/nissan_juke_nissan-juke_2013-1642631605015.jpg?fill=18%3A11&resize=640%3A%2A",
+          "title": "2013 Nissan Juke  S 5dr Wgn CVT FWD  Features and Specs",
+          "source": "https://www.caranddriver.com/nissan/juke/specs/2013/nissan_juke_nissan-juke_2013"
+        },
+        {
+          "image": "https://cdcssl.ibsrv.net/autodata/images/?img=CDC_CC_EBEBDB_2013NIS017a.jpg&width=536",
+          "title": "2013 Nissan Juke Exterior Pictures",
+          "source": "https://www.carsdirect.com/nissan/juke/2013/pictures/exterior"
+        },
+        {
+          "image": "https://www.automobilesreview.com/gallery/2013-nissan-juke-n-tec-uk/2013-nissan-juke-n-tec-04.jpg",
+          "title": "2013 Nissan Juke 1.5 dCi - Improved Fuel Economy",
+          "source": "https://www.automobilesreview.com/auto-news/2013-nissan-juke-1-5-dci-improved-fuel-economy/67088/"
+        }
+      ],
       "matchedYear": 2013,
       "matchedMake": "Nissan",
       "matchedModel": "JUKE",
@@ -425,6 +1283,28 @@
       "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/13898/2021-Subaru-Impreza-front-view_13898_118_640x480.jpg",
       "source": "https://www.kbb.com/subaru/impreza/2021/sedan-4d/",
       "title": "2021 Subaru Impreza Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/Models/640x480/2021-Subaru-Impreza-Limited.jpg",
+          "title": "2021 Subaru Impreza Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2021/subaru/impreza"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2021SUC04_640/2021SUC040004_640_05.png",
+          "title": "2021 Subaru Impreza-4 Cyl. Sedan 4D Limited AWD Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2021/subaru/impreza-4-cyl/sedan-4d-limited-awd"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2021SUC04_640/2021SUC040236_640_05.png",
+          "title": "2021 Subaru Impreza-4 Cyl. Wagon 5D Sport AWD Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2021/subaru/impreza-4-cyl/wagon-5d-sport-awd"
+        },
+        {
+          "image": "https://pictures.dealer.com/s/stevelewissubaruhadleysne/0834/40ed3e5ddf8b241a593f72684fd2e302x.jpg?imdensity=1&impolicy=downsize_bkpt&w=414",
+          "title": "Used 2021 Subaru Impreza in Hadley, MA | Stock#: SL7037",
+          "source": "https://www.balisesubaruhadley.com/used/Subaru/2021-Subaru-Impreza-5972356eac183dd22c32649e95b31ebf.htm"
+        }
+      ],
       "matchedYear": 2021,
       "matchedMake": "Subaru",
       "matchedModel": "Impreza",
@@ -435,6 +1315,28 @@
       "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/95516762-b6e6-4bd2-b18f-db4dc2dff0f1/f7d41bea-7e58-40fd-8f90-626c8b9b9c93.png",
       "source": "https://www.cars.com/research/ram-2500-2017/",
       "title": "2017 RAM 2500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/aad65501-9d07-4cb0-af93-e395a5ff4bb9/1951e644-3963-4500-8e2b-333a9c58249c.png",
+          "title": "2017 RAM 2500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/ram-2500-2017/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/10576/2017-Ram-2500%20Crew%20Cab-front_10576_032_2400x1800_PW7.png",
+          "title": "2017 Ram 2500 Crew Cab Big Horn Pickup 4D 6 1/3 ft Price, Listings & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/ram/2500-crew-cab/2017/big-horn-pickup-4d-6-1-3-ft/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/10576/2017-Ram-2500%20Crew%20Cab-front-angle4-low_10576_090_640x480.jpg",
+          "title": "2017 Ram 2500 Crew Cab Big Horn Pickup 4D 6 1/3 ft Price, Listings & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/ram/2500-crew-cab/2017/big-horn-pickup-4d-6-1-3-ft/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/10648/2017-Ram-2500%20Crew%20Cab-front-angle3_10648_089_640x480.jpg",
+          "title": "2017 Ram 2500 Crew Cab SLT Pickup 4D 8 ft Price, Listings & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/ram/2500-crew-cab/2017/slt-pickup-4d-8-ft/"
+        }
+      ],
       "matchedYear": 2017,
       "matchedMake": "Ram",
       "matchedModel": "2500",
@@ -445,6 +1347,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/4a8c245f-5479-4017-a6ee-cc4cbbd4b18e/21798c8d-1616-4200-b87b-b4aebe45a116.png",
       "source": "https://www.cars.com/research/acura-mdx-2012/specs/",
       "title": "2012 Acura MDX Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/4a8c245f-5479-4017-a6ee-cc4cbbd4b18e/ba5ad2a6-6482-45b9-a263-392aeaec53e3.png",
+          "title": "2012 Acura MDX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/acura-mdx-2012/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/4a8c245f-5479-4017-a6ee-cc4cbbd4b18e/739eb132-7811-4fd4-a5f6-a826a1175bb9.png",
+          "title": "2012 Acura MDX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/acura-mdx-2012/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/4a8c245f-5479-4017-a6ee-cc4cbbd4b18e/04806661-3efa-4995-b43f-981db1da6842.png",
+          "title": "2012 Acura MDX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/acura-mdx-2012/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/7944/2012-Acura-MDX-front_7944_032_1845x884_WC_cropped.png",
+          "title": "2012 Acura MDX Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/acura/mdx/2012/"
+        }
+      ],
       "matchedYear": 2012,
       "matchedMake": "Acura",
       "matchedModel": "MDX",
@@ -452,9 +1376,31 @@
       "verifiedYearModel": true
     },
     "3GNKBKRS3MS534862": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13417/2021-Chevrolet-Blazer-front_13417_032_1847x869_GAN_cropped.png?downsize=382%3A%2A",
-      "source": "https://www.kbb.com/chevrolet/blazer/2021/",
-      "title": "2021 Chevrolet Blazer Price, Value, Depreciation & Reviews | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/40c150fe-1fbf-425d-a51a-d2b26118f6ca/c70a48bd-1925-4fea-89f9-b2383a7a190f.png",
+      "source": "https://www.cars.com/research/chevrolet-blazer-2021/specs/",
+      "title": "2021 Chevrolet Blazer Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/28e31409-0021-47cf-954d-f30502995597/98b37660-f65c-4a4e-92c7-03249ae01152.png",
+          "title": "2021 Chevrolet Blazer Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-blazer-2021/specs/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13417/2021-Chevrolet-Blazer-front_13417_032_1847x869_GAN_cropped.png?downsize=382%3A%2A",
+          "title": "2021 Chevrolet Blazer Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/blazer/2021/"
+        },
+        {
+          "image": "https://www.hublerbedford.com/assets/stock/expanded/transparent/1280/2021chs09_1280/2021chs090004_1280_05.png?bg-color=FFFFFF&timestamp=0001-01-01T00%3A00%3A00&width=400+400w",
+          "title": "2021 Chevrolet Blazer 2LT Bedford IN | Hubler Chevrolet Buick GMC of Bedford 3GNKBCRS6MS536207",
+          "source": "https://www.hublerbedford.com/used-Bedford-2021-Chevrolet-Blazer-2LT-3GNKBCRS6MS536207"
+        },
+        {
+          "image": "https://images.dealer.com/autodata/us/color/2021/USD10CHS092C0/G1W.jpg?imdensity=1&impolicy=downsize_bkpt&w=1024",
+          "title": "Used 2021 Chevrolet Blazer For Sale at Hertrich Toyota of Milford, DE | VIN: 3GNKBKRS8MS573334",
+          "source": "https://www.hertrichtoyota.com/certified/Chevrolet/2021-Chevrolet-Blazer-dbf869d6ac1852eb4ec8895912726032.htm"
+        }
+      ],
       "matchedYear": 2021,
       "matchedMake": "Chevrolet",
       "matchedModel": "Blazer",
@@ -465,6 +1411,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/a2874eec-b10f-48b2-9c5c-8779ddbfec70/4d7a7566-5944-4e6c-b07e-c5ce021e718c.png",
       "source": "https://www.cars.com/research/toyota-prius_v-2012/",
       "title": "2012 Toyota Prius v - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://hips.hearstapps.com/hmg-prod/amv-prod-cad-assets/images/11q2/395918/2012-toyota-prius-v-first-drive-review-car-and-driver-photo-403592-s-original.jpg?fill=1%3A1&resize=1200%3A%2A",
+          "title": "2012 Toyota Prius V Hybrid First Drive",
+          "source": "https://www.caranddriver.com/reviews/a15123451/2012-toyota-prius-v-first-drive-review/"
+        },
+        {
+          "image": "https://crdms.images.consumerreports.org/c_lfill%2Cw_720%2Cq_auto%2Cf_auto/prod/cars/chrome/white/2012TOY010b_640_01",
+          "title": "2012 Toyota Prius V Reliability - Consumer Reports",
+          "source": "https://www.consumerreports.org/cars/toyota/prius-v/2012/reliability"
+        },
+        {
+          "image": "https://cdn05.carsforsale.com/008c45466068f6aab10e603e107d305c58/2012-toyota-prius-252520v-two.jpg?format=&height=576&sig=5978a3ea5ade646f&width=720",
+          "title": "2012 Toyota Prius v for sale in Troy, OH - Independent Auto Sales",
+          "source": "https://www.independentautosales.com/Inventory/Details/d74fc242-509e-41d0-9144-79e8c2c8a39c"
+        },
+        {
+          "image": "https://s1.cdn.autoevolution.com/images/gallery/TOYOTA-Prius-v-Prius-5660_58.jpg",
+          "title": "2012 Toyota Prius V/Prius+ Specs, Performance & Photos - autoevolution",
+          "source": "https://www.autoevolution.com/cars/toyota-prius-v-prius-2011.html"
+        }
+      ],
       "matchedYear": 2012,
       "matchedMake": "Toyota",
       "matchedModel": "Prius V",
@@ -472,9 +1440,31 @@
       "verifiedYearModel": true
     },
     "5FRYD3H40GB018279": {
-      "image": "https://platform.cstatic-images.com/in/v2/b767bef0-3540-45bd-a759-30c14d75dd50/da71c3ad-c5c8-4501-a40f-0d6ad524763a/RV2zk2N08clswqPhayfKoSMh4EQ.jpg",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/a60c0d77-d2d4-44ae-b34e-b52829fe5ec3/253f07fb-7043-4e1f-84cb-661705d7b8a3.png",
       "source": "https://www.cars.com/research/acura-mdx-2016/",
       "title": "2016 Acura MDX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/b767bef0-3540-45bd-a759-30c14d75dd50/da71c3ad-c5c8-4501-a40f-0d6ad524763a/RV2zk2N08clswqPhayfKoSMh4EQ.jpg",
+          "title": "2016 Acura MDX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/acura-mdx-2016/"
+        },
+        {
+          "image": "https://img2.carmax.com/assets/mmy-acura-mdx-2016/image/1.jpg?height=600&width=800",
+          "title": "2016 Acura MDX review, photos & specs | CarMax",
+          "source": "https://www.carmax.com/research/acura/mdx/2016"
+        },
+        {
+          "image": "https://img2.carmax.com/assets/mmy-acura-mdx-2016/image/1.jpg?height=450&width=800",
+          "title": "2016 Acura MDX review, photos & specs | CarMax",
+          "source": "https://www.carmax.com/research/acura/mdx/2016"
+        },
+        {
+          "image": "https://cdn-ds.com/chrome/2016-Acura-MDX-AcuraWatch-Plus-Package-Chantilly-VA/seo/MzI0ODgwXk1lZGlhIEdhbGxlcnk/pr1v_JF58quA4V1s_e0seUp1V3X5_6HfsnBYDboNRvNDWLT76ysyG3YF1jbvXMaU7ezxqD9UuHs1HAdnqlHH40icqUnkoOwxX7OHiLrZfDAAFCYgghSapj718iDKC7Gb9bg0cp3VfK0gURzmLe81ulGORNDKVRHIqUKhj4UAUu_aP515SWeVjph1a45FeFcIqzdgfzkZGRaTa_RA7weCEw/cc_2016ACS110009_01_1280_SI.jpg",
+          "title": "Used 2016 Acura Mdx Acurawatch Plus Package Chantilly VA",
+          "source": "https://www.preciseautomotivegroup.com/vehicle-details/used-2016-acura-mdx-acurawatch-plus-package-chantilly-va-id-64725901"
+        }
+      ],
       "matchedYear": 2016,
       "matchedMake": "Acura",
       "matchedModel": "MDX",
@@ -485,6 +1475,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/453321e2-d7e0-4a20-aa88-a810c9751608/1025591a-2974-4270-b0cd-cd38823850a7.png",
       "source": "https://www.cars.com/research/hyundai-accent-2016/",
       "title": "2016 Hyundai Accent - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2016HYC010007_640/2016HYC010007_640_05.png",
+          "title": "2016 Hyundai Accent Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2016/hyundai/accent"
+        },
+        {
+          "image": "https://image-cdn.beforward.jp/large/201806/997244/BF862299_5e6829.jpg",
+          "title": "Used 2016 HYUNDAI ACCENT  1.6 GDi for Sale BF862299 - BE FORWARD",
+          "source": "https://sp.beforward.jp/es/hyundai/accent/bf862299/id/997244/"
+        },
+        {
+          "image": "https://mkt-vehicleimages-prd.autotradercdn.ca/photos/chrome/Expanded/White/2016HYC010006/2016HYC01000605.jpg?w=400",
+          "title": "2016  Hyundai  Accent in Canada - Canadian Prices, Trims, Specs, Photos, Recalls | AutoTrader.ca",
+          "source": "https://www.autotrader.ca/research/hyundai/accent/2016/"
+        },
+        {
+          "image": "https://crdms.images.consumerreports.org/c_lfill%2Cw_768%2Cq_auto%2Cf_auto/prod/cars/chrome/white/2016HYC010002_1280_05",
+          "title": "Photos & Video: 2016 Hyundai Accent Photos & Video - Consumer Reports",
+          "source": "https://www.consumerreports.org/cars/hyundai/accent/2016/photos-and-video/"
+        }
+      ],
       "matchedYear": 2016,
       "matchedMake": "Hyundai",
       "matchedModel": "Accent",
@@ -492,9 +1504,31 @@
       "verifiedYearModel": true
     },
     "5NPD74LF8KH433785": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/ExtSpP/13174/2019-Hyundai-Elantra-360SpinFrame_13174_028_2400x1800.png",
-      "source": "https://www.kbb.com/hyundai/elantra/2019/sel-sedan-4d/",
-      "title": "2019 Hyundai Elantra SEL Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/94d0d9e3-8f39-41fa-815e-52a65edb0e4d/e571abff-9e24-49d4-8678-bf834b3f8e72.png",
+      "source": "https://www.cars.com/research/hyundai-elantra-2019/trims/",
+      "title": "2019 Hyundai ELANTRA Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/71642c54-391e-4603-b819-83aaad17d296/77c0ddde-3fba-4481-a26c-9ed807ad8776.png",
+          "title": "2019 Hyundai ELANTRA - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/hyundai-elantra-2019/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/ExtSpP/13174/2019-Hyundai-Elantra-360SpinFrame_13174_028_2400x1800.png",
+          "title": "2019 Hyundai Elantra SEL Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/hyundai/elantra/2019/sel-sedan-4d/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2019HYC02_640/2019HYC020069_640_05.png",
+          "title": "2019 Hyundai Elantra Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2019/hyundai/elantra/exterior-photos"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2019HYC02_640/2019HYC020086_640_07.png",
+          "title": "2019 Hyundai Elantra Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2019/hyundai/elantra/exterior-photos"
+        }
+      ],
       "matchedYear": 2019,
       "matchedMake": "Hyundai",
       "matchedModel": "Elantra",
@@ -505,6 +1539,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/f1f47856-32e9-4a4c-a4a5-e9f0a0309bc8/a49f8844-53b7-42be-a7c5-3c5dd3299cb1.png",
       "source": "https://www.cars.com/research/gmc-canyon-2020/trims/",
       "title": "2020 GMC Canyon Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/dd4dddc5-5006-4685-ba89-21538a332203/63e2549e-ca9a-405c-bda6-90042a5aeef1.png",
+          "title": "Used 2020 GMC Canyon Trucks for Sale Near Nashville, TN | Cars.com",
+          "source": "https://www.cars.com/shopping/gmc-canyon-2020/nashville-tn/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/f071124c-0f6b-40ea-bb51-daf405c2b1a5/5bda1d77-f464-4c5e-b29d-558d12c1c0e8.png",
+          "title": "2020 GMC Canyon - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/gmc-canyon-2020/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/f071124c-0f6b-40ea-bb51-daf405c2b1a5/900ac6ea-c8a9-4ebb-9f7a-3ae12494810b.png",
+          "title": "2020 GMC Canyon - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/gmc-canyon-2020/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/Models/640x480/2020-GMC-Canyon-2WDSLE.jpg",
+          "title": "2020 GMC Canyon Crew Cab SLE 2WD Price with Options - JD Power",
+          "source": "https://www.jdpower.com/cars/2020/gmc/canyon/crew-cab-sle-2wd/optional-equipment"
+        }
+      ],
       "matchedYear": 2020,
       "matchedMake": "GMC",
       "matchedModel": "Canyon",
@@ -515,6 +1571,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/f7b51cda-5b25-4b40-b5a9-3428072fd895/26fb87db-8b73-4018-a0ee-9697aad002df.png",
       "source": "https://www.cars.com/research/toyota-camry-2004/",
       "title": "2004 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/f7b51cda-5b25-4b40-b5a9-3428072fd895/78ce83b8-cc6c-4586-87c7-6b736d514994.png",
+          "title": "2004 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/toyota-camry-2004/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/f7b51cda-5b25-4b40-b5a9-3428072fd895/e4b4cafe-3c09-4f25-9c11-6dbd7cfabd90.png",
+          "title": "2004 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/toyota-camry-2004/"
+        },
+        {
+          "image": "https://cdn05.carsforsale.com/00f956d22791e12cb4c1f752f4942f0cf3/800x600/2004-toyota-camry-le-4dr-sedan.jpg",
+          "title": "2004 Toyota Camry For Sale In Greensboro, NC - Carsforsale.com\u00ae",
+          "source": "https://www.carsforsale.com/2004-toyota-camry-for-sale-in-greensboro-nc-C142999-L110912"
+        },
+        {
+          "image": "https://d3kmoxju39w6te.cloudfront.net/2b1f93292d7d09d2217e9b50444885a9/img_1_lg.jpg",
+          "title": "2004-Toyota-Camry-LE",
+          "source": "https://nucar.com/vehicle/2b1f93292d7d09d2217e9b50444885a9/2004-Toyota-Camry-LE"
+        }
+      ],
       "matchedYear": 2004,
       "matchedMake": "Toyota",
       "matchedModel": "Camry",
@@ -525,6 +1603,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/df42a0a5-d1fd-46bb-9999-dfa58e1b137b/128d7143-66f2-43f4-be1d-94151b6af783.png",
       "source": "https://www.cars.com/research/toyota-prius-2010/",
       "title": "2010 Toyota Prius - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://images.hgmsites.net/med/toyota_100182176_m.jpg",
+          "title": "2010 Toyota Prius: On the Road, And In Social Media Too",
+          "source": "https://www.greencarreports.com/news/1038768_2010-toyota-prius-on-the-road-and-in-social-media-too"
+        },
+        {
+          "image": "https://media.toyota.ca/content/dam/media-toyota/toyota-models/prius/2010-toyota-prius/10Prius004_tci_-_en.jpg",
+          "title": "2010 Toyota Prius",
+          "source": "https://media.toyota.ca/en/albums/2010/2010-toyota-prius.html"
+        },
+        {
+          "image": "https://static.cargurus.com/images/forsale/2025/10/06/04/02/2010_toyota_prius-pic-4415083562426510438-1024x768.jpeg",
+          "title": "Used 2010 Toyota Prius for Sale near Mississauga, ON - CarGurus.ca",
+          "source": "https://www.cargurus.ca/Cars/l-Used-2010-Toyota-Prius-Mississauga-c21644_L412535"
+        },
+        {
+          "image": "https://media.toyota.ca/content/dam/media-toyota/toyota-models/prius/2010-toyota-prius/10Prius001a.jpg",
+          "title": "2010 Toyota Prius",
+          "source": "https://media.toyota.ca/en/albums/2010/2010-toyota-prius.html"
+        }
+      ],
       "matchedYear": 2010,
       "matchedMake": "Toyota",
       "matchedModel": "Prius",
@@ -535,6 +1635,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b0f451ce-e08e-4ee2-89dc-9a088439e9d3/beef42cc-c8c1-4ad0-9647-48b80248d181.png",
       "source": "https://www.cars.com/research/kia-optima-2013/",
       "title": "2013 Kia Optima - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://www.executiveautori.com/imagetag/1451/main/l/Used-2013-KIA-OPTIMA-LX-LX.jpg",
+          "title": "Used 2013 KIA OPTIMA LX LX For Sale ($7,750) | Executive Auto Sales Stock #3132",
+          "source": "https://www.executiveautori.com/used-vehicle-2013-kia-optima-lx-lx-c-1451.htm"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/dealer/2013-Kia-Optima-EX-5XXGN4A71DG224689-hnetauto_5XXGN4A71DG224689_9042698-3a5b2748aa332db669bf7583ed1028e2.jpg?height=480&width=640",
+          "title": "Used 2013 Kia Optima For Sale Near Me | Auto Navigator",
+          "source": "https://www.capitalone.com/cars/used-2013-kia-optima"
+        },
+        {
+          "image": "https://www.executiveautori.com/imagetag/1292/main/l/Used-2013-KIA-OPTIMA-SXL-SXl.jpg",
+          "title": "Used 2013 KIA OPTIMA SXL SXl For Sale ($11,777) | Executive Auto Sales Stock #2872",
+          "source": "https://www.executiveautori.com/used-vehicle-2013-kia-optima-sx-sx-c-1292.htm"
+        },
+        {
+          "image": "https://www.executiveautori.com/imagetag/1451/2/l/Used-2013-KIA-OPTIMA-LX-LX.jpg",
+          "title": "Used 2013 KIA OPTIMA LX LX For Sale ($7,750) | Executive Auto Sales Stock #3132",
+          "source": "https://www.executiveautori.com/used-vehicle-2013-kia-optima-lx-lx-c-1451.htm"
+        }
+      ],
       "matchedYear": 2013,
       "matchedMake": "Kia",
       "matchedModel": "Optima",
@@ -542,9 +1664,31 @@
       "verifiedYearModel": true
     },
     "JN8AZ2NF0J9662536": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/12549/2018-INFINITI-QX80-front-view_12549_118_640x480.jpg",
-      "source": "https://www.kbb.com/infiniti/qx80/2018/",
-      "title": "2018 INFINITI QX80 Price, Value, Depreciation & Reviews | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/bf3b3c96-96fe-4578-9210-22bb6f267e01/6eef7bfb-d0b8-41ac-be87-f25aa36cbacc.png",
+      "source": "https://www.cars.com/research/infiniti-qx80-2018/",
+      "title": "2018 INFINITI QX80 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/bf3b3c96-96fe-4578-9210-22bb6f267e01/0dc502c1-b19a-459a-8701-a036fcd72043.png",
+          "title": "2018 INFINITI QX80 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/infiniti-qx80-2018/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/12549/2018-INFINITI-QX80-front-view_12549_118_640x480.jpg",
+          "title": "2018 INFINITI QX80 Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/infiniti/qx80/2018/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/Models/640x480/2018-INFINITI-QX80-Base.jpg",
+          "title": "2018 INFINITI QX80 Utility 4D AWD V8 Price with Options - JD Power",
+          "source": "https://www.jdpower.com/cars/2018/infiniti/qx80/utility-4d-awd-v8/optional-equipment"
+        },
+        {
+          "image": "https://vexstockimages.fastly.carvana.io/stockimages/2018_INFINITI_QX80_SPORT%20UTILITY%204D_SILVER_stock_desktop_1920x1080.png?v=1645558848.279%3Fwidth%3D600",
+          "title": "2018 INFINITI QX80 | Carvana",
+          "source": "https://www.carvana.com/vehicle/3003433"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "INFINITI",
       "matchedModel": "QX80",
@@ -555,6 +1699,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/43d349c0-8d67-4053-89d1-74d8295ba25a/1090e5ce-8974-4d7c-b976-51f05121a477.png",
       "source": "https://www.cars.com/research/ford-edge-2014/trims/",
       "title": "2014 Ford Edge Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/4b52c13d-e41b-4d98-8f7f-aa5dcd9f534e/5de52656-72dc-4a68-8e63-fdafbf85f0fd.png",
+          "title": "2014 Ford Edge - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/ford-edge-2014/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/e8b80982-9480-475b-b45e-5de171f7d2d1/8ea41f10-2dc1-4344-8c7b-f17cc8386d49.png",
+          "title": "2014 Ford Edge Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/ford-edge-2014/specs/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/9524/2014-Ford-Edge-front-view_9524_118_640x480.jpg",
+          "title": "2014 Ford Edge Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/ford/edge/2014/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2014FRD003b_640/2014FRD003b_640_05.png",
+          "title": "2014 Ford EDGE-V6 Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2014/ford/edge/exterior-photos"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Ford",
       "matchedModel": "Edge",
@@ -565,6 +1731,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/33cd2589-c4f2-40da-8446-f2d84812f6fb/4d0c44e6-84d1-4ed9-a67e-1d5b697f94f4.png",
       "source": "https://www.cars.com/research/dodge-challenger-2022/trims/",
       "title": "2022 Dodge Challenger Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/839a602e-1261-46dd-a495-12313c341cac/c2a88e73-4dd3-4085-94c4-5d20477ccd00.png",
+          "title": "2022 Dodge Challenger - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/dodge-challenger-2022/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/Models/640x480/2022-Dodge-Challenger-GT.jpg",
+          "title": "2022 Dodge Challenger Coupe 2D GT AWD V6 Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2022/dodge/challenger/coupe-2d-gt-awd-v6"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2022DOC19_640/2022DOC191794789_640_05.png",
+          "title": "2022 Dodge Challenger Coupe 2D GT AWD V6 Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2022/dodge/challenger/coupe-2d-gt-awd-v6"
+        },
+        {
+          "image": "https://di-uploads-pod21.dealerinspire.com/rairdoncdjrkirkland/uploads/2021/11/2021-Dodge-Challenger-White-Knuckle.jpeg",
+          "title": "2022 Dodge Challenger - Muscle Car Details and Specs - Rairdon's CJDR",
+          "source": "https://www.dodgechryslerjeepofkirkland.com/2022-dodge-challenger-specials-deals-lease-offers/"
+        }
+      ],
       "matchedYear": 2022,
       "matchedMake": "Dodge",
       "matchedModel": "Challenger",
@@ -575,6 +1763,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c9eb915f-77e7-4d01-b7f4-bb4e3669a99f/33a9afb2-1cf0-4ad6-bc90-820e0f98f6cc.png",
       "source": "https://www.cars.com/research/volvo-xc60-2020/specs/",
       "title": "2020 Volvo XC60 Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/12191/2020-Volvo-XC60-front_12191_032_2400x1800_707.png",
+          "title": "2020 Volvo XC60 Consumer Reviews & Ratings | Kelley Blue Book",
+          "source": "https://www.kbb.com/volvo/xc60/2020/consumer-reviews/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2020VOS02_640/2020VOS020006_640_07.png",
+          "title": "2020 Volvo XC60 Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2020/volvo/xc60/exterior-photos"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2020VOS04_640/2020VOS040018_640_02.png",
+          "title": "2020 Volvo XC60 Utility 4D T6 Momentum AWD Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2020/volvo/xc60/utility-4d-t6-momentum-awd"
+        },
+        {
+          "image": "https://www.ccsmotors.com/imagetag/422/2/l/Used-2020-Volvo-XC60-T5-Momentum.jpg",
+          "title": "2020 Volvo XC60 T5 Momentum  Stock # 010255544 for sale near Oyster Bay, NY | NY Volvo Dealer",
+          "source": "https://www.ccsmotors.com/2020-volvo-xc60-t5-momentum-c-422.htm"
+        }
+      ],
       "matchedYear": 2020,
       "matchedMake": "Volvo",
       "matchedModel": "XC60",
@@ -585,6 +1795,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/eeb43424-1458-4ac4-951d-cfaa7d3eb5e6/f8e3094f-04c6-4dae-8c65-a2c1f8320a43.png",
       "source": "https://www.cars.com/research/ford-f_150-2019/",
       "title": "2019 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/e00ab909-c260-4aa6-ad90-ce53bfad8234/ce2f175f-9865-4054-995e-a3d6a8586b6f.png",
+          "title": "2019 Ford F-150 Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/specs/403556/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3be5aa02-1e03-4237-9307-473cda9fe69c/354e1c99-5a2b-4aed-ac6c-9211f428404f.png",
+          "title": "2019 Ford F-150 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/trims/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/e00ab909-c260-4aa6-ad90-ce53bfad8234/6e165e91-977a-4ac9-b039-1087eaa97200.png",
+          "title": "2019 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3a67706a-896a-4ec8-a80d-5ebdb0df2328/c5f034b0-eeef-4b3f-8ff6-a0c61cbad581.png",
+          "title": "2019 Ford F-150 Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2019/specs/"
+        }
+      ],
       "matchedYear": 2019,
       "matchedMake": "Ford",
       "matchedModel": "F150",
@@ -595,6 +1827,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/69c5d4fb-f868-428a-99c6-505266065780/a3ea9cc1-462f-4b0f-9d95-6632c40faf57.png",
       "source": "https://www.cars.com/research/volkswagen-tiguan-2020/",
       "title": "2020 Volkswagen Tiguan - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/cd32fe5d-9d41-4f5b-91cf-4f6b157a6317/25f37c76-273b-47c5-8f4f-4564b222bffb.png",
+          "title": "2020 Volkswagen Tiguan Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/volkswagen-tiguan-2020/trims/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2020VWS03_640/2020VWS030052_640_07.png",
+          "title": "2020 Volkswagen Tiguan Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2020/volkswagen/tiguan/exterior-photos"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2020VWS03_640/2020VWS030111_640_07.png",
+          "title": "2020 Volkswagen Tiguan Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2020/volkswagen/tiguan/exterior-photos"
+        },
+        {
+          "image": "https://1s-photomanager-prd.autotradercdn.ca/photos/stock/2020/e47a1bff-9f66-4c6f-abe0-51e417ca178f.jpg?h=600&w=800",
+          "title": "2020 Volkswagen Tiguan \u00bb Company of Cars",
+          "source": "https://www.companyofcars.com/listings/2020-volkswagen-tiguan-3/"
+        }
+      ],
       "matchedYear": 2020,
       "matchedMake": "Volkswagen",
       "matchedModel": "Tiguan",
@@ -605,6 +1859,28 @@
       "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/11854/2017-BMW-5%20Series-front_11854_032_1836x740_300_cropped.png?downsize=382%3A%2A",
       "source": "https://www.kbb.com/bmw/5-series/2017/",
       "title": "2017 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/11854/2017-BMW-5%20Series-front_11854_032_2400x1800_A83_nologo.png",
+          "title": "2017 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/bmw/5-series/2017/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/11854/2017-BMW-5%20Series-front_11854_032_1836x740_A90_cropped.png",
+          "title": "2017 BMW 5 Series Consumer Reviews & Ratings | Kelley Blue Book",
+          "source": "https://www.kbb.com/bmw/5-series/2017/consumer-reviews/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/11854/2017-BMW-5%20Series-front_11854_032_2400x1800_668_nologo.png",
+          "title": "2017 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/bmw/5-series/2017/"
+        },
+        {
+          "image": "https://images.hgmsites.net/hug/2017-bmw-5-series_100577006_h.jpg",
+          "title": "2017 BMW 5-Series first drive review: playing the middle",
+          "source": "https://www.motorauthority.com/news/1108361_2017-bmw-5-series-first-drive-review-playing-the-middle"
+        }
+      ],
       "matchedYear": 2017,
       "matchedMake": "BMW",
       "matchedModel": "5-Series",
@@ -615,6 +1891,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/84f446e1-33a9-4dff-8623-0700de3df128/bb4a5a54-0d05-42b5-b9ef-dbe027b1aca4.png",
       "source": "https://www.cars.com/research/cadillac-cts-2013/trims/",
       "title": "2013 Cadillac CTS Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/691df782-a304-479b-959d-b7799811e8f4/e63383f6-7451-450d-8571-10460ba0e46c.png",
+          "title": "2013 Cadillac CTS - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/cadillac-cts-2013/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/4eae0bf7-3c25-460b-9408-6c65144394de/bf30990a-e22b-4987-adb6-6ebedb1918c4.png",
+          "title": "2013 Cadillac CTS Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/cadillac-cts-2013/trims/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8387/2013-Cadillac-CTS-front_8387_032_2400x1800_GBE_nologo.png",
+          "title": "2013 Cadillac CTS Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/cadillac/cts/2013/"
+        },
+        {
+          "image": "https://carfax-vrs.imgix.net/2013-Cadillac-CTS-EX-400879373-27.png?auto=enhance&auto=format&fit=clip&q=50&w=640",
+          "title": "2013 Cadillac CTS Review, Pricing, and Specs | CARFAX",
+          "source": "https://www.carfax.com/Research-2013-Cadillac-CTS_z897"
+        }
+      ],
       "matchedYear": 2013,
       "matchedMake": "Cadillac",
       "matchedModel": "CTS",
@@ -625,6 +1923,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c9090bf2-8c55-40b5-b53e-a35299c33dc3/0008c445-dfd8-426b-8e9b-a7467dcebb43.png",
       "source": "https://www.cars.com/research/gmc-yukon-2016/trims/",
       "title": "2016 GMC Yukon Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/675cd1c8-ab09-47a4-ae09-90a36d9f3143/1bcfe40e-3819-4ae7-be9a-57ae194e8553.png",
+          "title": "2016 GMC Yukon Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/gmc-yukon-2016/specs/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/10695/2016-GMC-Yukon-front_10695_032_2400x1800_GXG.png",
+          "title": "2016 GMC Yukon Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/gmc/yukon/2016/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/house/2016/2016-GMC-Yukon-FrontSide_GMYUK1601_640x480.jpg",
+          "title": "2016 GMC Yukon Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/gmc/yukon/2016/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2016GMS030002_640/2016GMS030002_640_01.png",
+          "title": "2016 GMC Yukon Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2016/gmc/yukon"
+        }
+      ],
       "matchedYear": 2016,
       "matchedMake": "GMC",
       "matchedModel": "Yukon",
@@ -635,6 +1955,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/96e3e898-d86d-4f0f-b2fe-c49b90a92819/357b4415-3455-411d-8792-bd1cc8013335.png",
       "source": "https://www.cars.com/research/ford-ranger-2021/",
       "title": "2021 Ford Ranger - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/14908/2021-Ford-Ranger%20SuperCrew-front_14908_032_2400x1800_YZ_nologo.png?downsize=750%3A%2A",
+          "title": "2021 Ford Ranger Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/ford/ranger/2021/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2021FOT14_640/2021FOT140006_640_07.png",
+          "title": "2021 Ford Ranger Exterior Photos | J.D. Power",
+          "source": "https://www.jdpower.com/cars/2021/ford/ranger/exterior-photos"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2021FOT14_640/2021FOT140022_640_07.png",
+          "title": "2021 Ford Ranger Exterior Photos | J.D. Power",
+          "source": "https://www.jdpower.com/cars/2021/ford/ranger/exterior-photos"
+        },
+        {
+          "image": "https://www.e-autoplaza.net/assets/stock/colormatched_01/transparent/1280/cc_2021fot14_01_1280/cc_2021fot140013_01_1280_m7.png?bg-color=FFFFFF&timestamp=0001-01-01T00%3A00%3A00&width=800+800w",
+          "title": "2021 Ford Ranger LARI Brookings SD | Einspahr Auto Plaza - Ford 1FTER4FH7MLD61231",
+          "source": "https://www.e-autoplaza.net/used-Brookings-2021-Ford-Ranger-LARI-1FTER4FH7MLD61231"
+        }
+      ],
       "matchedYear": 2021,
       "matchedMake": "Ford",
       "matchedModel": "Ranger",
@@ -642,9 +1984,31 @@
       "verifiedYearModel": true
     },
     "WAUHGAFC6GN095924": {
-      "image": "https://www.edmunds.com/assets/m/for-sale/c3-wauhgbfc5gn037213/img-1-600x400.jpg",
-      "source": "https://www.edmunds.com/2016-audi-a6-30t-prestige-quattro/",
-      "title": "2016 Audi A6 3.0T Prestige quattro for Sale Near Me | Edmunds",
+      "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2016AUC020001_640/2016AUC020001_640_07.png",
+      "source": "https://www.jdpower.com/cars/2016/audi/a6/exterior-photos",
+      "title": "2016 Audi A6-V6 Exterior Photos | JD Power",
+      "alternates": [
+        {
+          "image": "https://di-uploads-pod3.dealerinspire.com/vindeversautohausofsylvania/uploads/2015/07/2016-Audi-A6-profile.jpg",
+          "title": "2016 Audi A6 Sylvania Toledo | Vin Devers Autohaus",
+          "source": "https://www.vindevers.com/models/2016-audi-a6/"
+        },
+        {
+          "image": "https://cdn.motor1.com/images/mgl/lOBMl/s1/2016-audi-a6-review.jpg",
+          "title": "Review: 2016 Audi A6 2.0T Quattro",
+          "source": "https://www.motor1.com/reviews/65024/review-2016-audi-a6-20t-quattro/"
+        },
+        {
+          "image": "https://icdn-1.motor1.com/images/mgl/b8Zxl/s1/2016-audi-a6-review.jpg",
+          "title": "Review: 2016 Audi A6 2.0T Quattro",
+          "source": "https://www.motor1.com/reviews/65024/review-2016-audi-a6-20t-quattro/"
+        },
+        {
+          "image": "https://crdms.images.consumerreports.org/c_lfill%2Cw_768%2Cq_auto%2Cf_auto/prod/cars/chrome/white/2016AUC020001_1280_05",
+          "title": "Photos & Video: 2016 Audi A6 Photos & Video - Consumer Reports",
+          "source": "https://www.consumerreports.org/cars/audi/a6/2016/photos-and-video/"
+        }
+      ],
       "matchedYear": 2016,
       "matchedMake": "Audi",
       "matchedModel": "A6",
@@ -655,6 +2019,28 @@
       "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8333/2013-Jeep-Wrangler-front_8333_032_2400x1800_PW7.png?crop=1.0xw%3A0.90xh%3Bleft%2Ctop&downsize=600%3A%2A&interpolation=high-quality",
       "source": "https://www.kbb.com/jeep/wrangler/2013/sport-suv-2d/",
       "title": "2013 Jeep Wrangler Sport SUV 2D Price, Listings & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8333/2013-Jeep-Wrangler-front_8333_032_2400x1800_PBU.png",
+          "title": "2013 Jeep Wrangler Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/wrangler/2013/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8333/2013-Jeep-Wrangler-front_8333_032_2400x1800_PKT_nologo.png",
+          "title": "2013 Jeep Wrangler Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/wrangler/2013/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/8333/2013-Jeep-Wrangler-front-angle6_8333_116_640x480.jpg",
+          "title": "2013 Jeep Wrangler Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/wrangler/2013/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/8333/2013-Jeep-Wrangler-front-angle3_8333_089_640x480.jpg",
+          "title": "2013 Jeep Wrangler Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/wrangler/2013/"
+        }
+      ],
       "matchedYear": 2013,
       "matchedMake": "Jeep",
       "matchedModel": "Wrangler",
@@ -665,6 +2051,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/523aeadc-d9c7-4cee-9b30-b8965cc3169a/0204e824-2c7c-4b7c-9b4e-e3e1a1e00fcd.png",
       "source": "https://www.cars.com/research/ford-edge-2018/",
       "title": "2018 Ford Edge - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2018FOS150001_640/2018FOS150001_640_05.png",
+          "title": "2018 Ford Edge-4 Cyl. Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2018/ford/edge/exterior-photos"
+        },
+        {
+          "image": "https://images.hgmsites.net/med/2018-ford-edge-sel-fwd-front-exterior-view_100641722_m.jpg",
+          "title": "2018 Ford Edge Review, Ratings, Specs, Prices, and Photos - The Car Connection",
+          "source": "https://www.thecarconnection.com/overview/ford_edge_2018"
+        },
+        {
+          "image": "https://fastly.clutch.ca/stc-photos/f7c96563-4be1-4ed5-9a6a-eb1cbe2640e9.png?class=small",
+          "title": "2018 Ford Edge | Clutch",
+          "source": "https://www.clutch.ca/vehicles/71390"
+        },
+        {
+          "image": "https://www.southwestford.com/assets/stock/expanded/transparent/1280/2018fos150001_1280/2018fos150001_1280_05.png?bg-color=FFFFFF&timestamp=0001-01-01T00%3A00%3A00&width=400+400w",
+          "title": "2018 Ford Edge SEL Weatherford TX | SouthWest Ford 2FMPK3J91JBB85906",
+          "source": "https://www.southwestford.com/used-Weatherford-2018-Ford-Edge-SEL-2FMPK3J91JBB85906"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Ford",
       "matchedModel": "Edge",
@@ -675,6 +2083,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/f748fe8d-3dc8-4eed-a65b-76152b9c4182/bb998f47-2b3c-4e15-b086-fac6c99c0d1b.png",
       "source": "https://www.cars.com/research/nissan-titan-2008/",
       "title": "2008 Nissan Titan - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/17c24977-9064-4e4f-aad8-d6a5c3fbac9f/cbe0b75d-af34-4d4f-9736-8266086b5b55.png",
+          "title": "2008 Nissan Titan - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/nissan-titan-2008/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c5607c71-85b6-475d-98ba-0cf2801033be/a809101d-1598-4f92-9358-c96ec1a4446d.png",
+          "title": "2008 Nissan Titan Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/nissan-titan-2008/specs/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/17c24977-9064-4e4f-aad8-d6a5c3fbac9f/56972af0-2592-497e-b71c-b0c53b9bd863.png",
+          "title": "2008 Nissan Titan - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/nissan-titan-2008/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/a81342b5-f7e3-417f-b73b-1f0375a6bbc1/62c17613-d797-40b1-8d8f-9a5c409a0db0.png",
+          "title": "2008 Nissan Titan Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/nissan-titan-2008/trims/"
+        }
+      ],
       "matchedYear": 2008,
       "matchedMake": "Nissan",
       "matchedModel": "Titan",
@@ -685,6 +2115,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3a0403a0-3cda-4d0d-98df-040f03cb3c32/d2c69514-4d2e-4e3c-9360-914c10da5b3e.png",
       "source": "https://www.cars.com/research/chevrolet-silverado_3500-2018/specs/",
       "title": "2018 Chevrolet Silverado 3500 Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3a0403a0-3cda-4d0d-98df-040f03cb3c32/f608bccd-d2f8-490a-8c50-d4115a30a8d2.png",
+          "title": "2018 Chevrolet Silverado 3500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-silverado_3500-2018/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/6a79e516-ab8d-422d-9636-54d5927d7aa8/92dc8340-cc3c-4021-b67d-e07ce85a170e.png",
+          "title": "2018 Chevrolet Silverado 3500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-silverado_3500-2018/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/12010/2018-Chevrolet-Silverado%203500%20HD%20Crew%20Cab-front_12010_032_1813x784_GAZ_cropped.png?downsize=391%3A%2A",
+          "title": "2018 Chevrolet Silverado 3500 HD Crew Cab Specs & Feature Comparisons | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/silverado-3500-hd-crew-cab/2018/specs/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/Models/640x480/2018-Chevrolet-Silverado3500HD-LT.jpg",
+          "title": "2018 Chevrolet Silverado 3500 Regular Cab LT 4WD Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2018/chevrolet/silverado-3500hd/regular-cab-lt-4wd"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Chevrolet",
       "matchedModel": "SILVERADO 3500",
@@ -692,9 +2144,31 @@
       "verifiedYearModel": true
     },
     "4S4BRCKC2C3250913": {
-      "image": "https://file.kbb.com/kbb/vehicleimage/housenew/640x480/2012/2012-subaru-outback-frontside_suout111.jpg",
-      "source": "https://www.kbb.com/subaru/outback/2012/25i-limited-wagon-4d/",
-      "title": "2012 Subaru Outback 2.5i Limited Wagon 4D Price, Listings & Reviews | Kelley Blue Book",
+      "image": "https://cdcssl.ibsrv.net/autodata/images/?img=CAC20SUC022E0135.jpg&width=660",
+      "source": "https://www.carsdirect.com/subaru/outback/2012/pictures",
+      "title": "2012 Subaru Outback Pictures",
+      "alternates": [
+        {
+          "image": "https://crdms.images.consumerreports.org/c_lfill%2Cw_768%2Cq_auto%2Cf_auto/prod/cars/chrome/white/2012SUB005a_640_01",
+          "title": "Photos & Video: 2012 Subaru Outback Photos & Video - Consumer Reports",
+          "source": "https://www.consumerreports.org/cars/subaru/outback/2012/photos-and-video/"
+        },
+        {
+          "image": "https://trademe.tmcdn.co.nz/photoserver/full/2267234597.jpg",
+          "title": "2012 Subaru Outback 2.5I EYESIGHT | Trade Me Motors",
+          "source": "https://www.trademe.co.nz/a/motors/cars/subaru/outback/listing/5646405245?srsltid=AfmBOor0Ile0CY_YWdiX48_NsNrBy3WnInlu0RG5WxCOW4Bgd4Bzi_tO"
+        },
+        {
+          "image": "https://carclubsusa.com/photos/model_year_item/subaru-outback-2012.jpg",
+          "title": "2012 Subaru Outback Ground Clearance & Ride Height",
+          "source": "https://carclubsusa.com/subaru/outback/specs/ground-clearance/2012/"
+        },
+        {
+          "image": "https://cdcssl.ibsrv.net/autodata/images/?img=CAC20SUC022E0137.jpg&width=660",
+          "title": "2012 Subaru Outback Pictures",
+          "source": "https://www.carsdirect.com/subaru/outback/2012/pictures"
+        }
+      ],
       "matchedYear": 2012,
       "matchedMake": "Subaru",
       "matchedModel": "Outback",
@@ -705,6 +2179,23 @@
       "image": "https://www.ranchworldads.com/images/listings/1163595586_66c4c6da7faa10_40838999.jpg",
       "source": "https://www.ranchworldads.com/classified.php?listing=186738",
       "title": "2020 Ford F-350 STX 4x4 STK#8293",
+      "alternates": [
+        {
+          "image": "https://www.fremontmotorsheridan.com/inventoryphotos/23948/1fd8w3ht3tec22360/ip/1.jpg",
+          "title": "2020 Ford F-350 Sheridan",
+          "source": "https://www.fremontmotorsheridan.com/2020-ford-f350-sheridan.html"
+        },
+        {
+          "image": "https://prod.pictures.autoscout24.net/listing-images/f0843475-eda9-460e-a057-bdd9027585ac_a5f9a351-98f1-46c3-9b20-2c4f82cb9659.jpg/1920x1080.webp",
+          "title": "2020 Ford F 350 | $ 36,900 | 99,000 km | Gasoline Pick-up Truck for sale by Pauls Auto LTD | Winkler, MB",
+          "source": "https://www.autotrader.ca/offers/ford-f-350-reg-cab-dually-4x4-xlt-6-2l-rebuilt-title-gasoline-white-f0843475-eda9-460e-a057-bdd9027585ac"
+        },
+        {
+          "image": "https://cdn05.carsforsale.com/00baf9e698cfa19ea30cf6b93cde543134/2020-ford-f-350-252520super-252520duty-xl.jpg?format=&height=720&sig=4e4eaec42e7c46f2&width=960",
+          "title": "2020 Ford F-350 Super Duty for sale in Buffalo, MN - Michel Motors",
+          "source": "https://www.michelmotors.com/Inventory/Details/7de07503-3c41-4552-9fdb-f36f71f558ef"
+        }
+      ],
       "matchedYear": 2020,
       "matchedMake": "Ford",
       "matchedModel": "S/D C/C",
@@ -715,6 +2206,28 @@
       "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/0096554a-508c-437e-bb30-cf48f91d95a6/02ae26e3-90ac-4af4-a7a0-7bd5fa5bd59f.png",
       "source": "https://www.cars.com/research/honda-cr_v-2016/",
       "title": "2016 Honda CR-V - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2016HOS020014_640/2016HOS020014_640_01.png",
+          "title": "2016 Honda CR-V Utility 4D EX AWD I4 Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2016/honda/cr-v/utility-4d-ex-awd-i4"
+        },
+        {
+          "image": "https://i.pinimg.com/736x/c2/eb/f9/c2ebf9a26facf0042e154f1e6ecfda23.jpg",
+          "title": "2016 Honda CR-V LX 4dr SUV Exterior",
+          "source": "https://www.pinterest.com/pin/2016-honda-crv-lx-4dr-suv-exterior--105975397461387588/"
+        },
+        {
+          "image": "https://cdcssl.ibsrv.net/autodata/images/?img=USC60HOS022C021001.jpg&width=660",
+          "title": "2016 Honda CR-V Pictures",
+          "source": "https://www.carsdirect.com/honda/cr-v/2016/pictures"
+        },
+        {
+          "image": "https://images.dealer.com/ddc/vehicles/2016/Honda/CR-V/SUV/trim_EX_fd9a4c/color/White%20Diamond%20Pearl-WA-224%2C222%2C197-640-en_US.jpg?impolicy=resize&w=1024",
+          "title": "Used 2016 Honda CR-V For Sale at Hall | MileOne Autogroup | VIN: 5J6RM4H57GL017366",
+          "source": "https://www.hallauto.com/used/Honda/2016-Honda-CR-V-fb7f6127ac180947ed74680813e6756e.htm"
+        }
+      ],
       "matchedYear": 2016,
       "matchedMake": "Honda",
       "matchedModel": "CR-V",
@@ -725,6 +2238,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3e02d7b0-f853-4cf0-ba62-bf9c82e7c5d5/7fb63a75-9a39-4ded-b37e-a48ceee8b34e.png",
       "source": "https://www.cars.com/research/ford-f_150-2018/",
       "title": "2018 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/2cb05d4e-8f0d-4366-8dee-69ba2608a550/d8d0b650-8c41-44df-980b-63416b69d07d.png",
+          "title": "2018 Ford F-150 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2018/trims/"
+        },
+        {
+          "image": "https://images.dealer.com/autodata/us/large_stockphoto-color/2018/USC80FOT116A0/YZ.jpg?imdensity=1&impolicy=downsize_bkpt&w=1024",
+          "title": "Used 2018 Ford F-150 For Sale at Phil Long Ford of Chapel Hills | VIN: 1FTFX1E59JKC23885",
+          "source": "https://www.phillongford.com/used/Ford/2018-Ford-F-150-096e5756ac1846b2c5d9aed6e05a0cea.htm"
+        },
+        {
+          "image": "https://www.pngkit.com/png/full/111-1113649_2018-ford-f-150-vehicle-photo-in-okmulgee.png",
+          "title": "Download 2018 Ford F-150 Vehicle Photo In Okmulgee, Ok - 2018 Ford F-150 - Full Size PNG Image - PNGkit",
+          "source": "https://www.pngkit.com/bigpic/u2q8u2a9q8a9o0r5/"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/stock-media/evox/2018-Ford-F-150-XLT-UG-12204_cc2400_032_UG-D1.png?height=480&width=640",
+          "title": "2018 Ford F-150 Lariat | Capital One Auto Navigator",
+          "source": "https://www.capitalone.com/cars/vehicle-details/2018/Ford/F-150/Lariat/1FTEW1EP3JFA42662"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Ford",
       "matchedModel": "F150",
@@ -735,6 +2270,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/2ede3050-a36d-4e7c-8670-e69379f8355e/5caafc52-9057-41d8-84dc-f7571f346ce3.png",
       "source": "https://www.cars.com/research/jeep-wrangler-2017/",
       "title": "2017 Jeep Wrangler - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9c57262e-54e1-4fbb-9ed5-f37a5acda550/e37d1d73-a447-4bd5-b773-9e3c7cc1ec9a.png",
+          "title": "2017 Jeep Wrangler Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/jeep-wrangler-2017/trims/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/11928/2017-Jeep-Wrangler-front_11928_032_1918x1004_PSQ_cropped.png",
+          "title": "2017 Jeep Wrangler Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/wrangler/2017/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/10733/2017-Jeep-Wrangler-front_10733_032_1914x1026_PAU_cropped.png",
+          "title": "2017 Jeep Wrangler Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/jeep/wrangler/2017/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2017JES01_640/2017JES010020_640_05.png",
+          "title": "2017 Jeep Wrangler Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2017/jeep/wrangler/exterior-photos"
+        }
+      ],
       "matchedYear": 2017,
       "matchedMake": "Jeep",
       "matchedModel": "Wrangler",
@@ -745,6 +2302,28 @@
       "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9159/2014-BMW-5%20Series-front_9159_032_2400x1800_A83_nologo.png",
       "source": "https://www.kbb.com/bmw/5-series/2014/",
       "title": "2014 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9159/2014-BMW-5%20Series-front_9159_032_2400x1800_416_nologo.png",
+          "title": "2014 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/bmw/5-series/2014/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9159/2014-BMW-5%20Series-front_9159_032_2400x1800_A52_nologo.png",
+          "title": "2014 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/bmw/5-series/2014/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9159/2014-BMW-5%20Series-front_9159_032_2400x1800_668.png",
+          "title": "2014 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/bmw/5-series/2014/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2014BMW003d_640/2014BMW003d_640_01.png",
+          "title": "2014 BMW 5 Series Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2014/bmw/5-series"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "BMW",
       "matchedModel": "5-Series",
@@ -755,6 +2334,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/cb2a18f5-0348-4bc6-91d0-f10d1c856fa7/5a4a1fee-cf36-4240-a714-ed718104f6ff.png",
       "source": "https://www.cars.com/research/ford-expedition-2006/trims/",
       "title": "2006 Ford Expedition Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://momentcar.com/images/ford-expedition-2006-11.jpg",
+          "title": "2006 Ford Expedition - Information and photos - MOMENTcar",
+          "source": "https://momentcar.com/ford/2006/ford-expedition/"
+        },
+        {
+          "image": "https://static.cargurus.com/images/forsale/2026/03/21/15/27/2006_ford_expedition-pic-3583367960333779103-1024x768.jpeg?auto=webp&dpr=2&fit=bounds&format=jpg&height=480&io=true&width=640",
+          "title": "Used 2006 Ford Expedition for Sale near Chicago, IL - CarGurus",
+          "source": "https://www.cargurus.com/Cars/l-Used-2006-Ford-Expedition-Chicago-c3737_L7510"
+        },
+        {
+          "image": "https://cdn.dealrimages.com/TJ/7C/78/ZWMXOWVJO786LL.jpg?h=1000",
+          "title": "2006 Ford Expedition XLT | Victory Motors of Colorado",
+          "source": "https://www.victorymotorsofcolorado.com/inventory/2006-ford-expedition-xlt/65386"
+        },
+        {
+          "image": "https://www.planetcarsz.com/assets/uploads/images/VEICULOS/F/FORD/2006_FORD_EXPEDITION_XLT/FORD_EXPEDITION_XLT_2006_2.jpg",
+          "title": "2006 - FORD EXPEDITION XLT | Fabricante FORD | PlanetCarsZ",
+          "source": "https://www.planetcarsz.com/carros/2006-ford-expedition-xlt"
+        }
+      ],
       "matchedYear": 2006,
       "matchedMake": "Ford",
       "matchedModel": "Expedition",
@@ -765,6 +2366,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/28e4b086-ac0d-46a2-9c9a-85c285c32514/b15454f9-df2f-4e82-a257-239ee3f9d3fa.png",
       "source": "https://www.cars.com/research/ram-2500-2012/specs/",
       "title": "2012 RAM 2500 Specs, Dimensions & Colors | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/446adabb-d21b-4f77-b6df-6ac2468bb817/d813f0d2-4fdc-452d-923c-f9a97b20ebd8.png",
+          "title": "2012 RAM 2500 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ram-2500-2012/trims/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b2bcc6a2-f289-4c60-aeab-c6f471fce0a7/65d24519-e079-4fde-b284-53cf88c7c2c3.png",
+          "title": "2012 RAM 2500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/ram-2500-2012/"
+        },
+        {
+          "image": "https://carfax-vrs.imgix.net/2012-Ram-2500-EX-400877586-24.png?auto=enhance&auto=format&fit=clip&q=50&w=640",
+          "title": "2012 Ram 2500 Review, Pricing, and Specs | CARFAX",
+          "source": "https://www.carfax.com/Research-2012-Ram-2500_z3688"
+        },
+        {
+          "image": "https://carfax-vrs.imgix.net/2012-Ram-2500-EX-400877586-08.png?auto=enhance&auto=format&fit=clip&q=50&w=640",
+          "title": "2012 Ram 2500 Review, Pricing, and Specs | CARFAX",
+          "source": "https://www.carfax.com/Research-2012-Ram-2500_z3688"
+        }
+      ],
       "matchedYear": 2012,
       "matchedMake": "Ram",
       "matchedModel": "2500",
@@ -775,6 +2398,28 @@
       "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/12999/2019-Nissan-Sentra-front-wide_12999_120_640x480.jpg",
       "source": "https://www.kbb.com/nissan/sentra/2019/sv-sedan-4d/",
       "title": "2019 Nissan Sentra SV Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2019NIC06_640/2019NIC060068_640_07.png",
+          "title": "2019 Nissan Sentra Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2019/nissan/sentra/exterior-photos"
+        },
+        {
+          "image": "https://pictures.dealer.com/p/patriothondadanville/1773/2c3076bdb7b8e40390c0d4ac42d82132x.jpg",
+          "title": "Used 2019 nissan sentra sv for Sale near Terre Haute, IN (with Photos) - AutosToday",
+          "source": "https://www.autostoday.com/cars-for-sale/used-cars/nissan/sentra/year-2019/location-terre-haute-in?trim=%5B%22sv%22%5D"
+        },
+        {
+          "image": "https://www.pngitem.com/pimgs/m/88-885406_2019-nissan-sentra-s-in-gray-nissan-sentra.png",
+          "title": "2019 Nissan Sentra S In Gray - Nissan Sentra 2019 Silver, HD Png Download , Transparent Png Image - PNGitem",
+          "source": "https://www.pngitem.com/middle/xRxJmm_2019-nissan-sentra-s-in-gray-nissan-sentra/"
+        },
+        {
+          "image": "https://www.groovecar.com/media/inventory/9e/fc/2019-nissan-sentra-sv-2308771-30.jpg",
+          "title": "2019 Nissan Sentra SV at Orlando Auto Mall - Research - GrooveCar",
+          "source": "https://www.groovecar.com/inventory/2019-nissan-sentra-sv-2308771.html"
+        }
+      ],
       "matchedYear": 2019,
       "matchedMake": "Nissan",
       "matchedModel": "Sentra",
@@ -785,6 +2430,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/2864c234-469e-476f-a0ff-6e0a89d9554b/d3d04acd-357f-4b3c-9d72-7d4085e0704d.png",
       "source": "https://www.cars.com/research/ford-focus-2017/trims/",
       "title": "2017 Ford Focus Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2017FOC120004_640/2017FOC120004_640_05.png",
+          "title": "2017 Ford Focus Hatchback 5D Titanium I4 Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2017/ford/focus/hatchback-5d-titanium-i4/exterior-photos"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2017FOC120001_640/2017FOC120001_640_05.png",
+          "title": "2017 Ford Focus Sedan 4D SEL Average Price & Estimated Trade-In Value",
+          "source": "https://www.jdpower.com/cars/2017/ford/focus/sedan-4d-sel"
+        },
+        {
+          "image": "https://ymimg1.b8cdn.com/resized/car_model/2751/pictures/13997394/webp_listing_main_ext-3231303035.webp",
+          "title": "New ford focus 2017 1-5l-ecoboost-trend Photos, Prices And Specs in UAE",
+          "source": "https://uae.yallamotor.com/new-cars/ford/focus/2017/1-5l-ecoboost-trend"
+        },
+        {
+          "image": "https://www.fordikinciel.com/B2ELResim/AracResim2El/143200/f2b5870c-212a-4a7e-b202-420ceb784d7e_Buyuk.jpg",
+          "title": "2017 FORD FOCUS / 1.6 TI-VCT TREND X | Ford 2.El",
+          "source": "https://www.fordikinciel.com/ford-focus-16_ti-vct_trend_x-2017-sedan-benzin-araba-143200"
+        }
+      ],
       "matchedYear": 2017,
       "matchedMake": "Ford",
       "matchedModel": "Focus",
@@ -795,6 +2462,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9accf7c4-c1fe-4e6d-9692-b5a9c582601a/5b189d42-98ec-46e7-b40a-2ba279c8552b.png",
       "source": "https://www.cars.com/research/buick-enclave-2014/trims/",
       "title": "2014 Buick Enclave Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8998/2014-Buick-Enclave-front_8998_032_2400x1800_58U_nologo.png",
+          "title": "2014 Buick Enclave Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/buick/enclave/2014/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8998/2014-Buick-Enclave-front_8998_032_1819x863_GXG_cropped.png",
+          "title": "Gas Mileage For Buick Enclave 2014",
+          "source": "https://hitchesguide.com/blog/gas-mileage-for-buick-enclave-2014.html"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8915/2014-Buick-Enclave-front_8915_032_1816x861_57U_cropped.png?downsize=391%3A%2A",
+          "title": "2014 Buick Enclave Specs & Feature Comparisons | Kelley Blue Book",
+          "source": "https://www.kbb.com/buick/enclave/2014/specs/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2014BUI001a_640/2014BUI001a_640_01.png",
+          "title": "2014 Buick Enclave Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2014/buick/enclave"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Buick",
       "matchedModel": "Enclave",
@@ -802,9 +2491,31 @@
       "verifiedYearModel": true
     },
     "2G1WC5E33D1138894": {
-      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8613/2013-Chevrolet-Impala-front_8613_032_1809x722_GLJ_cropped.png?downsize=%2A%3A150&interpolation=high-quality",
-      "source": "https://www.kbb.com/chevrolet/impala/2013/consumer-reviews/",
-      "title": "2013 Chevrolet Impala Consumer Reviews & Ratings | Kelley Blue Book",
+      "image": "https://platform.cstatic-images.com/in/v2/stock_photos/02697812-393d-41e7-9f89-619cea0de221/ce0f8878-fd06-4a53-a17f-aeee2064a22b.png",
+      "source": "https://www.cars.com/research/chevrolet-impala-2013/",
+      "title": "2013 Chevrolet Impala - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/02697812-393d-41e7-9f89-619cea0de221/b10ff47d-8f55-44f6-84e9-67e666e8e64e.png",
+          "title": "2013 Chevrolet Impala - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/chevrolet-impala-2013/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8613/2013-Chevrolet-Impala-front_8613_032_1809x722_GLJ_cropped.png?downsize=%2A%3A150&interpolation=high-quality",
+          "title": "2013 Chevrolet Impala Consumer Reviews & Ratings | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/impala/2013/consumer-reviews/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8688/2013-Chevrolet-Impala-front_8688_032_1808x732_17U_cropped.png?downsize=382%3A%2A",
+          "title": "2013 Chevrolet Impala Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/impala/2013/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8613/2013-Chevrolet-Impala-front_8613_032_1809x722_41U_cropped.png",
+          "title": "2013 Chevrolet Impala Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/chevrolet/impala/2013/"
+        }
+      ],
       "matchedYear": 2013,
       "matchedMake": "Chevrolet",
       "matchedModel": "Impala",
@@ -815,6 +2526,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/7be4836f-8b54-44aa-8e28-83d957d7f886/b8df1a42-c3ec-42b0-8ffd-9be2265861bd.png",
       "source": "https://www.cars.com/research/ford-explorer-2014/trims/",
       "title": "2014 Ford Explorer Trim Levels & Configurations | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/650b8b92-4da4-4d79-886b-248aec207184/586cbb2a-3c01-473f-a5a6-391e4cda70af.png",
+          "title": "2014 Ford Explorer Specs, Dimensions & Colors | Cars.com",
+          "source": "https://www.cars.com/research/ford-explorer-2014/specs/"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/deef515d-beb1-4217-92ad-da617c3dc0f1/bc88def1-e20d-4122-a51a-f7122bb75cb3.png",
+          "title": "2014 Ford Explorer Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ford-explorer-2014/trims/"
+        },
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/8900/2014-Ford-Explorer-front-angle6_8900_116_640x480.jpg",
+          "title": "2014 Ford Explorer Price, Value, Depreciation & Reviews | Kelley Blue Book",
+          "source": "https://www.kbb.com/ford/explorer/2014/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2014FRD007b_640/2014FRD007b_640_01.png",
+          "title": "2014 Ford Explorer Reliability, Consumer Ratings & Pricing",
+          "source": "https://www.jdpower.com/cars/2014/ford/explorer"
+        }
+      ],
       "matchedYear": 2014,
       "matchedMake": "Ford",
       "matchedModel": "Explorer",
@@ -825,6 +2558,28 @@
       "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/b5dd00bb-033a-4d59-8d7b-3d5abe369d80/de117167-c7a4-4655-8cb4-90cfbc6113cb.png",
       "source": "https://www.cars.com/research/ford-explorer-2010/",
       "title": "2010 Ford Explorer - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3b4ea517-53e6-4ec1-b1bf-e97c8e31d4a4/dee7a874-a2d2-4e32-8509-613a09cac60c.png",
+          "title": "2010 Ford Explorer Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ford-explorer-2010/trims/"
+        },
+        {
+          "image": "https://photos.carspecs.us/634711a66e962ff1d1e52f8fb3ccb9da67271ed2-2000.jpg",
+          "title": "2010 Ford Explorer XLT - 4dr SUV 4.0L V6 auto",
+          "source": "https://www.carspecs.us/cars/2010/ford/explorer/25477"
+        },
+        {
+          "image": "https://www.carspecs.us/photos/ad5e4349b3728df3a2ab791d0a2a840b570fe45f-2000.jpg",
+          "title": "2010 Ford Explorer XLT - 4dr SUV 4.0L V6 auto",
+          "source": "https://www.carspecs.us/cars/2010/ford/explorer/25477"
+        },
+        {
+          "image": "https://cdn.dealrimages.com/OY%2FW6%2F6Y%2FDMKRBGQOORGBSD.jpg?h=500",
+          "title": "2010 Ford Explorer XLT | Victory Motors of Colorado",
+          "source": "https://www.victorymotorsofcolorado.com/inventory/2010-ford-explorer-xlt/898370"
+        }
+      ],
       "matchedYear": 2010,
       "matchedMake": "Ford",
       "matchedModel": "Explorer",
@@ -835,6 +2590,28 @@
       "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3e02d7b0-f853-4cf0-ba62-bf9c82e7c5d5/7fb63a75-9a39-4ded-b37e-a48ceee8b34e.png",
       "source": "https://www.cars.com/research/ford-f_150-2018/",
       "title": "2018 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "alternates": [
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/stock_photos/2cb05d4e-8f0d-4366-8dee-69ba2608a550/d8d0b650-8c41-44df-980b-63416b69d07d.png",
+          "title": "2018 Ford F-150 Trim Levels & Configurations | Cars.com",
+          "source": "https://www.cars.com/research/ford-f_150-2018/trims/"
+        },
+        {
+          "image": "https://images.dealer.com/autodata/us/large_stockphoto-color/2018/USC80FOT116A0/YZ.jpg?imdensity=1&impolicy=downsize_bkpt&w=1024",
+          "title": "Used 2018 Ford F-150 For Sale at Phil Long Ford of Chapel Hills | VIN: 1FTFX1E59JKC23885",
+          "source": "https://www.phillongford.com/used/Ford/2018-Ford-F-150-096e5756ac1846b2c5d9aed6e05a0cea.htm"
+        },
+        {
+          "image": "https://www.pngkit.com/png/full/111-1113649_2018-ford-f-150-vehicle-photo-in-okmulgee.png",
+          "title": "Download 2018 Ford F-150 Vehicle Photo In Okmulgee, Ok - 2018 Ford F-150 - Full Size PNG Image - PNGkit",
+          "source": "https://www.pngkit.com/bigpic/u2q8u2a9q8a9o0r5/"
+        },
+        {
+          "image": "https://autoimage.capitalone.com/stock-media/evox/2018-Ford-F-150-XLT-UG-12204_cc2400_032_UG-D1.png?height=480&width=640",
+          "title": "2018 Ford F-150 Lariat | Capital One Auto Navigator",
+          "source": "https://www.capitalone.com/cars/vehicle-details/2018/Ford/F-150/Lariat/1FTEW1EP3JFA42662"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Ford",
       "matchedModel": "F150",
@@ -842,9 +2619,31 @@
       "verifiedYearModel": true
     },
     "4T1B61HKXJU557846": {
-      "image": "https://platform.cstatic-images.com/in/v2/575cfd91-f11a-5315-b4d8-2ca951ff6589/d763d0a4-b054-4ad4-8a35-888bf47aa0ce/GJ39cUfnwjn2IaRoIRbPZp12ERM.jpg",
-      "source": "https://www.cars.com/research/toyota-camry-2018/",
-      "title": "2018 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+      "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/12105/2018-Toyota-Camry-front_12105_032_2400x1800_040.png",
+      "source": "https://www.kbb.com/toyota/camry/2018/le-sedan-4d/",
+      "title": "2018 Toyota Camry LE Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+      "alternates": [
+        {
+          "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/12105/2018-Toyota-Camry-front_12105_032_1837x752_040_cropped.png?downsize=130%3A%2A",
+          "title": "2018 Toyota Camry Depreciation Value | Kelley Blue Book",
+          "source": "https://www.kbb.com/toyota/camry/2018/depreciation/"
+        },
+        {
+          "image": "https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2018TOC02_640/2018TOC020015_640_05.png",
+          "title": "2018 Toyota Camry Exterior Photos | JD Power",
+          "source": "https://www.jdpower.com/cars/2018/toyota/camry/exterior-photos"
+        },
+        {
+          "image": "https://platform.cstatic-images.com/in/v2/575cfd91-f11a-5315-b4d8-2ca951ff6589/d763d0a4-b054-4ad4-8a35-888bf47aa0ce/GJ39cUfnwjn2IaRoIRbPZp12ERM.jpg",
+          "title": "2018 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+          "source": "https://www.cars.com/research/toyota-camry-2018/"
+        },
+        {
+          "image": "https://static.wixstatic.com/media/e9b137_6b016dac0c5a40aeb083a07889bb6c1d~mv2.jpg/v1/fill/w_980%2Ch_735%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/e9b137_6b016dac0c5a40aeb083a07889bb6c1d~mv2.jpg",
+          "title": "2018 Toyota Camry LE | NewPBBAuto",
+          "source": "https://www.newpbbautousa.com/product-page/2018-toyota-camry-le"
+        }
+      ],
       "matchedYear": 2018,
       "matchedMake": "Toyota",
       "matchedModel": "Camry",

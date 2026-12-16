@@ -46,7 +46,7 @@ function matchingReference(c,reference) {
 }
 function tilePhotoChoices(c,auctionRecord,reference) {
  const choices=(auctionRecord?.images || []).filter(url=>{try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname) && !/no[_-]?(photo|image)|placeholder|default/i.test(u.pathname);}catch{return false;}}).map(image=>({image,reference:null}));
- if(matchingReference(c,reference))try{const u=new URL(reference.image);if(u.protocol==='https:' && !/wikimedia\.org$/.test(u.hostname))choices.push({image:reference.image,reference});}catch{}
+ if(matchingReference(c,reference))for(const candidate of [reference,...(reference.alternates || []).map(a=>({...reference,...a}))])try{const u=new URL(candidate.image);if(u.protocol==='https:' && !/wikimedia\.org$/.test(u.hostname) && !choices.some(p=>p.image===candidate.image))choices.push({image:candidate.image,reference:candidate});}catch{}
  return choices;
 }
 if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget,matchingReference,tilePhotoChoices};

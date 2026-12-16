@@ -91,3 +91,12 @@ test('auction-listed VINs without photos use the exact-year reference, and broke
  assert.equal(choices[1].reference,reference);
  assert.equal(tilePhotoChoices(car,{images:[]},{...reference,matchedYear:2025}).length,0);
 });
+test('reference photos try multiple matching sources when an image is broken',()=>{
+ const car={year:2015,make:'Lexus',model:'RX 350'};
+ const reference={verifiedYearModel:true,matchedYear:2015,matchedMake:'Lexus',matchedModel:'RX 350',image:'https://platform.cstatic-images.com/lexus2015.png',alternates:[{image:'https://cdn.jdpower.com/lexus2015.png',title:'2015 Lexus RX 350'}]};
+ const choices=tilePhotoChoices(car,{images:[]},reference);
+ assert.equal(choices.length,2);
+ assert.equal(choices[0].image,reference.image);
+ assert.equal(choices[1].image,reference.alternates[0].image);
+ assert.ok(choices.every(p=>matchingReference(car,p.reference)));
+});

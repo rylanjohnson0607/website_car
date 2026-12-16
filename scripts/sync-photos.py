@@ -73,6 +73,10 @@ def main():
         page = get_page(LIST_URL)
         paths = re.findall(r'/components/report/presale/ajax/all/\d{4}/\d{1,2}/\d{1,2}', page)
         if not paths:
+            if 'There are no reports available at this time.' in page:
+                destination.write_text(json.dumps({'checkedAt':now,'source':LIST_URL,'noActiveReport':True,'vehicles':{}},indent=2),encoding='utf-8')
+                print('Auction reports no active presale. Cleared auction links; exact-year reference previews remain available.')
+                return
             raise ValueError('Public presale report link not found')
         parser = AuctionParser()
         parser.feed(get_page(ORIGIN + paths[0]))

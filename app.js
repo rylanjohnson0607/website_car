@@ -41,7 +41,15 @@ function findJumpTarget(text,cars) {
  const q=text.trim().toLowerCase();if(!q)return undefined;
  return matchScannedVin(text,cars) || cars.find(c=>c.lot.toLowerCase()===q.replace(/\s/g,'')) || [...cars].sort(lotOrder).find(c=>c.f.join(' ').toLowerCase().includes(q));
 }
-if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget};
+function matchingReference(c,reference) {
+ return !!reference && reference.verifiedYearModel===true && reference.matchedYear===c.year && reference.matchedMake===c.make && reference.matchedModel===c.model;
+}
+function tilePhotoChoices(c,auctionRecord,reference) {
+ const choices=(auctionRecord?.images || []).filter(url=>{try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname) && !/no[_-]?(photo|image)|placeholder|default/i.test(u.pathname);}catch{return false;}}).map(image=>({image,reference:null}));
+ if(matchingReference(c,reference))try{const u=new URL(reference.image);if(u.protocol==='https:' && !/wikimedia\.org$/.test(u.hostname))choices.push({image:reference.image,reference});}catch{}
+ return choices;
+}
+if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget,matchingReference,tilePhotoChoices};
 if (typeof document !== 'undefined') {
 const $ = id => document.getElementById(id);
 function updateScrollTop() {
@@ -104,7 +112,7 @@ function getPhotoIndex(refresh=false) {
  return photoIndexPromise;
 }
 function safePhotoUrl(url) {try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname);}catch{return false;}}
-function safeReferenceUrl(url) {try{const u=new URL(url);return u.protocol==='https:' && ['upload.wikimedia.org','thumb.wikimedia.org'].includes(u.hostname);}catch{return false;}}
+function safeReferenceUrl(url) {try{const u=new URL(url);return u.protocol==='https:' && !!u.hostname && !u.username && !u.password && !/wikimedia\.org$/.test(u.hostname);}catch{return false;}}
 function getReferenceIndex(refresh=false) {
  if(refresh)referenceIndexPromise=null;
  if(!referenceIndexPromise)referenceIndexPromise=fetch('data/reference-photos.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{vehicles:{}}).catch(()=>({vehicles:{}}));
@@ -120,7 +128,7 @@ function setTilePhoto(slot,url,reference,onFailure) {
  const image=new Image();image.alt=reference?`REFERENCE ONLY — not the actual auction car. ${reference.title}`:slot.dataset.photoAlt;
  image.referrerPolicy='no-referrer';image.decoding='async';image.hidden=true;
  let finished=false;const timeout=setTimeout(()=>fail(),20000);
- const fail=()=>{if(finished)return;finished=true;clearTimeout(timeout);delete slot.dataset.photoUrl;onFailure();};
+ const fail=()=>{if(finished)return;finished=true;clearTimeout(timeout);if(slot.dataset.photoUrl!==url)return;delete slot.dataset.photoUrl;onFailure();};
  image.onload=()=>{if(finished)return;finished=true;clearTimeout(timeout);label.remove();image.hidden=false;};image.onerror=fail;
  slot.append(image);image.src=url;
 }
@@ -128,11 +136,11 @@ async function loadTilePhotos(refresh=false) {
  try {
   const [index,references]=await Promise.all([getPhotoIndex(refresh),getReferenceIndex(refresh)]);
   for(const slot of $('grid').querySelectorAll('[data-photo-vin]')) {
-   const url=index.vehicles?.[slot.dataset.photoVin]?.images?.find(safePhotoUrl);
-   const reference=references.vehicles?.[slot.dataset.photoVin];
+   const car=cars.find(c=>c.vin===slot.dataset.photoVin);
+   const choices=car?tilePhotoChoices(car,index.vehicles?.[slot.dataset.photoVin],references.vehicles?.[slot.dataset.photoVin]):[];
    const empty=()=>{slot.replaceChildren();slot.classList.remove('reference-preview');delete slot.dataset.photoUrl;slot.textContent=index.error?'Images temporarily unavailable':'No image';};
-   const fallback=()=>{if(reference && safeReferenceUrl(reference.image) && /^https:\/\/commons\.wikimedia\.org\//.test(reference.source))setTilePhoto(slot,reference.image,reference,empty);else empty();};
-   if(url)setTilePhoto(slot,url,null,fallback);else fallback();
+   const tryPhoto=i=>{const choice=choices[i];if(choice)setTilePhoto(slot,choice.image,choice.reference,()=>tryPhoto(i+1));else empty();};
+   tryPhoto(0);
   }
  }catch{for(const slot of $('grid').querySelectorAll('[data-photo-vin]'))if(!slot.querySelector('img'))slot.textContent='Images temporarily unavailable';}
 }

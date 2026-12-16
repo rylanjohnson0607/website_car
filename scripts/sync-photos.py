@@ -20,6 +20,8 @@ def get_page(url):
         return response.read(5_000_000).decode('utf-8', errors='replace')
 
 def photo_url(value):
+    if re.search(r'no[_-]?(?:photo|image)|placeholder|default', value, re.I):
+        return None
     url = urllib.parse.urljoin(ORIGIN, value)
     parsed = urllib.parse.urlparse(url)
     if parsed.hostname and re.fullmatch(r'file\d+\.autolookout\.net', parsed.hostname) and re.search(r'\.(?:jpe?g|png|webp)$', parsed.path, re.I):

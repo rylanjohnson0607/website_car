@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget}=require('./app.js');
+const {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget,matchingReference,tilePhotoChoices}=require('./app.js');
 test('real auction export maps VIN, lot, specs and price groups',()=>{
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  assert.ok(cars.length>20);
@@ -72,4 +72,22 @@ test('jump resolves exact lots before other fields, supports arbitrary car detai
  assert.equal(findJumpTarget('TOTAL LOSS - SALVAGE',cars).lot,'A68');
  assert.equal(findJumpTarget('',cars),undefined);
  assert.equal(findJumpTarget('AXX',cars),undefined);
+});
+test('reference photos must match exact year, make, and model',()=>{
+ const car={year:2003,make:'Toyota',model:'4Runner'};
+ const reference={verifiedYearModel:true,matchedYear:2003,matchedMake:'Toyota',matchedModel:'4Runner'};
+ assert.equal(matchingReference(car,reference),true);
+ assert.equal(matchingReference(car,{...reference,matchedYear:2025}),false);
+ assert.equal(matchingReference(car,{...reference,matchedModel:'RAV4'}),false);
+ assert.equal(matchingReference(car,{...reference,verifiedYearModel:false}),false);
+});
+test('auction-listed VINs without photos use the exact-year reference, and broken photos have a fallback',()=>{
+ const car={year:2003,make:'Toyota',model:'4Runner'};
+ const reference={verifiedYearModel:true,matchedYear:2003,matchedMake:'Toyota',matchedModel:'4Runner',image:'https://file.kelleybluebookimages.com/2003-Toyota-4Runner.jpg'};
+ assert.deepEqual(tilePhotoChoices(car,{images:[]},reference),[{image:reference.image,reference}]);
+ assert.equal(tilePhotoChoices(car,{images:['https://file3.autolookout.net/no_image.jpg']},reference)[0].reference,reference);
+ const choices=tilePhotoChoices(car,{images:['https://file3.autolookout.net/actual.jpg']},reference);
+ assert.equal(choices[0].reference,null);
+ assert.equal(choices[1].reference,reference);
+ assert.equal(tilePhotoChoices(car,{images:[]},{...reference,matchedYear:2025}).length,0);
 });

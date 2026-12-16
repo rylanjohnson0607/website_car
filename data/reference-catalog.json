@@ -1,0 +1,832 @@
+{
+  "2014|Kia|Sorento": {
+    "image": "https://gordknight.com/img/containers/main/for-sale/sunp0426.JPG/aad7b13b2a730a987fb1fcc3f67871cc.JPG",
+    "source": "https://gordknight.com/vehicles/5327",
+    "title": "2014 Kia Sorento - Gord Knight Auto Sales & Service, Campbell River, BC",
+    "matchedYear": 2014,
+    "matchedMake": "Kia",
+    "matchedModel": "Sorento",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|Toyota|Prius V": {
+    "image": "https://vexstockimages.fastly.carvana.io/stockimages/2014_TOYOTA_PRIUS%20V_TWO%20WAGON%204D_BLUE_stock_desktop_1920x1080.png?v=1649254933.085%3Fwidth%3D600",
+    "source": "https://www.carvana.com/vehicle/2752169",
+    "title": "2014 Toyota Prius v | Carvana",
+    "matchedYear": 2014,
+    "matchedMake": "Toyota",
+    "matchedModel": "Prius V",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2005|Nissan|Pathfinder": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/5003d37f-14e0-4893-9977-03bd3dd61ca1/a6c13a69-9b3f-43cf-bfcf-57d5d5f6aa26.png",
+    "source": "https://www.cars.com/research/nissan-pathfinder-2005/",
+    "title": "2005 Nissan Pathfinder - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2005,
+    "matchedMake": "Nissan",
+    "matchedModel": "Pathfinder",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|Jeep|Cherokee": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9320/2014-Jeep-Cherokee-front_9320_032_1815x861_PSC_cropped.png?downsize=750%3A%2A",
+    "source": "https://www.kbb.com/jeep/cherokee/2014/",
+    "title": "2014 Jeep Cherokee Price, Value, Depreciation & Reviews | Kelley Blue Book",
+    "matchedYear": 2014,
+    "matchedMake": "Jeep",
+    "matchedModel": "Cherokee",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Chevrolet|Tahoe": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/a509e6a8-7f5b-48d8-8a06-a2fd97587c69/3189fb7b-9f94-4310-b0f2-aa6ac02e4b53.png",
+    "source": "https://www.cars.com/research/chevrolet-tahoe-2013/trims/",
+    "title": "2013 Chevrolet Tahoe Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2013,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Tahoe",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|Ram|1500": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9143/2014-Ram-1500%20Quad%20Cab-front_9143_032_2400x1800_PX8.png",
+    "source": "https://www.kbb.com/ram/1500-quad-cab/2014/tradesman-pickup-4d-6-1-3-ft/",
+    "title": "2014 Ram 1500 Quad Cab Tradesman Pickup 4D 6 1/3 ft Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2014,
+    "matchedMake": "Ram",
+    "matchedModel": "1500",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2019|Kia|Forte": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13029/2019-Kia-Forte-front_13029_032_2400x1800_UD.png?crop=1.0xw%3A0.90xh%3Bleft%2Ctop&downsize=600%3A%2A&interpolation=high-quality",
+    "source": "https://www.kbb.com/kia/forte/2019/fe-sedan-4d/",
+    "title": "2019 Kia Forte FE Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2019,
+    "matchedMake": "Kia",
+    "matchedModel": "Forte",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Ram|1500": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/5c146428-a43a-46cb-9fe5-a7aa0f15bcd9/32936b7a-5bb8-44a0-8889-3572a112e3ab.png",
+    "source": "https://www.cars.com/research/ram-1500-2018/trims/",
+    "title": "2018 RAM 1500 Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Ram",
+    "matchedModel": "1500",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2003|Toyota|4Runner": {
+    "image": "https://carfax-vrs.imgix.net/2003-Toyota-4Runner-EX-Marketing-04.jpg",
+    "source": "https://www.carfax.com/Research-2003-Toyota-4Runner_z14890",
+    "title": "2003 Toyota 4Runner Review, Pricing, and Specs | CARFAX",
+    "matchedYear": 2003,
+    "matchedMake": "Toyota",
+    "matchedModel": "4Runner",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2005|Honda|CR-V": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/cad6ee08-5c1b-4ff3-97fe-b87d4db2faf9/329966a1-cdbe-4135-a997-a6814835ba73.png",
+    "source": "https://www.cars.com/research/honda-cr_v-2005/",
+    "title": "2005 Honda CR-V - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2005,
+    "matchedMake": "Honda",
+    "matchedModel": "CR-V",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2015|Lexus|RX 350": {
+    "image": "https://www.edmunds.com/assets/m/for-sale/4f-2t2zk1ba5fc184844/img-1-600x400.jpg",
+    "source": "https://www.edmunds.com/used-2015-lexus-rx-350-silver-spring-md/",
+    "title": "Used 2015 Lexus RX 350 for Sale in Silver Spring, MD | Edmunds",
+    "matchedYear": 2015,
+    "matchedMake": "Lexus",
+    "matchedModel": "RX 350",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Honda|CR-V": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8500/2013-Honda-CR-V-front_8500_032_2400x1800_WA.png",
+    "source": "https://www.kbb.com/honda/cr-v/2013/ex-sport-utility-4d/",
+    "title": "2013 Honda CR-V EX Sport Utility 4D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2013,
+    "matchedMake": "Honda",
+    "matchedModel": "CR-V",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2016|Honda|Civic": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b0f7b667-24f7-4226-8935-7f800a73742b/2c015727-5fdd-4c06-a704-8946a12b7253.png",
+    "source": "https://www.cars.com/research/honda-civic-2016/specs/",
+    "title": "2016 Honda Civic Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2016,
+    "matchedMake": "Honda",
+    "matchedModel": "Civic",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2017|Toyota|Sienna": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/cbc430c0-7a0b-4d06-91f3-1dba45be0e65/d70d126d-d5d8-4718-a96d-852b602807ee.png",
+    "source": "https://www.cars.com/research/toyota-sienna-2017/",
+    "title": "2017 Toyota Sienna - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2017,
+    "matchedMake": "Toyota",
+    "matchedModel": "Sienna",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|Lexus|ES 300h": {
+    "image": "https://www.edmunds.com/assets/m/for-sale/fe-jthbw1gg6e2050895/img-1-600x400.jpg",
+    "source": "https://www.edmunds.com/used-2014-lexus-es-300h-fayetteville-ar/",
+    "title": "Used 2014 Lexus ES 300h for Sale in Fayetteville, AR | Edmunds",
+    "matchedYear": 2014,
+    "matchedMake": "Lexus",
+    "matchedModel": "ES 300h",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2015|Chevrolet|Cruze": {
+    "image": "https://vexstockimages.fastly.carvana.io/stockimages/2015_CHEVROLET_CRUZE_1LT%20SEDAN%204D_SILVER_stock_desktop_1920x1080.png?v=1645461827.552%3Fwidth%3D600",
+    "source": "https://www.carvana.com/vehicle/3624311",
+    "title": "2015 Chevrolet Cruze | Carvana",
+    "matchedYear": 2015,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Cruze",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2020|Toyota|Corolla": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13483/2020-Toyota-Corolla-front_13483_032_2400x1800_070.png",
+    "source": "https://www.kbb.com/toyota/corolla/2020/consumer-reviews/",
+    "title": "2020 Toyota Corolla Consumer Reviews & Ratings | Kelley Blue Book",
+    "matchedYear": 2020,
+    "matchedMake": "Toyota",
+    "matchedModel": "Corolla",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Chevrolet|Silverado 2500": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/8084e3fc-468f-4a1f-a502-ef5792b19f78/cc4a182e-a028-485d-9b58-2b22eff71c2d.png",
+    "source": "https://www.cars.com/research/chevrolet-silverado_2500-2018/specs/",
+    "title": "2018 Chevrolet Silverado 2500 Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Silverado 2500",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2015|Jeep|Cherokee": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9816/2015-Jeep-Cherokee-front_9816_032_1833x868_PAU_cropped.png?downsize=391%3A%2A",
+    "source": "https://www.kbb.com/jeep/cherokee/2015/specs/",
+    "title": "2015 Jeep Cherokee Specs & Feature Comparisons | Kelley Blue Book",
+    "matchedYear": 2015,
+    "matchedMake": "Jeep",
+    "matchedModel": "Cherokee",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2017|Honda|Accord": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/38c13ff4-a4dc-4b5c-bee0-ad8324a9d448/f4c060ad-b09f-4327-a8b9-a090d22f5abc.png",
+    "source": "https://www.cars.com/research/honda-accord-2017/specs/",
+    "title": "2017 Honda Accord Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2017,
+    "matchedMake": "Honda",
+    "matchedModel": "Accord",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2021|Toyota|Camry": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9eb880fa-f0d3-4471-8c23-547b5d1fb3a9/3fba41df-5999-4ad5-96dc-459b3f4b78ee.png",
+    "source": "https://www.cars.com/research/toyota-camry-2021/",
+    "title": "2021 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2021,
+    "matchedMake": "Toyota",
+    "matchedModel": "Camry",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Ford|Explorer": {
+    "image": "https://vexgateway.fastly.carvana.io/executions/165763143/SPIN_VIDEO_FLOOR_CLEANER/output.gif?v=1734187522.520%3Fwidth%3D600",
+    "source": "https://www.carvana.com/vehicle/3373296",
+    "title": "2018 Ford Explorer | Carvana",
+    "matchedYear": 2018,
+    "matchedMake": "Ford",
+    "matchedModel": "Explorer",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2023|Kia|Telluride": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/a9cfd04d-bfbe-409a-9787-8782258c5f5c/898e22f8-4c44-46fa-83ab-d71152b93143.png",
+    "source": "https://www.cars.com/research/kia-telluride-2023/specs/",
+    "title": "2023 Kia Telluride Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2023,
+    "matchedMake": "Kia",
+    "matchedModel": "Telluride",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2026|Toyota|Camry": {
+    "image": "https://cloudflareimages.dealereprocess.com/resrc/images/c_limit%2Cfl_lossy%2Cw_auto/v1/dvp/2297/56424248283-aHR0cHM6Ly9pbWFnZXMudW5pdHNpbnZlbnRvcnkuY29tL3VwbG9hZHMvc3RvY2tfaW1hZ2VzLzIwMjYtMDktMjkvZTdkNzFmMDZkODVkNmFmYWRhYWMyYTE2ZjZlOGRhMWMuanBn",
+    "source": "https://www.northridgetoyota.com/auto/new-2026-toyota-camry/126084168/",
+    "title": "New 2026 Toyota Camry SE in Northridge, CA - Northridge Toyota",
+    "matchedYear": 2026,
+    "matchedMake": "Toyota",
+    "matchedModel": "Camry",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2019|BMW|X5": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/7a773a0d-5ec9-4bfa-a9c1-f49ec410d782/0ab214a1-11e4-40e6-ab4f-768c017ab6e1.png",
+    "source": "https://www.cars.com/research/bmw-x5-2019/specs/",
+    "title": "2019 BMW X5 Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2019,
+    "matchedMake": "BMW",
+    "matchedModel": "X5",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Hyundai|Sonata": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/466a4927-89d3-43ec-b900-5cfebf6aa558/10b813a5-945b-4942-bf7c-a0e1116b2235.png",
+    "source": "https://www.cars.com/research/hyundai-sonata-2018/",
+    "title": "2018 Hyundai SONATA - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Hyundai",
+    "matchedModel": "Sonata",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2012|Chevrolet|Traverse": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/73ac998a-1ac5-4a18-88fb-66bafd4b3892/78cf08b3-26fe-474f-9c14-f14177cd3178.png",
+    "source": "https://www.cars.com/research/chevrolet-traverse-2012/trims/",
+    "title": "2012 Chevrolet Traverse Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2012,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Traverse",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2015|Kia|Soul": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/531194ab-54de-4186-816f-d30e2f6775f7/e300c978-0bac-4bc5-ba1a-734a9dbb01e8.png",
+    "source": "https://www.cars.com/research/kia-soul-2015/",
+    "title": "2015 Kia Soul - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2015,
+    "matchedMake": "Kia",
+    "matchedModel": "Soul",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Ford|Mustang": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/966934e9-2fac-40c1-a842-1ccd141d32f2/b603def5-2ea3-41a8-b4dc-419b2022abf3.png",
+    "source": "https://www.cars.com/research/ford-mustang-2018/specs/",
+    "title": "2018 Ford Mustang Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Ford",
+    "matchedModel": "Mustang",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2019|Chevrolet|Suburban": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/1b20e877-d6db-4c5a-a48e-f08379d9c296/c4d31200-2dda-44ea-9099-ae247b448619.png",
+    "source": "https://www.cars.com/research/chevrolet-suburban-2019/",
+    "title": "2019 Chevrolet Suburban - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2019,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Suburban",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2021|GMC|Yukon": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c03c33b4-016b-4e5b-805a-8bf7df1ebade/7278d47a-f79b-4879-a260-20a786b5054f.png",
+    "source": "https://www.cars.com/research/gmc-yukon-2021/trims/",
+    "title": "2021 GMC Yukon Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2021,
+    "matchedMake": "GMC",
+    "matchedModel": "Yukon",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Chevrolet|Sonic": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/9372da7b-29e3-4a71-9f1c-56f94c4f4ded/f54898e2-6189-4512-81b3-59f543e45c8a.png",
+    "source": "https://www.cars.com/research/chevrolet-sonic-2013/",
+    "title": "2013 Chevrolet Sonic - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2013,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Sonic",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2011|Jeep|Liberty": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/53cb111d-6f61-4ddc-b429-8ea6574c82e1/74e2dcb9-2a79-461f-8137-db181ec9af67.png",
+    "source": "https://www.cars.com/research/jeep-liberty-2011/",
+    "title": "2011 Jeep Liberty - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2011,
+    "matchedMake": "Jeep",
+    "matchedModel": "Liberty",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2010|Lexus|RX 350": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3d0875b2-99fb-4e2e-b7a3-f54aad167559/55f4f5b7-14fe-4487-843e-e718ab51cda1.png",
+    "source": "https://www.cars.com/research/lexus-rx_350-2010/",
+    "title": "2010 Lexus RX 350 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2010,
+    "matchedMake": "Lexus",
+    "matchedModel": "RX 350",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2012|Honda|Civic": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/7565/2012-Honda-Civic-front_7565_032_1836x784_SI_cropped.png?downsize=600%3A%2A&interpolation=high-quality",
+    "source": "https://www.kbb.com/honda/civic/2012/lx-sedan-4d/",
+    "title": "2012 Honda Civic LX Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2012,
+    "matchedMake": "Honda",
+    "matchedModel": "Civic",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2020|Toyota|Highlander": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/90acae21-fa2b-4bac-87f7-522822fbea05/4d43997e-5ab9-4211-bac0-c69aa1fbffc6.png",
+    "source": "https://www.cars.com/research/toyota-highlander-2020/specs/",
+    "title": "2020 Toyota Highlander Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2020,
+    "matchedMake": "Toyota",
+    "matchedModel": "Highlander",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2020|GMC|Sierra 1500": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b3f14a65-399b-47c5-9990-de68b2d5d7a3/0f0a0c51-c429-48ba-a397-cc42b1cf275c.png",
+    "source": "https://www.cars.com/research/gmc-sierra_1500-2020/specs/",
+    "title": "2020 GMC Sierra 1500 Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2020,
+    "matchedMake": "GMC",
+    "matchedModel": "Sierra 1500",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2011|Toyota|RAV4": {
+    "image": "https://vexstockimages.fastly.carvana.io/stockimages/2011_TOYOTA_RAV4_SPORT%20UTILITY%204D_SILVER_stock_desktop_1920x1080.png?v=1645499423.608%3Fwidth%3D600",
+    "source": "https://www.carvana.com/vehicle/3549876",
+    "title": "2011 Toyota RAV4 | Carvana",
+    "matchedYear": 2011,
+    "matchedMake": "Toyota",
+    "matchedModel": "RAV4",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2021|Buick|Encore GX": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/1323c6cf-6c5d-4f9c-891b-5ffef072d44e/87e91d91-c6ed-4383-8b0b-1f0ac855c09b.png",
+    "source": "https://www.cars.com/research/buick-encore_gx-2021/trims/",
+    "title": "2021 Buick Encore GX Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2021,
+    "matchedMake": "Buick",
+    "matchedModel": "Encore GX",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2023|Buick|Encore GX": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/e596960b-c978-4891-a071-99bd88fe5e04/5013263d-25a1-455b-bac0-c6400a8cfa12.png",
+    "source": "https://www.cars.com/research/buick-encore_gx-2023/",
+    "title": "2023 Buick Encore GX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2023,
+    "matchedMake": "Buick",
+    "matchedModel": "Encore GX",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2019|Ford|F150": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/eeb43424-1458-4ac4-951d-cfaa7d3eb5e6/f8e3094f-04c6-4dae-8c65-a2c1f8320a43.png",
+    "source": "https://www.cars.com/research/ford-f_150-2019/",
+    "title": "2019 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2019,
+    "matchedMake": "Ford",
+    "matchedModel": "F150",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Nissan|JUKE": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/7f103756-ad4c-4f5f-9f46-7fd481d325a8/665f5e14-8c34-43f9-b038-26569cdb11d0.png",
+    "source": "https://www.cars.com/research/nissan-juke-2013/specs/",
+    "title": "2013 Nissan Juke Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2013,
+    "matchedMake": "Nissan",
+    "matchedModel": "JUKE",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2021|Subaru|Impreza": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/13898/2021-Subaru-Impreza-front-view_13898_118_640x480.jpg",
+    "source": "https://www.kbb.com/subaru/impreza/2021/sedan-4d/",
+    "title": "2021 Subaru Impreza Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2021,
+    "matchedMake": "Subaru",
+    "matchedModel": "Impreza",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2017|Ram|2500": {
+    "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/95516762-b6e6-4bd2-b18f-db4dc2dff0f1/f7d41bea-7e58-40fd-8f90-626c8b9b9c93.png",
+    "source": "https://www.cars.com/research/ram-2500-2017/",
+    "title": "2017 RAM 2500 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2017,
+    "matchedMake": "Ram",
+    "matchedModel": "2500",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2012|Acura|MDX": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/4a8c245f-5479-4017-a6ee-cc4cbbd4b18e/21798c8d-1616-4200-b87b-b4aebe45a116.png",
+    "source": "https://www.cars.com/research/acura-mdx-2012/specs/",
+    "title": "2012 Acura MDX Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2012,
+    "matchedMake": "Acura",
+    "matchedModel": "MDX",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2021|Chevrolet|Blazer": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13417/2021-Chevrolet-Blazer-front_13417_032_1847x869_GAN_cropped.png?downsize=382%3A%2A",
+    "source": "https://www.kbb.com/chevrolet/blazer/2021/",
+    "title": "2021 Chevrolet Blazer Price, Value, Depreciation & Reviews | Kelley Blue Book",
+    "matchedYear": 2021,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Blazer",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2012|Toyota|Prius V": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/a2874eec-b10f-48b2-9c5c-8779ddbfec70/4d7a7566-5944-4e6c-b07e-c5ce021e718c.png",
+    "source": "https://www.cars.com/research/toyota-prius_v-2012/",
+    "title": "2012 Toyota Prius v - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2012,
+    "matchedMake": "Toyota",
+    "matchedModel": "Prius V",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2016|Acura|MDX": {
+    "image": "https://platform.cstatic-images.com/in/v2/b767bef0-3540-45bd-a759-30c14d75dd50/da71c3ad-c5c8-4501-a40f-0d6ad524763a/RV2zk2N08clswqPhayfKoSMh4EQ.jpg",
+    "source": "https://www.cars.com/research/acura-mdx-2016/",
+    "title": "2016 Acura MDX - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2016,
+    "matchedMake": "Acura",
+    "matchedModel": "MDX",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2016|Hyundai|Accent": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/453321e2-d7e0-4a20-aa88-a810c9751608/1025591a-2974-4270-b0cd-cd38823850a7.png",
+    "source": "https://www.cars.com/research/hyundai-accent-2016/",
+    "title": "2016 Hyundai Accent - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2016,
+    "matchedMake": "Hyundai",
+    "matchedModel": "Accent",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2019|Hyundai|Elantra": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/ExtSpP/13174/2019-Hyundai-Elantra-360SpinFrame_13174_028_2400x1800.png",
+    "source": "https://www.kbb.com/hyundai/elantra/2019/sel-sedan-4d/",
+    "title": "2019 Hyundai Elantra SEL Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2019,
+    "matchedMake": "Hyundai",
+    "matchedModel": "Elantra",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2020|GMC|Canyon": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/f1f47856-32e9-4a4c-a4a5-e9f0a0309bc8/a49f8844-53b7-42be-a7c5-3c5dd3299cb1.png",
+    "source": "https://www.cars.com/research/gmc-canyon-2020/trims/",
+    "title": "2020 GMC Canyon Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2020,
+    "matchedMake": "GMC",
+    "matchedModel": "Canyon",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2004|Toyota|Camry": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/f7b51cda-5b25-4b40-b5a9-3428072fd895/26fb87db-8b73-4018-a0ee-9697aad002df.png",
+    "source": "https://www.cars.com/research/toyota-camry-2004/",
+    "title": "2004 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2004,
+    "matchedMake": "Toyota",
+    "matchedModel": "Camry",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2010|Toyota|Prius": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/df42a0a5-d1fd-46bb-9999-dfa58e1b137b/128d7143-66f2-43f4-be1d-94151b6af783.png",
+    "source": "https://www.cars.com/research/toyota-prius-2010/",
+    "title": "2010 Toyota Prius - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2010,
+    "matchedMake": "Toyota",
+    "matchedModel": "Prius",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Kia|Optima": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/b0f451ce-e08e-4ee2-89dc-9a088439e9d3/beef42cc-c8c1-4ad0-9647-48b80248d181.png",
+    "source": "https://www.cars.com/research/kia-optima-2013/",
+    "title": "2013 Kia Optima - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2013,
+    "matchedMake": "Kia",
+    "matchedModel": "Optima",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|INFINITI|QX80": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/12549/2018-INFINITI-QX80-front-view_12549_118_640x480.jpg",
+    "source": "https://www.kbb.com/infiniti/qx80/2018/",
+    "title": "2018 INFINITI QX80 Price, Value, Depreciation & Reviews | Kelley Blue Book",
+    "matchedYear": 2018,
+    "matchedMake": "INFINITI",
+    "matchedModel": "QX80",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|Ford|Edge": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/43d349c0-8d67-4053-89d1-74d8295ba25a/1090e5ce-8974-4d7c-b976-51f05121a477.png",
+    "source": "https://www.cars.com/research/ford-edge-2014/trims/",
+    "title": "2014 Ford Edge Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2014,
+    "matchedMake": "Ford",
+    "matchedModel": "Edge",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2022|Dodge|Challenger": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/33cd2589-c4f2-40da-8446-f2d84812f6fb/4d0c44e6-84d1-4ed9-a67e-1d5b697f94f4.png",
+    "source": "https://www.cars.com/research/dodge-challenger-2022/trims/",
+    "title": "2022 Dodge Challenger Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2022,
+    "matchedMake": "Dodge",
+    "matchedModel": "Challenger",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2020|Volvo|XC60": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c9eb915f-77e7-4d01-b7f4-bb4e3669a99f/33a9afb2-1cf0-4ad6-bc90-820e0f98f6cc.png",
+    "source": "https://www.cars.com/research/volvo-xc60-2020/specs/",
+    "title": "2020 Volvo XC60 Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2020,
+    "matchedMake": "Volvo",
+    "matchedModel": "XC60",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2020|Volkswagen|Tiguan": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/69c5d4fb-f868-428a-99c6-505266065780/a3ea9cc1-462f-4b0f-9d95-6632c40faf57.png",
+    "source": "https://www.cars.com/research/volkswagen-tiguan-2020/",
+    "title": "2020 Volkswagen Tiguan - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2020,
+    "matchedMake": "Volkswagen",
+    "matchedModel": "Tiguan",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2017|BMW|5-Series": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/11854/2017-BMW-5%20Series-front_11854_032_1836x740_300_cropped.png?downsize=382%3A%2A",
+    "source": "https://www.kbb.com/bmw/5-series/2017/",
+    "title": "2017 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+    "matchedYear": 2017,
+    "matchedMake": "BMW",
+    "matchedModel": "5-Series",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Cadillac|CTS": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/84f446e1-33a9-4dff-8623-0700de3df128/bb4a5a54-0d05-42b5-b9ef-dbe027b1aca4.png",
+    "source": "https://www.cars.com/research/cadillac-cts-2013/trims/",
+    "title": "2013 Cadillac CTS Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2013,
+    "matchedMake": "Cadillac",
+    "matchedModel": "CTS",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2016|GMC|Yukon": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/c9090bf2-8c55-40b5-b53e-a35299c33dc3/0008c445-dfd8-426b-8e9b-a7467dcebb43.png",
+    "source": "https://www.cars.com/research/gmc-yukon-2016/trims/",
+    "title": "2016 GMC Yukon Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2016,
+    "matchedMake": "GMC",
+    "matchedModel": "Yukon",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2021|Ford|Ranger": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/96e3e898-d86d-4f0f-b2fe-c49b90a92819/357b4415-3455-411d-8792-bd1cc8013335.png",
+    "source": "https://www.cars.com/research/ford-ranger-2021/",
+    "title": "2021 Ford Ranger - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2021,
+    "matchedMake": "Ford",
+    "matchedModel": "Ranger",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2016|Audi|A6": {
+    "image": "https://www.edmunds.com/assets/m/for-sale/c3-wauhgbfc5gn037213/img-1-600x400.jpg",
+    "source": "https://www.edmunds.com/2016-audi-a6-30t-prestige-quattro/",
+    "title": "2016 Audi A6 3.0T Prestige quattro for Sale Near Me | Edmunds",
+    "matchedYear": 2016,
+    "matchedMake": "Audi",
+    "matchedModel": "A6",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Jeep|Wrangler": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8333/2013-Jeep-Wrangler-front_8333_032_2400x1800_PW7.png?crop=1.0xw%3A0.90xh%3Bleft%2Ctop&downsize=600%3A%2A&interpolation=high-quality",
+    "source": "https://www.kbb.com/jeep/wrangler/2013/sport-suv-2d/",
+    "title": "2013 Jeep Wrangler Sport SUV 2D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2013,
+    "matchedMake": "Jeep",
+    "matchedModel": "Wrangler",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Ford|Edge": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/523aeadc-d9c7-4cee-9b30-b8965cc3169a/0204e824-2c7c-4b7c-9b4e-e3e1a1e00fcd.png",
+    "source": "https://www.cars.com/research/ford-edge-2018/",
+    "title": "2018 Ford Edge - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Ford",
+    "matchedModel": "Edge",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2008|Nissan|Titan": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/f748fe8d-3dc8-4eed-a65b-76152b9c4182/bb998f47-2b3c-4e15-b086-fac6c99c0d1b.png",
+    "source": "https://www.cars.com/research/nissan-titan-2008/",
+    "title": "2008 Nissan Titan - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2008,
+    "matchedMake": "Nissan",
+    "matchedModel": "Titan",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Chevrolet|SILVERADO 3500": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3a0403a0-3cda-4d0d-98df-040f03cb3c32/d2c69514-4d2e-4e3c-9360-914c10da5b3e.png",
+    "source": "https://www.cars.com/research/chevrolet-silverado_3500-2018/specs/",
+    "title": "2018 Chevrolet Silverado 3500 Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "SILVERADO 3500",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2012|Subaru|Outback": {
+    "image": "https://file.kbb.com/kbb/vehicleimage/housenew/640x480/2012/2012-subaru-outback-frontside_suout111.jpg",
+    "source": "https://www.kbb.com/subaru/outback/2012/25i-limited-wagon-4d/",
+    "title": "2012 Subaru Outback 2.5i Limited Wagon 4D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2012,
+    "matchedMake": "Subaru",
+    "matchedModel": "Outback",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2020|Ford|S/D C/C": {
+    "image": "https://www.ranchworldads.com/images/listings/1163595586_66c4c6da7faa10_40838999.jpg",
+    "source": "https://www.ranchworldads.com/classified.php?listing=186738",
+    "title": "2020 Ford F-350 STX 4x4 STK#8293",
+    "matchedYear": 2020,
+    "matchedMake": "Ford",
+    "matchedModel": "S/D C/C",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2016|Honda|CR-V": {
+    "image": "https://platform.cstatic-images.com/xxlarge/in/v2/stock_photos/0096554a-508c-437e-bb30-cf48f91d95a6/02ae26e3-90ac-4af4-a7a0-7bd5fa5bd59f.png",
+    "source": "https://www.cars.com/research/honda-cr_v-2016/",
+    "title": "2016 Honda CR-V - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2016,
+    "matchedMake": "Honda",
+    "matchedModel": "CR-V",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Ford|F150": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/3e02d7b0-f853-4cf0-ba62-bf9c82e7c5d5/7fb63a75-9a39-4ded-b37e-a48ceee8b34e.png",
+    "source": "https://www.cars.com/research/ford-f_150-2018/",
+    "title": "2018 Ford F-150 - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Ford",
+    "matchedModel": "F150",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2017|Jeep|Wrangler": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/2ede3050-a36d-4e7c-8670-e69379f8355e/5caafc52-9057-41d8-84dc-f7571f346ce3.png",
+    "source": "https://www.cars.com/research/jeep-wrangler-2017/",
+    "title": "2017 Jeep Wrangler - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2017,
+    "matchedMake": "Jeep",
+    "matchedModel": "Wrangler",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|BMW|5-Series": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/9159/2014-BMW-5%20Series-front_9159_032_2400x1800_A83_nologo.png",
+    "source": "https://www.kbb.com/bmw/5-series/2014/",
+    "title": "2014 BMW 5 Series Price, Value, Depreciation & Reviews | Kelley Blue Book",
+    "matchedYear": 2014,
+    "matchedMake": "BMW",
+    "matchedModel": "5-Series",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2006|Ford|Expedition": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/cb2a18f5-0348-4bc6-91d0-f10d1c856fa7/5a4a1fee-cf36-4240-a714-ed718104f6ff.png",
+    "source": "https://www.cars.com/research/ford-expedition-2006/trims/",
+    "title": "2006 Ford Expedition Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2006,
+    "matchedMake": "Ford",
+    "matchedModel": "Expedition",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2012|Ram|2500": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/28e4b086-ac0d-46a2-9c9a-85c285c32514/b15454f9-df2f-4e82-a257-239ee3f9d3fa.png",
+    "source": "https://www.cars.com/research/ram-2500-2012/specs/",
+    "title": "2012 RAM 2500 Specs, Dimensions & Colors | Cars.com",
+    "matchedYear": 2012,
+    "matchedMake": "Ram",
+    "matchedModel": "2500",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2019|Nissan|Sentra": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/StJ/12999/2019-Nissan-Sentra-front-wide_12999_120_640x480.jpg",
+    "source": "https://www.kbb.com/nissan/sentra/2019/sv-sedan-4d/",
+    "title": "2019 Nissan Sentra SV Sedan 4D Price, Listings & Reviews | Kelley Blue Book",
+    "matchedYear": 2019,
+    "matchedMake": "Nissan",
+    "matchedModel": "Sentra",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2017|Ford|Focus": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/2864c234-469e-476f-a0ff-6e0a89d9554b/d3d04acd-357f-4b3c-9d72-7d4085e0704d.png",
+    "source": "https://www.cars.com/research/ford-focus-2017/trims/",
+    "title": "2017 Ford Focus Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2017,
+    "matchedMake": "Ford",
+    "matchedModel": "Focus",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|Buick|Enclave": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/9accf7c4-c1fe-4e6d-9692-b5a9c582601a/5b189d42-98ec-46e7-b40a-2ba279c8552b.png",
+    "source": "https://www.cars.com/research/buick-enclave-2014/trims/",
+    "title": "2014 Buick Enclave Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2014,
+    "matchedMake": "Buick",
+    "matchedModel": "Enclave",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2013|Chevrolet|Impala": {
+    "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/8613/2013-Chevrolet-Impala-front_8613_032_1809x722_GLJ_cropped.png?downsize=%2A%3A150&interpolation=high-quality",
+    "source": "https://www.kbb.com/chevrolet/impala/2013/consumer-reviews/",
+    "title": "2013 Chevrolet Impala Consumer Reviews & Ratings | Kelley Blue Book",
+    "matchedYear": 2013,
+    "matchedMake": "Chevrolet",
+    "matchedModel": "Impala",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2014|Ford|Explorer": {
+    "image": "https://platform.cstatic-images.com/in/v2/stock_photos/7be4836f-8b54-44aa-8e28-83d957d7f886/b8df1a42-c3ec-42b0-8ffd-9be2265861bd.png",
+    "source": "https://www.cars.com/research/ford-explorer-2014/trims/",
+    "title": "2014 Ford Explorer Trim Levels & Configurations | Cars.com",
+    "matchedYear": 2014,
+    "matchedMake": "Ford",
+    "matchedModel": "Explorer",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2010|Ford|Explorer": {
+    "image": "https://platform.cstatic-images.com/xlarge/in/v2/stock_photos/b5dd00bb-033a-4d59-8d7b-3d5abe369d80/de117167-c7a4-4655-8cb4-90cfbc6113cb.png",
+    "source": "https://www.cars.com/research/ford-explorer-2010/",
+    "title": "2010 Ford Explorer - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2010,
+    "matchedMake": "Ford",
+    "matchedModel": "Explorer",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  },
+  "2018|Toyota|Camry": {
+    "image": "https://platform.cstatic-images.com/in/v2/575cfd91-f11a-5315-b4d8-2ca951ff6589/d763d0a4-b054-4ad4-8a35-888bf47aa0ce/GJ39cUfnwjn2IaRoIRbPZp12ERM.jpg",
+    "source": "https://www.cars.com/research/toyota-camry-2018/",
+    "title": "2018 Toyota Camry - Specs, Prices, MPG, Reviews & Photos | Cars.com",
+    "matchedYear": 2018,
+    "matchedMake": "Toyota",
+    "matchedModel": "Camry",
+    "referenceOnly": true,
+    "verifiedYearModel": true
+  }
+}

@@ -44,6 +44,12 @@ function findJumpTarget(text,cars) {
 if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget};
 if (typeof document !== 'undefined') {
 const $ = id => document.getElementById(id);
+function updateScrollTop() {
+ $('scroll-top').hidden=window.scrollY<600 || document.body.classList.contains('detail-open');
+}
+window.addEventListener('scroll',updateScrollTop,{passive:true});
+$('scroll-top').onclick=()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+updateScrollTop();
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money = n => n == null || n < 0 ? '—' : '$' + Number(n).toLocaleString('en-US');
 const clean = s => s && s !== 'N/A' ? s : 'Not provided';
@@ -58,10 +64,12 @@ function lockBackground() {
  backgroundScroll=window.scrollY;
  document.body.style.top=`-${backgroundScroll}px`;
  document.body.classList.add('detail-open');
+ updateScrollTop();
 }
 function unlockBackground() {
  if(!document.body.classList.contains('detail-open'))return;
  document.body.classList.remove('detail-open');document.body.style.top='';window.scrollTo(0,backgroundScroll);
+ updateScrollTop();
 }
 function render() {
  const query = $('search').value.toLowerCase().trim(), make = $('make').value;
@@ -137,7 +145,7 @@ function jumpToCar(c) {
  tile.scrollIntoView({block:'center'});tile.classList.add('scan-match');tile.querySelector('.view').focus({preventScroll:true});
  $('status').textContent=`Jumped to: ${c.lot || 'Unassigned lot'} · ${c.year} ${c.make} ${c.model}`;
 }
-function jumpFromBox(){const c=findJumpTarget($('jump-input').value,cars);if(c)jumpToCar(c);else $('jump-status').textContent='No matching car in this run list.';}
+function jumpFromBox(){const c=findJumpTarget($('jump-input').value,cars);$('jump-input').value='';if(c)jumpToCar(c);else $('jump-status').textContent='No matching car in this run list.';}
 $('jump-button').onclick=jumpFromBox;
 $('jump-input').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();jumpFromBox();}});
 $('jump-input').addEventListener('input',()=>{$('jump-status').textContent='';});

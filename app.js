@@ -97,26 +97,44 @@ function openCar(c) {
  $('close').focus({preventScroll:true});
  loadPhotos(c);
 }
-let photoIndexPromise=null, photoGeneration=0;
+let photoIndexPromise=null, referenceIndexPromise=null, photoGeneration=0;
 function getPhotoIndex(refresh=false) {
  if(refresh)photoIndexPromise=null;
  if(!photoIndexPromise)photoIndexPromise=fetch('data/photos.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Photo index unavailable');return r.json();}).catch(e=>{photoIndexPromise=null;throw e;});
  return photoIndexPromise;
 }
 function safePhotoUrl(url) {try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname);}catch{return false;}}
+function safeReferenceUrl(url) {try{const u=new URL(url);return u.protocol==='https:' && ['upload.wikimedia.org','thumb.wikimedia.org'].includes(u.hostname);}catch{return false;}}
+function getReferenceIndex(refresh=false) {
+ if(refresh)referenceIndexPromise=null;
+ if(!referenceIndexPromise)referenceIndexPromise=fetch('data/reference-photos.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{vehicles:{}}).catch(()=>({vehicles:{}}));
+ return referenceIndexPromise;
+}
+function setTilePhoto(slot,url,reference,onFailure) {
+ if(slot.dataset.photoUrl===url)return;
+ slot.dataset.photoUrl=url;slot.replaceChildren();slot.classList.toggle('reference-preview',!!reference);
+ const label=document.createElement('span');label.textContent='Fetching images…';slot.append(label);
+ if(reference){
+  const badge=document.createElement('strong');badge.className='preview-badge';badge.textContent='PREVIEW — NOT THE ACTUAL CAR';slot.append(badge);
+  const credit=document.createElement('a');credit.className='preview-credit';credit.href=reference.source;credit.target='_blank';credit.rel='noopener noreferrer';
+  credit.textContent=`Model reference · year / trim may differ · ${reference.artist || 'Wikimedia Commons'} · ${reference.license}`;slot.append(credit);
+ }
+ const image=new Image();image.alt=reference?`REFERENCE ONLY — not the actual auction car. ${reference.title}`:slot.dataset.photoAlt;
+ image.referrerPolicy='no-referrer';image.decoding='async';image.hidden=true;
+ let finished=false;const timeout=setTimeout(()=>fail(),20000);
+ const fail=()=>{if(finished)return;finished=true;clearTimeout(timeout);delete slot.dataset.photoUrl;onFailure();};
+ image.onload=()=>{if(finished)return;finished=true;clearTimeout(timeout);label.remove();image.hidden=false;};image.onerror=fail;
+ slot.append(image);image.src=url;
+}
 async function loadTilePhotos(refresh=false) {
  try {
-  const index=await getPhotoIndex(refresh);
+  const [index,references]=await Promise.all([getPhotoIndex(refresh),getReferenceIndex(refresh)]);
   for(const slot of $('grid').querySelectorAll('[data-photo-vin]')) {
    const url=index.vehicles?.[slot.dataset.photoVin]?.images?.find(safePhotoUrl);
-   if(!url){if(!slot.querySelector('img'))slot.textContent=index.error?'Images temporarily unavailable':'No image';continue;}
-   if(slot.dataset.photoUrl===url)continue;
-   slot.dataset.photoUrl=url;slot.replaceChildren();
-   const label=document.createElement('span');label.textContent='Fetching images…';slot.append(label);
-   const image=new Image();image.alt=slot.dataset.photoAlt;image.referrerPolicy='no-referrer';image.decoding='async';image.hidden=true;
-   image.onload=()=>{label.remove();image.hidden=false;};
-   image.onerror=()=>{image.remove();label.textContent='No image';delete slot.dataset.photoUrl;};
-   slot.append(image);image.src=url;
+   const reference=references.vehicles?.[slot.dataset.photoVin];
+   const empty=()=>{slot.replaceChildren();slot.classList.remove('reference-preview');delete slot.dataset.photoUrl;slot.textContent=index.error?'Images temporarily unavailable':'No image';};
+   const fallback=()=>{if(reference && safeReferenceUrl(reference.image) && /^https:\/\/commons\.wikimedia\.org\//.test(reference.source))setTilePhoto(slot,reference.image,reference,empty);else empty();};
+   if(url)setTilePhoto(slot,url,null,fallback);else fallback();
   }
  }catch{for(const slot of $('grid').querySelectorAll('[data-photo-vin]'))if(!slot.querySelector('img'))slot.textContent='Images temporarily unavailable';}
 }

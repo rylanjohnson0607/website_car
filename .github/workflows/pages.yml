@@ -27,6 +27,8 @@ jobs:
         run: python scripts/sync-feed.py
       - name: Index public auction photos by VIN
         run: python scripts/sync-photos.py
+      - name: Find attributed reference previews for missing auction photos
+        run: python scripts/sync-reference-photos.py
       - uses: actions/configure-pages@v6.0.0
       - name: Prepare public site
         run: |

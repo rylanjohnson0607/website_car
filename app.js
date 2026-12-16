@@ -116,8 +116,6 @@ function setTilePhoto(slot,url,reference,onFailure) {
  const label=document.createElement('span');label.textContent='Fetching images…';slot.append(label);
  if(reference){
   const badge=document.createElement('strong');badge.className='preview-badge';badge.textContent='PREVIEW — NOT THE ACTUAL CAR';slot.append(badge);
-  const credit=document.createElement('a');credit.className='preview-credit';credit.href=reference.source;credit.target='_blank';credit.rel='noopener noreferrer';
-  credit.textContent=`Model reference · year / trim may differ · ${reference.artist || 'Wikimedia Commons'} · ${reference.license}`;slot.append(credit);
  }
  const image=new Image();image.alt=reference?`REFERENCE ONLY — not the actual auction car. ${reference.title}`:slot.dataset.photoAlt;
  image.referrerPolicy='no-referrer';image.decoding='async';image.hidden=true;
@@ -146,7 +144,7 @@ async function loadPhotos(c) {
   if(generation!==photoGeneration || active?.vin!==c.vin)return;
   if(index.error)throw new Error(index.error);
   const record=index.vehicles?.[c.vin], urls=[...new Set(record?.images || [])].filter(url=>{try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname);}catch{return false;}});
-  const source=$('photo-source');source.hidden=!record?.source;
+  const source=$('photo-source');source.hidden=true;
   if(record?.source){source.href=record.source;source.textContent=record.previewOnly?'View on auction site · sign in for more photos':'View on auction site';}
   if(!urls.length){status.textContent='No image';return;}
   let loaded=0,settled=0;

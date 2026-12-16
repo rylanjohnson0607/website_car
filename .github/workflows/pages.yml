@@ -25,6 +25,8 @@ jobs:
           python-version: '3.12'
       - name: Refresh Pastebin inventory
         run: python scripts/sync-feed.py
+      - name: Index public auction photos by VIN
+        run: python scripts/sync-photos.py
       - uses: actions/configure-pages@v6.0.0
       - name: Prepare public site
         run: |

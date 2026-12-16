@@ -86,7 +86,7 @@ function openCar(c) {
  const ordered=[...cars].sort(lotOrder), next=ordered[ordered.findIndex(car=>car.vin===c.vin)+1];
  const labels=['Year','Make','Model','Trim','VIN','Mileage','Exterior','Interior','Field 9','Doors','Transmission','Engine (L)','Cylinders','Drivetrain','Fuel','Field 16','Status','Field 18','Field 19','Field 20','Field 21'];
  const facts=[...c.f.slice(0,21).map((v,i)=>[labels[i],clean(v)]),...c.f.slice(45).map((v,i)=>[['Engine detail','Transmission detail','Body / style','Additional info','Drive detail','Keys','Auction','Lot'][i] || `Extra field ${i+46}`,clean(v)])];
- $('detail-content').innerHTML=`<p class="eyebrow">${escape(c.lot || `CAR ${c.index+1}`)} · ${c.year}</p><h2>${c.year} ${escape(c.make+' '+c.model)}</h2>${alerts(c)}<p class="hint">${escape(c.vin)} <button id="copy-vin">Copy VIN</button></p><div class="facts">${facts.filter(([k,v])=>v!=='Not provided' || !k.startsWith('Field')).map(([k,v])=>`<div class="fact"><span>${escape(k)}</span>${escape(v)}</div>`).join('')}</div>${alerts(c)}<div class="tables">${table(c.private,'Private party')}${table(c.trade,'Trade-in',alerts(c))}</div><p class="hint">Values are from the imported export. A dash means unavailable. No valuation date was supplied.</p><div class="next-car-row"><button id="next-car" class="view" ${next?'':'disabled'}>${next ? `Next car: ${escape(next.lot || `Car ${next.index+1}`)} · ${next.year} ${escape(next.make+' '+next.model)} →` : 'End of lot — no next car'}</button></div><h3>Your auction plan</h3><div class="note-grid"><label class="field">Maximum bid ($)<input id="bid" type="number" min="0" step="1" value="${escape(note(c).bid || '')}"></label><label class="field">Auction result<select id="outcome">${['Watching','Bidding','Bought','Passed'].map(v=>`<option ${note(c).outcome===v?'selected':''}>${v}</option>`).join('')}</select></label></div><label class="field notes-label">Inspection & notes<textarea id="notes" placeholder="Condition, repairs, fees, things to check…">${escape(note(c).text || '')}</textarea></label><p class="hint" id="save-hint">${storageOK?'Saves automatically on this device.':'Storage unavailable. Export your notes before leaving.'}</p><details><summary>Original imported record</summary><pre>${escape(c.raw)}</pre></details>`;
+ $('detail-content').innerHTML=`<p class="eyebrow">${escape(c.lot || `CAR ${c.index+1}`)} · ${c.year}</p><h2>${c.year} ${escape(c.make+' '+c.model)}</h2>${alerts(c)}<section class="photo-section" aria-label="Vehicle photos"><p id="photo-status" role="status">Fetching images…</p><div id="vehicle-photos" class="photo-gallery" tabindex="0" aria-label="Vehicle photos, scroll sideways"></div><a id="photo-source" class="hint" target="_blank" rel="noopener noreferrer" hidden></a></section><p class="hint">${escape(c.vin)} <button id="copy-vin">Copy VIN</button></p><div class="facts">${facts.filter(([k,v])=>v!=='Not provided' || !k.startsWith('Field')).map(([k,v])=>`<div class="fact"><span>${escape(k)}</span>${escape(v)}</div>`).join('')}</div>${alerts(c)}<div class="tables">${table(c.private,'Private party')}${table(c.trade,'Trade-in',alerts(c))}</div><p class="hint">Values are from the imported export. A dash means unavailable. No valuation date was supplied.</p><div class="next-car-row"><button id="next-car" class="view" ${next?'':'disabled'}>${next ? `Next car: ${escape(next.lot || `Car ${next.index+1}`)} · ${next.year} ${escape(next.make+' '+next.model)} →` : 'End of lot — no next car'}</button></div><h3>Your auction plan</h3><div class="note-grid"><label class="field">Maximum bid ($)<input id="bid" type="number" min="0" step="1" value="${escape(note(c).bid || '')}"></label><label class="field">Auction result<select id="outcome">${['Watching','Bidding','Bought','Passed'].map(v=>`<option ${note(c).outcome===v?'selected':''}>${v}</option>`).join('')}</select></label></div><label class="field notes-label">Inspection & notes<textarea id="notes" placeholder="Condition, repairs, fees, things to check…">${escape(note(c).text || '')}</textarea></label><p class="hint" id="save-hint">${storageOK?'Saves automatically on this device.':'Storage unavailable. Export your notes before leaving.'}</p><details><summary>Original imported record</summary><pre>${escape(c.raw)}</pre></details>`;
  for(const id of ['bid','outcome','notes']) $(id).addEventListener('input',()=>{notes[c.vin]={...note(c),bid:$('bid').value,outcome:$('outcome').value,text:$('notes').value};persist();render();if(!storageOK)$('save-hint').textContent='Storage unavailable. Export notes before leaving.';});
  $('copy-vin').onclick=async()=>{try{await navigator.clipboard.writeText(c.vin);$('copy-vin').textContent='Copied';}catch{$('copy-vin').textContent='Select VIN above to copy';}};
  $('next-car').onclick=()=>{if(next)openCar(next);};
@@ -94,6 +94,33 @@ function openCar(c) {
  if(!$('detail').open) $('detail').showModal();
  $('detail').scrollTop=0;
  $('close').focus({preventScroll:true});
+ loadPhotos(c);
+}
+let photoIndexPromise=null, photoGeneration=0;
+async function loadPhotos(c) {
+ const generation=++photoGeneration, gallery=$('vehicle-photos'), status=$('photo-status');
+ gallery.replaceChildren();status.textContent='Fetching images…';
+ try {
+  if(!photoIndexPromise)photoIndexPromise=fetch('data/photos.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Photo index unavailable');return r.json();}).catch(e=>{photoIndexPromise=null;throw e;});
+  const index=await photoIndexPromise;
+  if(generation!==photoGeneration || active?.vin!==c.vin)return;
+  if(index.error)throw new Error(index.error);
+  const record=index.vehicles?.[c.vin], urls=[...new Set(record?.images || [])].filter(url=>{try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname);}catch{return false;}});
+  const source=$('photo-source');source.hidden=!record?.source;
+  if(record?.source){source.href=record.source;source.textContent=record.previewOnly?'View on auction site · sign in for more photos':'View on auction site';}
+  if(!urls.length){status.textContent='No image';return;}
+  let loaded=0,settled=0;
+  const update=()=>{if(generation!==photoGeneration)return;status.textContent=loaded ? `${loaded} photo${loaded===1?'':'s'}${settled<urls.length?' · fetching images…':''} · swipe sideways to browse` : settled===urls.length?'No image':'Fetching images…';};
+  for(const [i,url] of urls.entries()) {
+   const frame=document.createElement('figure'), image=new Image();frame.hidden=true;
+   image.alt=`${c.year} ${c.make} ${c.model} — auction photo ${i+1}`;image.referrerPolicy='no-referrer';image.decoding='async';
+   const caption=document.createElement('figcaption');caption.textContent=`Photo ${i+1} of ${urls.length}`;
+   frame.append(image,caption);gallery.append(frame);
+   let done=false;const timer=setTimeout(()=>finish(false),20000);
+   function finish(ok){if(done)return;done=true;clearTimeout(timer);if(generation!==photoGeneration)return;settled++;if(ok){loaded++;frame.hidden=false;}else frame.remove();update();}
+   image.onload=()=>finish(true);image.onerror=()=>finish(false);image.src=url;
+  }
+ } catch {if(generation===photoGeneration)status.textContent='Unable to fetch images. Try reopening this car.';}
 }
 async function load() {
  $('refresh').disabled=true;

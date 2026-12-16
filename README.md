@@ -23,6 +23,8 @@ The workflow downloads the Pastebin server-side and publishes it with the site, 
 
 ## Data and device notes
 
+- Vehicle details load a sideways-scrollable photo gallery from `data/photos.json`. GitHub Actions refreshes this VIN index from the current public Hwy 515 presale report every scheduled deployment. It stores links only; the browser loads each image directly from the auction's image host. Only photos actually exposed on the public listing/detail page are included. Login-only galleries are not accessible to the public sync, so some cars have a single preview and a link to sign in on the auction site. Cars absent from the current public list show **No image**; network/index failures show an error rather than claiming no photos exist.
+
 - **Scan VIN** reads Code 39, Code 128, QR, Data Matrix and PDF417 barcodes using the bundled ZXing multi-format reader. It needs camera permission and HTTPS for live scanning. You can also choose a barcode photo or enter/paste the barcode text. Matching is against full VINs in the current inventory; successful scans clear filters, restore lot order and highlight the car. Images are decoded locally and are not uploaded. Printed VIN text without a barcode is not supported by the camera reader.
 - Search `A27` for an exact lot, or `A` for all lane A cars. `AXX` and `A*` are not wildcards.
 - The separate **Jump to** box accepts lot, VIN, make/model, or other vehicle text. It restores the full run list in lot order and highlights the first match instead of filtering it.

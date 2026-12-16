@@ -1,8 +1,18 @@
 name: Refresh inventory and publish
+run-name: Auction rebuild ${{ inputs.refresh_request || github.run_id }}
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      reset_photos:
+        description: Rebuild photo indexes from scratch
+        type: boolean
+        default: false
+      refresh_request:
+        description: Website refresh request identifier
+        type: string
+        default: ''
   schedule:
     - cron: '*/15 * * * *'
 permissions:
@@ -15,6 +25,8 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    env:
+      AUCTION_FULL_REFRESH: ${{ inputs.reset_photos && 'true' || 'false' }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -25,13 +37,19 @@ jobs:
           python-version: '3.12'
       - name: Refresh Pastebin inventory
         run: python scripts/sync-feed.py
+      - name: Clear generated photo indexes for full refresh
+        if: inputs.reset_photos
+        run: python scripts/reset-photo-indexes.py
       - name: Index public auction photos by VIN
         run: python scripts/sync-photos.py
       - name: Find attributed reference previews for missing auction photos
         run: python scripts/sync-reference-photos.py
       - uses: actions/configure-pages@v6.0.0
       - name: Prepare public site
+        env:
+          REFRESH_REQUEST: ${{ inputs.refresh_request }}
         run: |
+          python scripts/write-refresh-status.py
           mkdir _site
           cp index.html style.css app.js _site/
           cp -r data _site/

@@ -40,4 +40,12 @@ The workflow downloads the Pastebin server-side and publishes it with the site, 
 
 ## Local checks
 
+## Full refresh from the website
+
+Click **Full refresh**, enter a GitHub token limited to this repository with **Actions: write**, check the confirmation box, and click **Confirm full refresh**. The token is sent directly to GitHub for workflow dispatch, cleared from the form, and never saved in browser storage or the repository. GitHub Pages is static, so this administrator authentication is needed to start the server job safely.
+
+The server reloads Pastebin, clears only generated photo manifests in its temporary checkout, fetches current auction galleries, rebuilds exact-year reference mappings from the verified catalog, checks reference image headers and alternatives, and republishes. It preserves the previous deployment on failure. Notes, bids and favorites remain in local browser storage. The website reports progress and reloads inventory/photos after success. The normal Refresh button only reloads published data.
+
+The verified year/model source catalog remains intact; a full rebuild does not perform a new Google search for unknown model years. New year/model combinations need a catalog entry.
+
 Run `node --test tests.cjs` and `python scripts/sync-feed.py`. Preview with `python -m http.server 8000` from this folder, then open `http://localhost:8000`.

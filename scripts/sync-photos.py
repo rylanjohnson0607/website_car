@@ -2,6 +2,7 @@
 import concurrent.futures
 import datetime
 import json
+import os
 import http.cookiejar
 import pathlib
 import re
@@ -103,6 +104,8 @@ def main():
         destination.write_text(json.dumps(result, indent=2), encoding='utf-8')
         print(f'Indexed {sum(len(v["images"]) for v in vehicles.values())} public photos for {len(vehicles)} matching VINs')
     except Exception as error:
+        if os.environ.get('AUCTION_FULL_REFRESH') == 'true':
+            raise RuntimeError('Full photo rebuild failed; preserving the previously published site') from error
         # Preserve a previously working index when the auction is temporarily unavailable.
         print(f'Photo refresh unavailable: {error}; keeping previous photo index')
         if not destination.exists():

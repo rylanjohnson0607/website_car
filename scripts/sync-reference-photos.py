@@ -3,6 +3,9 @@ import datetime
 import json
 import pathlib
 import re
+import os
+import urllib.request
+import concurrent.futures
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
@@ -20,6 +23,22 @@ def main():
         record=catalog.get('|'.join([year,make,model]))
         if valid_record(record,year,make,model):
             vehicles[vin]=record
+    if os.environ.get('AUCTION_FULL_REFRESH') == 'true':
+        def validate(record):
+            candidates=[record]+[{**record,**a} for a in record.get('alternates',[])]
+            for candidate in candidates:
+                try:
+                    req=urllib.request.Request(candidate['image'],method='HEAD',headers={'User-Agent':'AuctionDesk/1.0 photo refresh'})
+                    with urllib.request.urlopen(req,timeout=8) as response:
+                        if response.status==200 and response.headers.get('Content-Type','').startswith('image/'):
+                            return {**record,'image':candidate['image'],'source':candidate.get('source',record['source']),'title':candidate.get('title',record['title'])}
+                except Exception:
+                    continue
+            # Some hosts reject HEAD even when browsers can display their photos.
+            return record
+        keys=list(vehicles)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
+            vehicles=dict(zip(keys,executor.map(validate,vehicles.values())))
     destination=ROOT/'data/reference-photos.json'
     destination.write_text(json.dumps({'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'vehicles':vehicles},indent=2),encoding='utf-8')
     print(f'Indexed {len(vehicles)} exact model-year reference photos, including backups for auction-listed cars')

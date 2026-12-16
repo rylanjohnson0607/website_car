@@ -279,5 +279,60 @@ $('scan-photo').onchange=async e=>{
 $('camera-select').onchange=()=>$('start-camera').click();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadTilePhotos(true);if(!$('scanner').open)return;if(document.hidden){stopScan();$('scan-status').textContent='Camera paused.';}else $('start-camera').click();});
 setInterval(()=>{if(!document.hidden)loadTilePhotos(true);},60000);
+let rebuildTimer=null;
+const rebuildApi='https://api.github.com/repos/rylanjohnson0607/website_car/actions';
+function endRebuild(message){clearTimeout(rebuildTimer);$('full-refresh-status').textContent=message;$('full-refresh').disabled=false;}
+async function watchRebuild(request,started) {
+ try {
+  const marker=await fetch('data/refresh-status.json?t='+Date.now(),{cache:'no-store'});
+  if(marker.ok && (await marker.json()).request===request){
+   photoIndexPromise=null;referenceIndexPromise=null;photoGeneration++;
+   await load();await loadTilePhotos(true);endRebuild('Full refresh complete. Inventory and photo links reloaded.');return;
+  }
+ }catch{}
+ try {
+  const response=await fetch(`${rebuildApi}/workflows/pages.yml/runs?event=workflow_dispatch&per_page=20&t=${Date.now()}`,{cache:'no-store'});
+  if(response.ok){
+   const run=(await response.json()).workflow_runs?.find(run=>run.display_title?.includes(request));
+   if(run){
+    $('refresh-run').href=run.html_url;$('refresh-run').hidden=false;
+    if(run.status==='completed'){
+     if(run.conclusion!=='success'){endRebuild('Rebuild failed. The previous site is still available. Open progress for details.');return;}
+     photoIndexPromise=null;referenceIndexPromise=null;photoGeneration++;
+     await load();await loadTilePhotos(true);
+     endRebuild('Full refresh complete. Inventory and photo links reloaded.');return;
+    }
+    $('full-refresh-status').textContent=run.status==='queued'?'Server rebuild queued…':'Server is rebuilding inventory and photo links…';
+   }
+  }
+ }catch{}
+ if(Date.now()-started>20*60*1000){endRebuild('Still waiting for completion. Check rebuild progress before starting another request.');return;}
+ rebuildTimer=setTimeout(()=>watchRebuild(request,started),8000);
+}
+$('full-refresh').onclick=()=>{
+ $('refresh-error').textContent='';$('refresh-ack').checked=false;$('refresh-token').value='';
+ $('refresh-cancel').disabled=false;$('refresh-submit').disabled=false;
+ lockBackground();$('refresh-confirm').showModal();
+};
+$('refresh-cancel').onclick=()=>$('refresh-confirm').close();
+$('refresh-confirm').addEventListener('close',()=>{$('refresh-token').value='';$('refresh-ack').checked=false;unlockBackground();});
+$('refresh-form').onsubmit=async event=>{
+ event.preventDefault();if(!$('refresh-form').reportValidity())return;
+ const token=$('refresh-token').value.trim();if(!token){$('refresh-error').textContent='Enter a GitHub admin token.';return;}
+ const request=crypto.randomUUID(),started=Date.now();
+ $('refresh-token').value='';$('refresh-submit').disabled=true;$('refresh-cancel').disabled=true;$('full-refresh').disabled=true;
+ $('refresh-error').textContent='';$('full-refresh-status').textContent='Requesting server rebuild…';
+ $('refresh-run').href='https://github.com/rylanjohnson0607/website_car/actions';$('refresh-run').hidden=false;
+ try {
+  const response=await fetch(`${rebuildApi}/workflows/pages.yml/dispatches`,{method:'POST',headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs:{reset_photos:true,refresh_request:request}})});
+  if(!response.ok){
+   $('refresh-error').textContent=response.status===401||response.status===403?'GitHub rejected this token. It needs Actions: write access to website_car.':`GitHub could not start the rebuild (HTTP ${response.status}).`;
+   $('refresh-submit').disabled=false;$('refresh-cancel').disabled=false;endRebuild('Rebuild not started.');return;
+  }
+  $('refresh-confirm').close();$('full-refresh-status').textContent='Server rebuild requested. Waiting for GitHub…';watchRebuild(request,started);
+ }catch{
+  $('refresh-confirm').close();$('full-refresh-status').textContent='Connection interrupted; checking whether GitHub accepted the request…';watchRebuild(request,started);
+ }
+};
 load();
 }

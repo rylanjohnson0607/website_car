@@ -37,10 +37,12 @@ test('fair trade-in falls back to low only when midpoint is missing',()=>{
  assert.deepEqual(fairTradeRange({trade:[-1,-1,-1]}),{bottom:-1,high:-1,usingLow:false});
  assert.deepEqual(fairTradeRange({trade:[0,0,100]}),{bottom:0,high:100,usingLow:false});
 });
-test('missing fair private-party values and entirely skipped prices have distinct labels',()=>{
- assert.equal(valuationStatus({private:Array(12).fill(-1),trade:Array(12).fill(-1)}),'Skipped');
- assert.equal(valuationStatus({private:[0,0,0,100,200,300],trade:[100,200,300]}),'Missing');
- assert.equal(valuationStatus({private:[-1,-1,-1,100,200,300],trade:[100,200,300]}),'Missing');
+test('explicitly skipped, absent values, and missing fair trade-in ranges have distinct labels',()=>{
+ assert.equal(valuationStatus({private:Array(12).fill(-1),trade:Array(12).fill(-1)}),'Missing all values');
+ assert.equal(valuationStatus({private:Array(12).fill(0),trade:Array(12).fill(0)}),'Missing all values');
+ assert.equal(valuationStatus({private:[0,0,0,100,200,300],trade:[100,200,300]}),'');
+ assert.equal(valuationStatus({private:[-1,-1,-1,100,200,300],trade:[100,200,300]}),'');
+ assert.equal(valuationStatus({private:[100,200,300],trade:[-1,0,-1,100,200,300]}),'Missing range');
  assert.equal(valuationStatus({private:[100,200,300],trade:[100,-1,300]}),'');
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  const skipped=cars.find(c=>c.lot==='A71');

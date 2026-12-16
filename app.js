@@ -18,10 +18,11 @@ function fairTradeRange(c) {
  return {bottom:mid>=0?mid:low,high,usingLow:mid<0 && low>=0};
 }
 function valuationStatus(c) {
- if (![...c.private,...c.trade].some(v=>v>0)) return 'Skipped';
- if (!c.private.slice(0,3).some(v=>v>0) && c.private.slice(3).some(v=>v>0)) return 'Missing';
+ if (/SKIPPED DUE TO ERROR/i.test(c.raw || '')) return 'Skipped';
+ if (![...c.private,...c.trade].some(v=>v>0)) return 'Missing all values';
+ if (!c.trade.slice(0,3).some(v=>v>0)) return 'Missing range';
  const range=fairTradeRange(c);
- return range.bottom>0 && range.high>0 ? '' : 'Missing';
+ return range.bottom>0 && range.high>0 ? '' : 'Missing range';
 }
 if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus};
 if (typeof document !== 'undefined') {

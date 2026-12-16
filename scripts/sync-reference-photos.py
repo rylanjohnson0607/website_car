@@ -30,7 +30,7 @@ def main():
         if len(row)<5 or not re.fullmatch('[A-HJ-NPR-Z0-9]{17}',row[4],re.I) or auction.get(row[4],{}).get('images'):
             continue
         year, make, model, _, vin = row[:5]
-        if vin in old.get('vehicles', {}) and not (model=='Cherokee' and 'Grand Cherokee' in old['vehicles'][vin]['title']):
+        if vin in old.get('vehicles', {}) and not (model=='Cherokee' and 'Grand Cherokee' in old['vehicles'][vin]['title']) and not (make=='GMC' and 'GMC' not in old['vehicles'][vin]['title']) and not (make=='Ram' and model=='2500' and '2500' not in old['vehicles'][vin]['title']):
             vehicles[vin] = old['vehicles'][vin]
             continue
         needed.append((vin,article_name(make,model)))
@@ -64,6 +64,35 @@ def main():
                 vehicles[vin] = {'image':url,'source':info['descriptionurl'],'title':page['title'].removeprefix('File:'),'artist':get('Artist'),'license':license_name,'licenseUrl':get('LicenseUrl'),'referenceOnly':True}
     except Exception as error:
         print(f'Batched reference lookup unavailable: {error}; preserving existing previews')
+    # Shared Wikipedia model-family articles sometimes lead with a related brand.
+    # Keep references to the requested make/model, rather than showing a Chevrolet for a GMC.
+    replacements = {}
+    for row in rows:
+        if len(row)<5 or row[4] not in vehicles:
+            continue
+        _, make, model, _, vin = row[:5]
+        title = vehicles[vin]['title']
+        if (make=='GMC' and 'GMC' not in title) or (make=='Ram' and model=='2500' and '2500' not in title):
+            del vehicles[vin]
+            key = make+' '+model
+            try:
+                if key not in replacements:
+                    result = api('commons.wikimedia.org', {'action':'query','generator':'search','gsrsearch':key,'gsrnamespace':6,'gsrlimit':5,'prop':'imageinfo','iiprop':'url|extmetadata','iiurlwidth':800})
+                    replacements[key] = sorted(result.get('query',{}).get('pages',{}).values(),key=lambda p:p.get('index',999))
+                for page in replacements[key]:
+                    title = page['title']
+                    if not all(token.lower() in title.lower() for token in key.split()) or re.search('interior|engine|logo|diagram|dashboard|diecast',title,re.I):
+                        continue
+                    info=(page.get('imageinfo') or [{}])[0]
+                    meta=info.get('extmetadata',{})
+                    get=lambda name:text(meta.get(name,{}).get('value',''))
+                    license_name=get('LicenseShortName')
+                    if not (license_name.startswith('CC') or 'public domain' in license_name.lower()):
+                        continue
+                    vehicles[vin]={'image':info.get('thumburl') or info['url'],'source':info['descriptionurl'],'title':title.removeprefix('File:'),'artist':get('Artist'),'license':license_name,'licenseUrl':get('LicenseUrl'),'referenceOnly':True}
+                    break
+            except Exception as error:
+                print(f'No verified reference for {key}: {error}')
     destination.write_text(json.dumps({'checkedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'vehicles':vehicles},indent=2),encoding='utf-8')
     print(f'Indexed {len(vehicles)} clearly labeled model reference photos')
 

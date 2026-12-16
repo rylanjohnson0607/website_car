@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#122b28"><title>Auction Desk</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
 <body>
-<header><a class="brand" href="./"><span class="mark">AD</span> Auction Desk</a><div class="header-actions"><span class="live">● AUCTION COMPANION</span><button id="refresh">↻ Refresh</button></div></header>
+<header><a class="brand" href="./"><span class="mark">AD</span> Auction Desk</a><div class="header-actions"><span class="live">● AUCTION COMPANION</span><button id="scan">▣ Scan VIN</button><button id="refresh">↻ Refresh</button></div></header>
 <main>
 <section class="hero"><div><p class="eyebrow">THE LOT, AT A GLANCE</p><h1>Know the car.<br><em>Own the bid.</em></h1><p class="intro">Your inventory, values, and auction notes. All in one place.</p></div><div class="stats"><div><strong id="total">—</strong><span>vehicles in inventory</span></div><div><strong id="saved-count">0</strong><span>on your shortlist</span></div></div></section>
 <div class="statusbar"><span id="status" role="status">Loading inventory…</span><button id="export">Export my notes ↓</button></div>
@@ -12,4 +12,5 @@
 <footer>AUCTION DESK <span>Notes and bids stay in this browser. Export them to keep a backup.</span></footer>
 </main>
 <dialog id="detail"><div class="dialog-top"><span class="eyebrow">VEHICLE DOSSIER</span><button id="close" aria-label="Close vehicle details">✕</button></div><div id="detail-content"></div></dialog>
+<dialog id="scanner" aria-labelledby="scan-title"><div class="dialog-top"><h2 id="scan-title">Scan a VIN</h2><button id="close-scanner" aria-label="Close VIN scanner">✕</button></div><p class="hint">Scan Code 39, Code 128, QR, Data Matrix, or PDF417 VIN barcodes. A match jumps to the car in lot order. Camera images stay on this device.</p><video id="scan-video" playsinline muted aria-label="VIN barcode camera preview"></video><p id="scan-status" role="status">Start the camera to scan.</p><div class="scan-actions"><button id="start-camera" class="view">Start camera</button><label class="photo-button">Choose barcode photo<input id="scan-photo" type="file" accept="image/*"></label></div><label class="field notes-label">VIN or barcode text<input id="scan-vin" type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="Enter or paste the VIN"></label><button id="find-vin" class="view">Find in run list →</button></dialog>
 </body></html>

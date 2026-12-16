@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus}=require('./app.js');
+const {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin}=require('./app.js');
 test('real auction export maps VIN, lot, specs and price groups',()=>{
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  assert.ok(cars.length>20);
@@ -48,4 +48,19 @@ test('explicitly skipped, absent values, and missing fair trade-in ranges have d
  const skipped=cars.find(c=>c.lot==='A71');
  assert.equal(valuationStatus(skipped),'Skipped');
  assert.equal(vehicleIssues(skipped).length,0);
+});
+test('lot searches match exact lot numbers and lane wildcards',()=>{
+ const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
+ assert.deepEqual(cars.filter(c=>matchesInventory(c,'a27')).map(c=>c.lot),['A27']);
+ assert.deepEqual(cars.filter(c=>matchesInventory(c,'A 27')).map(c=>c.lot),['A27']);
+ assert.ok(cars.filter(c=>matchesInventory(c,'AXX')).length>50);
+ assert.ok(cars.filter(c=>matchesInventory(c,'A*')).every(c=>c.lot.startsWith('A')));
+ assert.ok(cars.filter(c=>matchesInventory(c,'Toyota')).length>5);
+});
+test('scanner matches plain and embedded VINs but never partial or unknown VINs',()=>{
+ const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
+ assert.equal(matchScannedVin('*jtez u14r430016065*',cars).lot,'A1');
+ assert.equal(matchScannedVin('VIN: JTEZU14R430016065\nOTHER DATA',cars).lot,'A1');
+ assert.equal(matchScannedVin('JTEZU14R43001606',cars),undefined);
+ assert.equal(matchScannedVin('1HGCM82633A004352',cars),undefined);
 });

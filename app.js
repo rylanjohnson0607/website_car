@@ -24,7 +24,20 @@ function valuationStatus(c) {
  const range=fairTradeRange(c);
  return range.bottom>0 && range.high>0 ? '' : 'Missing range';
 }
-if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus};
+function matchesInventory(c,query) {
+ const q=query.trim().toLowerCase();
+ const lotQuery=q.match(/^([a-z]+?)[ -]?(\d+|x+|\*)?$/i);
+ if(lotQuery && (lotQuery[2] || lotQuery[1].length===1)) {
+  const lot=c.lot.toLowerCase().replace(/[ -]/g,'');
+  return lotQuery[2] && /^\d+$/.test(lotQuery[2]) ? lot===lotQuery[1]+lotQuery[2] : lot.startsWith(lotQuery[1]);
+ }
+ return `${c.f.slice(0,21).join(' ')} ${c.lot}`.toLowerCase().includes(q);
+}
+function matchScannedVin(text,cars) {
+ const normalized=String(text).toUpperCase().replace(/[^A-Z0-9]/g,'');
+ return cars.find(c=>normalized.includes(c.vin.toUpperCase()));
+}
+if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin};
 if (typeof document !== 'undefined') {
 const $ = id => document.getElementById(id);
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -43,11 +56,12 @@ function lockBackground() {
  document.body.classList.add('detail-open');
 }
 function unlockBackground() {
+ if(!document.body.classList.contains('detail-open'))return;
  document.body.classList.remove('detail-open');document.body.style.top='';window.scrollTo(0,backgroundScroll);
 }
 function render() {
  const query = $('search').value.toLowerCase().trim(), make = $('make').value;
- let filtered = cars.filter(c => (!make || c.make === make) && (!onlySaved || note(c).saved) && `${c.f.slice(0,21).join(' ')} ${c.lot}`.toLowerCase().includes(query));
+ let filtered = cars.filter(c => (!make || c.make === make) && (!onlySaved || note(c).saved) && matchesInventory(c,query));
  const mode=$('sort').value;
  filtered.sort((a,b) => mode==='year' ? b.year-a.year : mode==='miles' ? a.miles-b.miles : mode==='value' ? (a.trade[1]<0?Infinity:a.trade[1])-(b.trade[1]<0?Infinity:b.trade[1]) : lotOrder(a,b));
  $('total').textContent=cars.length; $('saved-count').textContent=cars.filter(c=>note(c).saved).length;
@@ -89,5 +103,56 @@ $('detail').addEventListener('close',unlockBackground);
 $('detail').addEventListener('click',e=>{if(e.target===$('detail')){const r=$('detail').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('detail').close();}});
 $('refresh').onclick=load;
 $('export').onclick=()=>{const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),notes},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='auction-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
+let scanControls=null, scanStream=null, scanGeneration=0, scannerLoad=null;
+function stopScan() {
+ scanGeneration++;
+ if(scanControls){scanControls.stop();scanControls=null;}
+ if(scanStream){scanStream.getTracks().forEach(t=>t.stop());scanStream=null;}
+ $('scan-video').srcObject=null;$('start-camera').disabled=false;
+}
+function loadScanner() {
+ if(window.ZXingBrowser)return Promise.resolve(window.ZXingBrowser);
+ if(!scannerLoad)scannerLoad=new Promise((resolve,reject)=>{
+  const script=document.createElement('script');script.src='vendor/zxing-browser.min.js';
+  script.onload=()=>resolve(window.ZXingBrowser);script.onerror=()=>{scannerLoad=null;script.remove();reject(new Error('Scanner could not load. Enter the VIN below.'));};document.head.append(script);
+ });
+ return scannerLoad;
+}
+function acceptScan(text) {
+ const c=matchScannedVin(text,cars);
+ if(!c){$('scan-status').textContent='No matching VIN in this run list. Check the label or enter the VIN below.';return false;}
+ stopScan();$('scanner').close();unlockBackground();
+ $('search').value='';$('make').value='';onlySaved=false;$('shortlist').setAttribute('aria-pressed','false');$('sort').value='lot';render();
+ const tile=$('grid').querySelector(`[data-view="${c.vin}"]`).closest('.card');
+ tile.scrollIntoView({block:'center'});tile.classList.add('scan-match');tile.querySelector('.view').focus({preventScroll:true});
+ $('status').textContent=`VIN matched: ${c.lot || 'Unassigned lot'} · ${c.year} ${c.make} ${c.model}`;
+ return true;
+}
+$('scan').onclick=()=>{stopScan();$('scan-status').textContent='Start the camera, choose a barcode photo, or enter a VIN.';$('scan-vin').value='';lockBackground();$('scanner').showModal();};
+$('close-scanner').onclick=()=>$('scanner').close();
+$('scanner').addEventListener('close',()=>{stopScan();unlockBackground();});
+$('find-vin').onclick=()=>acceptScan($('scan-vin').value);
+$('scan-vin').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();acceptScan(e.target.value);}});
+$('start-camera').onclick=async()=>{
+ stopScan();const generation=scanGeneration;$('start-camera').disabled=true;$('scan-status').textContent='Starting camera…';
+ try {
+  if(!navigator.mediaDevices?.getUserMedia)throw new Error('Camera unavailable. Use a barcode photo or enter the VIN below.');
+  const ZX=await loadScanner();if(generation!==scanGeneration)return;
+  const stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080}}});
+  if(generation!==scanGeneration){stream.getTracks().forEach(t=>t.stop());return;}scanStream=stream;
+  $('scan-status').textContent='Aim at the VIN barcode. Keep the entire code in view and hold steady.';
+  const reader=new ZX.BrowserMultiFormatReader();
+  const controls=await reader.decodeFromStream(stream,$('scan-video'),result=>{if(result && generation===scanGeneration)acceptScan(result.getText());});
+  if(generation!==scanGeneration)controls.stop();else scanControls=controls;
+ } catch(e) {if(generation===scanGeneration){stopScan();$('scan-status').textContent=e.name==='NotAllowedError'?'Camera permission denied. Allow camera access, use a barcode photo, or enter the VIN below.':e.message;}}
+};
+$('scan-photo').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;stopScan();const generation=scanGeneration;
+ const url=URL.createObjectURL(file);$('scan-status').textContent='Reading barcode photo…';
+ try{const ZX=await loadScanner();if(generation!==scanGeneration)return;const result=await new ZX.BrowserMultiFormatReader().decodeFromImageUrl(url);if(generation===scanGeneration)acceptScan(result.getText());}
+ catch{if(generation===scanGeneration)$('scan-status').textContent='Could not read a VIN barcode. Try a sharper, closer photo or enter the VIN below.';}
+ finally{URL.revokeObjectURL(url);e.target.value='';}
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden && $('scanner').open){stopScan();$('scan-status').textContent='Camera paused. Tap Start camera to resume.';}});
 load();
 }

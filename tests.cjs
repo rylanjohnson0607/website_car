@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {parseInventory}=require('./app.js');
+const {parseInventory,vehicleIssues,lotOrder}=require('./app.js');
 test('real auction export maps VIN, lot, specs and price groups',()=>{
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  assert.ok(cars.length>20);
@@ -19,4 +19,15 @@ test('bad feed cannot silently become cars',()=>{
  const line=fs.readFileSync(__dirname+'/data/inventory.txt','utf8').split('\n')[0];
  assert.throws(()=>parseInventory(line.replace(':1150:',':nope:')));
  assert.equal(parseInventory('\ufeff'+line+'\n\n').length,1);
+});
+test('alerts preserve recorded issues without flagging normal transmission descriptions',()=>{
+ const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
+ assert.match(vehicleIssues(cars.find(c=>c.lot==='A68')).join(' '),/TOTAL LOSS - SALVAGE/);
+ assert.match(vehicleIssues(cars.find(c=>c.lot==='A51')).join(' '),/SHIFTS HARD/);
+ assert.match(vehicleIssues(cars.find(c=>c.lot==='A21')).join(' '),/STRUCTURAL DAMAGE/);
+ assert.equal(vehicleIssues(cars.find(c=>c.lot==='A22')).length,0);
+});
+test('next vehicle order uses numeric lots and leaves unassigned cars last',()=>{
+ const cars=[{lot:'A10',index:0},{lot:'',index:1},{lot:'B1',index:2},{lot:'A2',index:3}];
+ assert.deepEqual(cars.sort(lotOrder).map(c=>c.lot),['A2','A10','B1','']);
 });

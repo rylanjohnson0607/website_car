@@ -37,7 +37,11 @@ function matchScannedVin(text,cars) {
  const normalized=String(text).toUpperCase().replace(/[^A-Z0-9]/g,'');
  return cars.find(c=>normalized.includes(c.vin.toUpperCase()));
 }
-if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin};
+function findJumpTarget(text,cars) {
+ const q=text.trim().toLowerCase();if(!q)return undefined;
+ return matchScannedVin(text,cars) || cars.find(c=>c.lot.toLowerCase()===q.replace(/\s/g,'')) || [...cars].sort(lotOrder).find(c=>c.f.join(' ').toLowerCase().includes(q));
+}
+if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget};
 if (typeof document !== 'undefined') {
 const $ = id => document.getElementById(id);
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -74,7 +78,7 @@ function openCar(c) {
  const ordered=[...cars].sort(lotOrder), next=ordered[ordered.findIndex(car=>car.vin===c.vin)+1];
  const labels=['Year','Make','Model','Trim','VIN','Mileage','Exterior','Interior','Field 9','Doors','Transmission','Engine (L)','Cylinders','Drivetrain','Fuel','Field 16','Status','Field 18','Field 19','Field 20','Field 21'];
  const facts=[...c.f.slice(0,21).map((v,i)=>[labels[i],clean(v)]),...c.f.slice(45).map((v,i)=>[['Engine detail','Transmission detail','Body / style','Additional info','Drive detail','Keys','Auction','Lot'][i] || `Extra field ${i+46}`,clean(v)])];
- $('detail-content').innerHTML=`<p class="eyebrow">${escape(c.lot || `CAR ${c.index+1}`)} · ${c.year}</p><h2>${c.year} ${escape(c.make+' '+c.model)}</h2>${alerts(c)}<p class="hint">${escape(c.vin)} <button id="copy-vin">Copy VIN</button></p><div class="facts">${facts.filter(([k,v])=>v!=='Not provided' || !k.startsWith('Field')).map(([k,v])=>`<div class="fact"><span>${escape(k)}</span>${escape(v)}</div>`).join('')}</div><div class="tables">${table(c.private,'Private party')}${table(c.trade,'Trade-in')}</div><p class="hint">Values are from the imported export. A dash means unavailable. No valuation date was supplied.</p><div class="next-car-row"><button id="next-car" class="view" ${next?'':'disabled'}>${next ? `Next car: ${escape(next.lot || `Car ${next.index+1}`)} · ${next.year} ${escape(next.make+' '+next.model)} →` : 'End of lot — no next car'}</button></div><h3>Your auction plan</h3><div class="note-grid"><label class="field">Maximum bid ($)<input id="bid" type="number" min="0" step="1" value="${escape(note(c).bid || '')}"></label><label class="field">Auction result<select id="outcome">${['Watching','Bidding','Bought','Passed'].map(v=>`<option ${note(c).outcome===v?'selected':''}>${v}</option>`).join('')}</select></label></div><label class="field notes-label">Inspection & notes<textarea id="notes" placeholder="Condition, repairs, fees, things to check…">${escape(note(c).text || '')}</textarea></label><p class="hint" id="save-hint">${storageOK?'Saves automatically on this device.':'Storage unavailable. Export your notes before leaving.'}</p><details><summary>Original imported record</summary><pre>${escape(c.raw)}</pre></details>`;
+ $('detail-content').innerHTML=`<p class="eyebrow">${escape(c.lot || `CAR ${c.index+1}`)} · ${c.year}</p><h2>${c.year} ${escape(c.make+' '+c.model)}</h2>${alerts(c)}<p class="hint">${escape(c.vin)} <button id="copy-vin">Copy VIN</button></p><div class="facts">${facts.filter(([k,v])=>v!=='Not provided' || !k.startsWith('Field')).map(([k,v])=>`<div class="fact"><span>${escape(k)}</span>${escape(v)}</div>`).join('')}</div>${alerts(c)}<div class="tables">${table(c.private,'Private party')}${table(c.trade,'Trade-in')}</div><p class="hint">Values are from the imported export. A dash means unavailable. No valuation date was supplied.</p><div class="next-car-row"><button id="next-car" class="view" ${next?'':'disabled'}>${next ? `Next car: ${escape(next.lot || `Car ${next.index+1}`)} · ${next.year} ${escape(next.make+' '+next.model)} →` : 'End of lot — no next car'}</button></div><h3>Your auction plan</h3><div class="note-grid"><label class="field">Maximum bid ($)<input id="bid" type="number" min="0" step="1" value="${escape(note(c).bid || '')}"></label><label class="field">Auction result<select id="outcome">${['Watching','Bidding','Bought','Passed'].map(v=>`<option ${note(c).outcome===v?'selected':''}>${v}</option>`).join('')}</select></label></div><label class="field notes-label">Inspection & notes<textarea id="notes" placeholder="Condition, repairs, fees, things to check…">${escape(note(c).text || '')}</textarea></label><p class="hint" id="save-hint">${storageOK?'Saves automatically on this device.':'Storage unavailable. Export your notes before leaving.'}</p><details><summary>Original imported record</summary><pre>${escape(c.raw)}</pre></details>`;
  for(const id of ['bid','outcome','notes']) $(id).addEventListener('input',()=>{notes[c.vin]={...note(c),bid:$('bid').value,outcome:$('outcome').value,text:$('notes').value};persist();render();if(!storageOK)$('save-hint').textContent='Storage unavailable. Export notes before leaving.';});
  $('copy-vin').onclick=async()=>{try{await navigator.clipboard.writeText(c.vin);$('copy-vin').textContent='Copied';}catch{$('copy-vin').textContent='Select VIN above to copy';}};
  $('next-car').onclick=()=>{if(next)openCar(next);};
@@ -103,9 +107,10 @@ $('detail').addEventListener('close',unlockBackground);
 $('detail').addEventListener('click',e=>{if(e.target===$('detail')){const r=$('detail').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('detail').close();}});
 $('refresh').onclick=load;
 $('export').onclick=()=>{const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),notes},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='auction-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
-let scanControls=null, scanStream=null, scanGeneration=0, scannerLoad=null;
+let scanControls=null, scanStream=null, scanGeneration=0, scannerLoad=null, nativeTimer=null;
 function stopScan() {
  scanGeneration++;
+ clearTimeout(nativeTimer);nativeTimer=null;
  if(scanControls){scanControls.stop();scanControls=null;}
  if(scanStream){scanStream.getTracks().forEach(t=>t.stop());scanStream=null;}
  $('scan-video').srcObject=null;$('start-camera').disabled=false;
@@ -122,26 +127,63 @@ function acceptScan(text) {
  const c=matchScannedVin(text,cars);
  if(!c){$('scan-status').textContent='No matching VIN in this run list. Check the label or enter the VIN below.';return false;}
  stopScan();$('scanner').close();unlockBackground();
+ jumpToCar(c);
+ return true;
+}
+function jumpToCar(c) {
+ $('jump-status').textContent='';
  $('search').value='';$('make').value='';onlySaved=false;$('shortlist').setAttribute('aria-pressed','false');$('sort').value='lot';render();
  const tile=$('grid').querySelector(`[data-view="${c.vin}"]`).closest('.card');
  tile.scrollIntoView({block:'center'});tile.classList.add('scan-match');tile.querySelector('.view').focus({preventScroll:true});
- $('status').textContent=`VIN matched: ${c.lot || 'Unassigned lot'} · ${c.year} ${c.make} ${c.model}`;
- return true;
+ $('status').textContent=`Jumped to: ${c.lot || 'Unassigned lot'} · ${c.year} ${c.make} ${c.model}`;
 }
-$('scan').onclick=()=>{stopScan();$('scan-status').textContent='Start the camera, choose a barcode photo, or enter a VIN.';$('scan-vin').value='';lockBackground();$('scanner').showModal();};
+function jumpFromBox(){const c=findJumpTarget($('jump-input').value,cars);if(c)jumpToCar(c);else $('jump-status').textContent='No matching car in this run list.';}
+$('jump-button').onclick=jumpFromBox;
+$('jump-input').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();jumpFromBox();}});
+$('jump-input').addEventListener('input',()=>{$('jump-status').textContent='';});
+$('scan').onclick=()=>{stopScan();$('scan-vin').value='';lockBackground();$('scanner').showModal();$('start-camera').click();};
 $('close-scanner').onclick=()=>$('scanner').close();
 $('scanner').addEventListener('close',()=>{stopScan();unlockBackground();});
 $('find-vin').onclick=()=>acceptScan($('scan-vin').value);
 $('scan-vin').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();acceptScan(e.target.value);}});
+function vinReader(ZX) {
+ // ZXing DecodeHintType.TRY_HARDER = 3. Search more rows and rotated 1D labels.
+ const reader=new ZX.BrowserMultiFormatReader(new Map([[3,true]]),{delayBetweenScanAttempts:150,delayBetweenScanSuccess:350,tryPlayVideoTimeout:10000});
+ reader.possibleFormats=[ZX.BarcodeFormat.CODE_39,ZX.BarcodeFormat.CODE_93,ZX.BarcodeFormat.CODE_128,ZX.BarcodeFormat.QR_CODE,ZX.BarcodeFormat.DATA_MATRIX,ZX.BarcodeFormat.PDF_417,ZX.BarcodeFormat.ITF];
+ return reader;
+}
+async function nativeScan(generation) {
+ if(!window.BarcodeDetector)return;
+ try {
+  const supported=await BarcodeDetector.getSupportedFormats();
+  const formats=['code_39','code_93','code_128','qr_code','data_matrix','pdf417','itf'].filter(f=>supported.includes(f));
+  if(!formats.length || generation!==scanGeneration)return;
+  const detector=new BarcodeDetector({formats});
+  const detect=async()=>{
+   if(generation!==scanGeneration)return;
+   try{if($('scan-video').readyState>=2){const results=await detector.detect($('scan-video'));for(const r of results){if(generation!==scanGeneration)return;if(acceptScan(r.rawValue))return;}}}catch{}
+   if(generation===scanGeneration)nativeTimer=setTimeout(detect,250);
+  };detect();
+ }catch{}
+}
 $('start-camera').onclick=async()=>{
  stopScan();const generation=scanGeneration;$('start-camera').disabled=true;$('scan-status').textContent='Starting camera…';
  try {
   if(!navigator.mediaDevices?.getUserMedia)throw new Error('Camera unavailable. Use a barcode photo or enter the VIN below.');
   const ZX=await loadScanner();if(generation!==scanGeneration)return;
-  const stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080}}});
+  const device=$('camera-select').value;
+  const stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{...(device?{deviceId:{exact:device}}:{facingMode:{ideal:'environment'}}),width:{ideal:1920},height:{ideal:1080}}});
   if(generation!==scanGeneration){stream.getTracks().forEach(t=>t.stop());return;}scanStream=stream;
-  $('scan-status').textContent='Aim at the VIN barcode. Keep the entire code in view and hold steady.';
-  const reader=new ZX.BrowserMultiFormatReader();
+  const track=stream.getVideoTracks()[0],capabilities=track.getCapabilities?.() || {};
+  if(capabilities.focusMode?.includes('continuous'))try{await track.applyConstraints({advanced:[{focusMode:'continuous'}]});}catch{}
+  if(generation!==scanGeneration)return;
+  const devices=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='videoinput');
+  if(generation!==scanGeneration)return;
+  $('camera-select').innerHTML=devices.map((d,i)=>`<option value="${escape(d.deviceId)}">${escape(d.label || `Camera ${i+1}`)}</option>`).join('');$('camera-select').value=track.getSettings().deviceId || '';
+  $('camera-choice').hidden=devices.length<2;
+  $('scan-status').textContent='Scanning… Hold the full barcode flat in view, avoid glare, and try 6–12 inches away. Switch cameras if the label is blurry.';
+  const reader=vinReader(ZX);
+  nativeScan(generation);
   const controls=await reader.decodeFromStream(stream,$('scan-video'),result=>{if(result && generation===scanGeneration)acceptScan(result.getText());});
   if(generation!==scanGeneration)controls.stop();else scanControls=controls;
  } catch(e) {if(generation===scanGeneration){stopScan();$('scan-status').textContent=e.name==='NotAllowedError'?'Camera permission denied. Allow camera access, use a barcode photo, or enter the VIN below.':e.message;}}
@@ -149,10 +191,11 @@ $('start-camera').onclick=async()=>{
 $('scan-photo').onchange=async e=>{
  const file=e.target.files[0];if(!file)return;stopScan();const generation=scanGeneration;
  const url=URL.createObjectURL(file);$('scan-status').textContent='Reading barcode photo…';
- try{const ZX=await loadScanner();if(generation!==scanGeneration)return;const result=await new ZX.BrowserMultiFormatReader().decodeFromImageUrl(url);if(generation===scanGeneration)acceptScan(result.getText());}
+ try{const ZX=await loadScanner();if(generation!==scanGeneration)return;const result=await vinReader(ZX).decodeFromImageUrl(url);if(generation===scanGeneration)acceptScan(result.getText());}
  catch{if(generation===scanGeneration)$('scan-status').textContent='Could not read a VIN barcode. Try a sharper, closer photo or enter the VIN below.';}
  finally{URL.revokeObjectURL(url);e.target.value='';}
 };
-document.addEventListener('visibilitychange',()=>{if(document.hidden && $('scanner').open){stopScan();$('scan-status').textContent='Camera paused. Tap Start camera to resume.';}});
+$('camera-select').onchange=()=>$('start-camera').click();
+document.addEventListener('visibilitychange',()=>{if(!$('scanner').open)return;if(document.hidden){stopScan();$('scan-status').textContent='Camera paused.';}else $('start-camera').click();});
 load();
 }

@@ -25,6 +25,8 @@ The workflow downloads the Pastebin server-side and publishes it with the site, 
 
 - **Scan VIN** reads Code 39, Code 128, QR, Data Matrix and PDF417 barcodes using the bundled ZXing multi-format reader. It needs camera permission and HTTPS for live scanning. You can also choose a barcode photo or enter/paste the barcode text. Matching is against full VINs in the current inventory; successful scans clear filters, restore lot order and highlight the car. Images are decoded locally and are not uploaded. Printed VIN text without a barcode is not supported by the camera reader.
 - Search `A27` for an exact lot, or `A` for all lane A cars. `AXX` and `A*` are not wildcards.
+- The separate **Jump to** box accepts lot, VIN, make/model, or other vehicle text. It restores the full run list in lot order and highlights the first match instead of filtering it.
+- Opening **Scan VIN** automatically starts the camera (the browser still controls its permission prompt). It uses a high-resolution camera feed, continuous focus where supported, ZXing's more thorough decoding mode, and native barcode detection where supported. Use the camera selector if your phone chooses a blurry lens. Closing the scanner stops camera access; reopening starts it automatically.
 
 - Field order: 21 vehicle fields, 12 private-party values, 12 trade-in values, then engine, transmission, style, extra info, drive, keys, and optional auction / lot. Values are low / midpoint / high for Fair, Good, Very good, Excellent, as confirmed in the C++ exporter.
 - `-1` is displayed as unavailable. Unidentified source fields are retained under their field number rather than assigned guessed meanings.

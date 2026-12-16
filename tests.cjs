@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin}=require('./app.js');
+const {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget}=require('./app.js');
 test('real auction export maps VIN, lot, specs and price groups',()=>{
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  assert.ok(cars.length>20);
@@ -63,4 +63,13 @@ test('scanner matches plain and embedded VINs but never partial or unknown VINs'
  assert.equal(matchScannedVin('VIN: JTEZU14R430016065\nOTHER DATA',cars).lot,'A1');
  assert.equal(matchScannedVin('JTEZU14R43001606',cars),undefined);
  assert.equal(matchScannedVin('1HGCM82633A004352',cars),undefined);
+});
+test('jump resolves exact lots before other fields, supports arbitrary car details, and rejects empty input',()=>{
+ const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
+ assert.equal(findJumpTarget('A27',cars).lot,'A27');
+ assert.equal(findJumpTarget('JTEZU14R430016065',cars).lot,'A1');
+ assert.equal(findJumpTarget('4Runner',cars).lot,'A1');
+ assert.equal(findJumpTarget('TOTAL LOSS - SALVAGE',cars).lot,'A68');
+ assert.equal(findJumpTarget('',cars),undefined);
+ assert.equal(findJumpTarget('AXX',cars),undefined);
 });

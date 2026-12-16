@@ -1,153 +1,327 @@
 {
-  "checkedAt": "2026-12-16T04:39:18.622854+00:00",
+  "checkedAt": "2026-12-16T04:44:21.271330+00:00",
   "source": "https://www.hwy515autoauction.com/components/report/current/presale/view/all",
   "vehicles": {
     "WBAJE5C34HG914227": {
       "images": [
-        "https://file3.autolookout.net/53489/065409/6465/O3Jlc29sdXRpb246NjQweDQ4MDs=/57792_01.jpg"
+        "https://file3.autolookout.net/53489/065409/6465/O3Jlc29sdXRpb246NjQweDQ4MDs=/57792_01.jpg",
+        "https://file3.autolookout.net/53489/065409/6468/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_02.jpg",
+        "https://file3.autolookout.net/53489/065409/6476/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_03.jpg",
+        "https://file3.autolookout.net/53489/065409/6483/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_04.jpg",
+        "https://file3.autolookout.net/53489/065409/6486/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_05.jpg",
+        "https://file3.autolookout.net/53489/065409/6490/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_06.jpg",
+        "https://file3.autolookout.net/53489/065409/6495/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_07.jpg",
+        "https://file3.autolookout.net/53489/065409/6502/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_08.jpg",
+        "https://file3.autolookout.net/53489/065409/6510/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_09.jpg",
+        "https://file3.autolookout.net/53489/065409/6515/O3Jlc29sdXRpb246NDAweDMwMDs=/57792_10.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57792",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57792?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57792",
+      "previewOnly": false
     },
     "5GAKRCKD8EJ285212": {
       "images": [
-        "https://file3.autolookout.net/53489/065676/9956/O3Jlc29sdXRpb246NjQweDQ4MDs=/57847_01.jpg"
+        "https://file3.autolookout.net/53489/065676/9956/O3Jlc29sdXRpb246NjQweDQ4MDs=/57847_01.jpg",
+        "https://file3.autolookout.net/53489/065676/9974/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_02.jpg",
+        "https://file3.autolookout.net/53489/065676/9991/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_03.jpg",
+        "https://file3.autolookout.net/53489/065676/9997/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_04.jpg",
+        "https://file3.autolookout.net/53489/065677/0002/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_05.jpg",
+        "https://file3.autolookout.net/53489/065677/0010/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_06.jpg",
+        "https://file3.autolookout.net/53489/065677/0015/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_07.jpg",
+        "https://file3.autolookout.net/53489/065677/0019/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_08.jpg",
+        "https://file3.autolookout.net/53489/065677/0026/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_09.jpg",
+        "https://file3.autolookout.net/53489/065677/0037/O3Jlc29sdXRpb246NDAweDMwMDs=/57847_10.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57847",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57847?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57847",
+      "previewOnly": false
     },
     "KL4MMDS23MB150006": {
       "images": [
-        "https://file3.autolookout.net/53489/065121/6728/O3Jlc29sdXRpb246NjQweDQ4MDs=/57668_01.jpg"
+        "https://file3.autolookout.net/53489/065121/6728/O3Jlc29sdXRpb246NjQweDQ4MDs=/57668_01.jpg",
+        "https://file3.autolookout.net/53489/065121/6736/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_02.jpg",
+        "https://file3.autolookout.net/53489/065121/6741/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_03.jpg",
+        "https://file3.autolookout.net/53489/065121/6745/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_04.jpg",
+        "https://file3.autolookout.net/53489/065121/6752/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_05.jpg",
+        "https://file3.autolookout.net/53489/065121/6758/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_06.jpg",
+        "https://file3.autolookout.net/53489/065121/6763/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_07.jpg",
+        "https://file3.autolookout.net/53489/065121/6768/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_08.jpg",
+        "https://file3.autolookout.net/53489/065121/6773/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_09.jpg",
+        "https://file3.autolookout.net/53489/065121/6775/O3Jlc29sdXRpb246NDAweDMwMDs=/57668_10.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57668",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57668?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57668",
+      "previewOnly": false
     },
     "3GNKBKRS3MS534862": {
       "images": [
-        "https://file3.autolookout.net/53489/065690/7504/O3Jlc29sdXRpb246NjQweDQ4MDs=/57824_01.jpg"
+        "https://file3.autolookout.net/53489/065690/7504/O3Jlc29sdXRpb246NjQweDQ4MDs=/57824_01.jpg",
+        "https://file3.autolookout.net/53489/065690/7505/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_02.jpg",
+        "https://file3.autolookout.net/53489/065690/7507/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_03.jpg",
+        "https://file3.autolookout.net/53489/065690/7508/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_04.jpg",
+        "https://file3.autolookout.net/53489/065690/7510/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_05.jpg",
+        "https://file3.autolookout.net/53489/065690/7512/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_06.jpg",
+        "https://file3.autolookout.net/53489/065690/7513/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_07.jpg",
+        "https://file3.autolookout.net/53489/065690/7515/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_08.jpg",
+        "https://file3.autolookout.net/53489/065690/7517/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_09.jpg",
+        "https://file3.autolookout.net/53489/065690/7519/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_10.jpg",
+        "https://file3.autolookout.net/53489/065690/7520/O3Jlc29sdXRpb246NDAweDMwMDs=/57824_11.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57824",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57824?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57824",
+      "previewOnly": false
     },
     "2G1WC5E33D1138894": {
       "images": [
-        "https://file3.autolookout.net/53489/064661/6559/O3Jlc29sdXRpb246NjQweDQ4MDs=/57572_01.jpg"
+        "https://file3.autolookout.net/53489/064661/6559/O3Jlc29sdXRpb246NjQweDQ4MDs=/57572_01.jpg",
+        "https://file3.autolookout.net/53489/064661/6563/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_02.jpg",
+        "https://file3.autolookout.net/53489/064661/6567/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_03.jpg",
+        "https://file3.autolookout.net/53489/064661/6571/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_04.jpg",
+        "https://file3.autolookout.net/53489/064661/6573/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_05.jpg",
+        "https://file3.autolookout.net/53489/064661/6577/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_06.jpg",
+        "https://file3.autolookout.net/53489/064661/6579/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_07.jpg",
+        "https://file3.autolookout.net/53489/064661/6583/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_08.jpg",
+        "https://file3.autolookout.net/53489/064661/6586/O3Jlc29sdXRpb246NDAweDMwMDs=/57572_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57572",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57572?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57572",
+      "previewOnly": false
     },
     "1GC1KUEY8JF246197": {
       "images": [
-        "https://file3.autolookout.net/53489/065624/7734/O3Jlc29sdXRpb246NjQweDQ4MDs=/57844_01.jpg"
+        "https://file3.autolookout.net/53489/065624/7734/O3Jlc29sdXRpb246NjQweDQ4MDs=/57844_01.jpg",
+        "https://file3.autolookout.net/53489/065624/7735/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_02.jpg",
+        "https://file3.autolookout.net/53489/065624/7737/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_03.jpg",
+        "https://file3.autolookout.net/53489/065624/7738/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_04.jpg",
+        "https://file3.autolookout.net/53489/065624/7740/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_05.jpg",
+        "https://file3.autolookout.net/53489/065624/7741/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_06.jpg",
+        "https://file3.autolookout.net/53489/065624/7743/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_07.jpg",
+        "https://file3.autolookout.net/53489/065624/7744/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_10.jpg",
+        "https://file3.autolookout.net/53489/065624/7745/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_11.jpg",
+        "https://file3.autolookout.net/53489/065624/7746/O3Jlc29sdXRpb246NDAweDMwMDs=/57844_12.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57844",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57844?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57844",
+      "previewOnly": false
     },
     "1FMPU165X6LA38401": {
       "images": [
-        "https://file3.autolookout.net/53489/065659/2446/O3Jlc29sdXRpb246NjQweDQ4MDs=/57875_01.jpg"
+        "https://file3.autolookout.net/53489/065659/2446/O3Jlc29sdXRpb246NjQweDQ4MDs=/57875_01.jpg",
+        "https://file3.autolookout.net/53489/065659/2456/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_02.jpg",
+        "https://file3.autolookout.net/53489/065659/2461/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_03.jpg",
+        "https://file3.autolookout.net/53489/065659/2465/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_04.jpg",
+        "https://file3.autolookout.net/53489/065659/2469/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_05.jpg",
+        "https://file3.autolookout.net/53489/065659/2475/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_06.jpg",
+        "https://file3.autolookout.net/53489/065659/2479/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_07.jpg",
+        "https://file3.autolookout.net/53489/065659/2484/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_08.jpg",
+        "https://file3.autolookout.net/53489/065659/2487/O3Jlc29sdXRpb246NDAweDMwMDs=/57875_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57875",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57875?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57875",
+      "previewOnly": false
     },
     "1FM5K8AR2EGB74366": {
       "images": [
-        "https://file3.autolookout.net/53489/065506/4279/O3Jlc29sdXRpb246NjQweDQ4MDs=/57813_01.jpg"
+        "https://file3.autolookout.net/53489/065506/4279/O3Jlc29sdXRpb246NjQweDQ4MDs=/57813_01.jpg",
+        "https://file3.autolookout.net/53489/065506/4283/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_02.jpg",
+        "https://file3.autolookout.net/53489/065506/4285/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_03.jpg",
+        "https://file3.autolookout.net/53489/065506/4286/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_04.jpg",
+        "https://file3.autolookout.net/53489/065506/4288/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_05.jpg",
+        "https://file3.autolookout.net/53489/065506/4292/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_06.jpg",
+        "https://file3.autolookout.net/53489/065506/4295/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_07.jpg",
+        "https://file3.autolookout.net/53489/065506/4298/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_08.jpg",
+        "https://file3.autolookout.net/53489/065506/4302/O3Jlc29sdXRpb246NDAweDMwMDs=/57813_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57813",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57813?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57813",
+      "previewOnly": false
     },
     "1FTEW1E58KFA65550": {
       "images": [
-        "https://file3.autolookout.net/53489/065637/1424/O3Jlc29sdXRpb246NjQweDQ4MDs=/57849_01.jpg"
+        "https://file3.autolookout.net/53489/065637/1424/O3Jlc29sdXRpb246NjQweDQ4MDs=/57849_01.jpg",
+        "https://file3.autolookout.net/53489/065637/1428/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_02.jpg",
+        "https://file3.autolookout.net/53489/065637/1433/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_03.jpg",
+        "https://file3.autolookout.net/53489/065637/1435/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_04.jpg",
+        "https://file3.autolookout.net/53489/065637/1437/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_05.jpg",
+        "https://file3.autolookout.net/53489/065637/1439/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_06.jpg",
+        "https://file3.autolookout.net/53489/065637/1442/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_07.jpg",
+        "https://file3.autolookout.net/53489/065637/1444/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_08.jpg",
+        "https://file3.autolookout.net/53489/065637/1447/O3Jlc29sdXRpb246NDAweDMwMDs=/57849_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57849",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57849?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57849",
+      "previewOnly": false
     },
     "1FTEW1E5XJFC10053": {
       "images": [
-        "https://file3.autolookout.net/53489/065690/8764/O3Jlc29sdXRpb246NjQweDQ4MDs=/57568_01.jpg"
+        "https://file3.autolookout.net/53489/065690/8764/O3Jlc29sdXRpb246NjQweDQ4MDs=/57568_01.jpg",
+        "https://file3.autolookout.net/53489/065690/8765/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_02.jpg",
+        "https://file3.autolookout.net/53489/065690/8766/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_03.jpg",
+        "https://file3.autolookout.net/53489/065690/8767/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_04.jpg",
+        "https://file3.autolookout.net/53489/065690/8769/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_05.jpg",
+        "https://file3.autolookout.net/53489/065690/8770/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_06.jpg",
+        "https://file3.autolookout.net/53489/065690/8772/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_07.jpg",
+        "https://file3.autolookout.net/53489/065690/8774/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_08.jpg",
+        "https://file3.autolookout.net/53489/065690/8786/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_09.jpg",
+        "https://file3.autolookout.net/53489/065690/8797/O3Jlc29sdXRpb246NDAweDMwMDs=/57568_10.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57568",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57568?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57568",
+      "previewOnly": false
     },
     "1FTEW1EG1JFA87311": {
       "images": [
-        "https://file3.autolookout.net/53489/065671/1094/O3Jlc29sdXRpb246NjQweDQ4MDs=/57256_01.jpg"
+        "https://file3.autolookout.net/53489/065671/1094/O3Jlc29sdXRpb246NjQweDQ4MDs=/57256_01.jpg",
+        "https://file3.autolookout.net/53489/065671/1098/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_02.jpg",
+        "https://file3.autolookout.net/53489/065671/1103/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_03.jpg",
+        "https://file3.autolookout.net/53489/065671/1108/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_04.jpg",
+        "https://file3.autolookout.net/53489/065671/1112/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_05.jpg",
+        "https://file3.autolookout.net/53489/065671/1118/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_06.jpg",
+        "https://file3.autolookout.net/53489/065671/5153/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_07.jpg",
+        "https://file3.autolookout.net/53489/065671/5159/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_08.jpg",
+        "https://file3.autolookout.net/53489/065671/5167/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_09.jpg",
+        "https://file3.autolookout.net/53489/065671/5173/O3Jlc29sdXRpb246NDAweDMwMDs=/57256_10.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57256",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57256?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57256",
+      "previewOnly": false
     },
     "1FADP3M21HL256545": {
       "images": [
-        "https://file3.autolookout.net/53489/065636/2912/O3Jlc29sdXRpb246NjQweDQ4MDs=/57846_01.jpg"
+        "https://file3.autolookout.net/53489/065636/2912/O3Jlc29sdXRpb246NjQweDQ4MDs=/57846_01.jpg",
+        "https://file3.autolookout.net/53489/065636/2914/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_02.jpg",
+        "https://file3.autolookout.net/53489/065636/2919/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_03.jpg",
+        "https://file3.autolookout.net/53489/065636/2924/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_04.jpg",
+        "https://file3.autolookout.net/53489/065636/2930/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_05.jpg",
+        "https://file3.autolookout.net/53489/065636/2934/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_06.jpg",
+        "https://file3.autolookout.net/53489/065636/2939/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_07.jpg",
+        "https://file3.autolookout.net/53489/065636/2945/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_08.jpg",
+        "https://file3.autolookout.net/53489/065636/2949/O3Jlc29sdXRpb246NDAweDMwMDs=/57846_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57846",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57846?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57846",
+      "previewOnly": false
     },
     "1FDRF3GT5LEE08228": {
       "images": [
-        "https://file3.autolookout.net/53489/064264/9009/O3Jlc29sdXRpb246NjQweDQ4MDs=/57336_01.jpg"
+        "https://file3.autolookout.net/53489/064264/9009/O3Jlc29sdXRpb246NjQweDQ4MDs=/57336_01.jpg",
+        "https://file3.autolookout.net/53489/064264/9013/O3Jlc29sdXRpb246NDAweDMwMDs=/57336_02.jpg",
+        "https://file3.autolookout.net/53489/064264/9018/O3Jlc29sdXRpb246NDAweDMwMDs=/57336_03.jpg",
+        "https://file3.autolookout.net/53489/064264/9024/O3Jlc29sdXRpb246NDAweDMwMDs=/57336_04.jpg",
+        "https://file3.autolookout.net/53489/064264/9030/O3Jlc29sdXRpb246NDAweDMwMDs=/57336_05.jpg",
+        "https://file3.autolookout.net/53489/064264/9036/O3Jlc29sdXRpb246NDAweDMwMDs=/57336_06.jpg",
+        "https://file3.autolookout.net/53489/064264/9038/O3Jlc29sdXRpb246NDAweDMwMDs=/57336_07.jpg",
+        "https://file3.autolookout.net/53489/064264/9046/O3Jlc29sdXRpb246NDAweDMwMDs=/57336_08.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57336",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57336?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57336",
+      "previewOnly": false
     },
     "1J4PN5GK9BW584607": {
       "images": [
-        "https://file3.autolookout.net/53489/065386/0555/O3Jlc29sdXRpb246NjQweDQ4MDs=/57614_01.jpg"
+        "https://file3.autolookout.net/53489/065386/0555/O3Jlc29sdXRpb246NjQweDQ4MDs=/57614_01.jpg",
+        "https://file3.autolookout.net/53489/065386/0561/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_02.jpg",
+        "https://file3.autolookout.net/53489/065386/0580/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_03.jpg",
+        "https://file3.autolookout.net/53489/065386/0602/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_04.jpg",
+        "https://file3.autolookout.net/53489/065386/0617/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_05.jpg",
+        "https://file3.autolookout.net/53489/065386/0622/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_06.jpg",
+        "https://file3.autolookout.net/53489/065386/0627/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_07.jpg",
+        "https://file3.autolookout.net/53489/065386/0630/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_08.jpg",
+        "https://file3.autolookout.net/53489/065386/0636/O3Jlc29sdXRpb246NDAweDMwMDs=/57614_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57614",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57614?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57614",
+      "previewOnly": false
     },
     "1C4AJWBG9HL542366": {
       "images": [
-        "https://file3.autolookout.net/53489/065505/9399/O3Jlc29sdXRpb246NjQweDQ4MDs=/57811_01.jpg"
+        "https://file3.autolookout.net/53489/065505/9399/O3Jlc29sdXRpb246NjQweDQ4MDs=/57811_01.jpg",
+        "https://file3.autolookout.net/53489/065505/9403/O3Jlc29sdXRpb246NDAweDMwMDs=/57811_02.jpg",
+        "https://file3.autolookout.net/53489/065505/9405/O3Jlc29sdXRpb246NDAweDMwMDs=/57811_03.jpg",
+        "https://file3.autolookout.net/53489/065505/9410/O3Jlc29sdXRpb246NDAweDMwMDs=/57811_04.jpg",
+        "https://file3.autolookout.net/53489/065505/9414/O3Jlc29sdXRpb246NDAweDMwMDs=/57811_05.jpg",
+        "https://file3.autolookout.net/53489/065505/9419/O3Jlc29sdXRpb246NDAweDMwMDs=/57811_06.jpg",
+        "https://file3.autolookout.net/53489/065505/9421/O3Jlc29sdXRpb246NDAweDMwMDs=/57811_07.jpg",
+        "https://file3.autolookout.net/53489/065505/9423/O3Jlc29sdXRpb246NDAweDMwMDs=/57811_08.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57811",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57811?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57811",
+      "previewOnly": false
     },
     "1C4AJWAG7DL591898": {
       "images": [
-        "https://file3.autolookout.net/53489/065413/3076/O3Jlc29sdXRpb246NjQweDQ4MDs=/57713_01.jpg"
+        "https://file3.autolookout.net/53489/065413/3076/O3Jlc29sdXRpb246NjQweDQ4MDs=/57713_01.jpg",
+        "https://file3.autolookout.net/53489/065413/3084/O3Jlc29sdXRpb246NDAweDMwMDs=/57713_02.jpg",
+        "https://file3.autolookout.net/53489/065413/3091/O3Jlc29sdXRpb246NDAweDMwMDs=/57713_03.jpg",
+        "https://file3.autolookout.net/53489/065413/3095/O3Jlc29sdXRpb246NDAweDMwMDs=/57713_04.jpg",
+        "https://file3.autolookout.net/53489/065413/3102/O3Jlc29sdXRpb246NDAweDMwMDs=/57713_05.jpg",
+        "https://file3.autolookout.net/53489/065413/3104/O3Jlc29sdXRpb246NDAweDMwMDs=/57713_06.jpg",
+        "https://file3.autolookout.net/53489/065413/3108/O3Jlc29sdXRpb246NDAweDMwMDs=/57713_07.jpg",
+        "https://file3.autolookout.net/53489/065413/3111/O3Jlc29sdXRpb246NDAweDMwMDs=/57713_08.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57713",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57713?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57713",
+      "previewOnly": false
     },
     "JN8AF5MRXDT204242": {
       "images": [
-        "https://file3.autolookout.net/53489/065653/3280/O3Jlc29sdXRpb246NjQweDQ4MDs=/57807_01.jpg"
+        "https://file3.autolookout.net/53489/065653/3280/O3Jlc29sdXRpb246NjQweDQ4MDs=/57807_01.jpg",
+        "https://file3.autolookout.net/53489/065653/3289/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_02.jpg",
+        "https://file3.autolookout.net/53489/065653/3298/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_03.jpg",
+        "https://file3.autolookout.net/53489/065653/3307/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_04.jpg",
+        "https://file3.autolookout.net/53489/065653/3314/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_05.jpg",
+        "https://file3.autolookout.net/53489/065653/3329/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_06.jpg",
+        "https://file3.autolookout.net/53489/065653/3338/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_07.jpg",
+        "https://file3.autolookout.net/53489/065653/3348/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_09.jpg",
+        "https://file3.autolookout.net/53489/065653/3355/O3Jlc29sdXRpb246NDAweDMwMDs=/57807_10.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57807",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57807?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57807",
+      "previewOnly": false
     },
     "3C6TR5EJ5HG657523": {
       "images": [
-        "https://file3.autolookout.net/53489/065531/0488/O3Jlc29sdXRpb246NjQweDQ4MDs=/57730_01.jpg"
+        "https://file3.autolookout.net/53489/065531/0488/O3Jlc29sdXRpb246NjQweDQ4MDs=/57730_01.jpg",
+        "https://file3.autolookout.net/53489/065531/0494/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_02.jpg",
+        "https://file3.autolookout.net/53489/065531/0503/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_03.jpg",
+        "https://file3.autolookout.net/53489/065531/0506/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_04.jpg",
+        "https://file3.autolookout.net/53489/065531/0511/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_05.jpg",
+        "https://file3.autolookout.net/53489/065531/0519/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_06.jpg",
+        "https://file3.autolookout.net/53489/065531/0524/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_07.jpg",
+        "https://file3.autolookout.net/53489/065531/0529/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_08.jpg",
+        "https://file3.autolookout.net/53489/065531/0536/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_09.jpg",
+        "https://file3.autolookout.net/53489/065531/0538/O3Jlc29sdXRpb246NDAweDMwMDs=/57730_10.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57730",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57730?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57730",
+      "previewOnly": false
     },
     "4S3GKAB66M3601028": {
       "images": [
-        "https://file3.autolookout.net/53489/065380/8264/O3Jlc29sdXRpb246NjQweDQ4MDs=/57527_01.jpg"
+        "https://file3.autolookout.net/53489/065380/8264/O3Jlc29sdXRpb246NjQweDQ4MDs=/57527_01.jpg",
+        "https://file3.autolookout.net/53489/065380/8268/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_02.jpg",
+        "https://file3.autolookout.net/53489/065381/0762/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_03.jpg",
+        "https://file3.autolookout.net/53489/065381/0769/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_04.jpg",
+        "https://file3.autolookout.net/53489/065381/0775/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_05.jpg",
+        "https://file3.autolookout.net/53489/065381/0782/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_06.jpg",
+        "https://file3.autolookout.net/53489/065381/0786/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_07.jpg",
+        "https://file3.autolookout.net/53489/065381/0792/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_08.jpg",
+        "https://file3.autolookout.net/53489/065381/0799/O3Jlc29sdXRpb246NDAweDMwMDs=/57527_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57527",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57527?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57527",
+      "previewOnly": false
     },
     "4T1K61BK4MU036621": {
       "images": [
-        "https://file3.autolookout.net/53489/065661/4416/O3Jlc29sdXRpb246NjQweDQ4MDs=/57826_01.jpg"
+        "https://file3.autolookout.net/53489/065661/4416/O3Jlc29sdXRpb246NjQweDQ4MDs=/57826_01.jpg",
+        "https://file3.autolookout.net/53489/065661/4419/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_02.jpg",
+        "https://file3.autolookout.net/53489/065661/4422/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_03.jpg",
+        "https://file3.autolookout.net/53489/065661/4425/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_04.jpg",
+        "https://file3.autolookout.net/53489/065661/4436/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_05.jpg",
+        "https://file3.autolookout.net/53489/065661/4448/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_06.jpg",
+        "https://file3.autolookout.net/53489/065661/4455/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_07.jpg",
+        "https://file3.autolookout.net/53489/065661/4465/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_08.jpg",
+        "https://file3.autolookout.net/53489/065661/4468/O3Jlc29sdXRpb246NDAweDMwMDs=/57826_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57826",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57826?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57826",
+      "previewOnly": false
     },
     "4T1BE32K64U844158": {
       "images": [
-        "https://file3.autolookout.net/53489/065096/7938/O3Jlc29sdXRpb246NjQweDQ4MDs=/57671_01.jpg"
+        "https://file3.autolookout.net/53489/065096/7938/O3Jlc29sdXRpb246NjQweDQ4MDs=/57671_01.jpg",
+        "https://file3.autolookout.net/53489/065096/7942/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_02.jpg",
+        "https://file3.autolookout.net/53489/065096/7944/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_03.jpg",
+        "https://file3.autolookout.net/53489/065096/7947/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_04.jpg",
+        "https://file3.autolookout.net/53489/065096/7952/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_05.jpg",
+        "https://file3.autolookout.net/53489/065096/7953/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_06.jpg",
+        "https://file3.autolookout.net/53489/065096/7958/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_07.jpg",
+        "https://file3.autolookout.net/53489/065096/7964/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_08.jpg",
+        "https://file3.autolookout.net/53489/065096/7968/O3Jlc29sdXRpb246NDAweDMwMDs=/57671_09.jpg"
       ],
-      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57671",
-      "previewOnly": true
+      "source": "https://www.hwy515autoauction.com/components/vehicle/detail/57671?btr=%2Fcomponents%2Freport%2Fpresale%2Fview%2Fall%2F2026%2F12%2F15%23view_link_53489_57671",
+      "previewOnly": false
     }
   }
 }

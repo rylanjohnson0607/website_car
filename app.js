@@ -78,7 +78,8 @@ function render() {
  filtered.sort((a,b) => mode==='year' ? b.year-a.year : mode==='miles' ? a.miles-b.miles : mode==='value' ? (a.trade[1]<0?Infinity:a.trade[1])-(b.trade[1]<0?Infinity:b.trade[1]) : lotOrder(a,b));
  $('total').textContent=cars.length; $('saved-count').textContent=cars.filter(c=>note(c).saved).length;
  $('results').textContent=`${filtered.length} / ${cars.length}`; $('empty').hidden=filtered.length>0;
- $('grid').innerHTML=filtered.map(c=>`<article class="card"><div class="card-top"><span class="lot">${escape(c.lot || `CAR ${c.index+1}`)}</span><button class="star" data-save="${c.vin}" aria-label="Shortlist ${escape(c.make+' '+c.model)}" aria-pressed="${!!note(c).saved}">${note(c).saved?'★':'☆'}</button></div><div class="card-body"><h3>${c.year} ${escape(c.make)} ${escape(c.model)}</h3><div class="trim">${escape(c.trim==='N/A'?c.f[47].replace(/ \(From .*\)/,''):c.trim)}</div><div class="specs"><span>${c.miles.toLocaleString('en-US')} mi</span><span>${escape(c.f[13])}</span><span>${escape(c.f[6])}</span></div><div class="value-line"><span>TRADE-IN · FAIR${valuationStatus(c)?'':fairTradeRange(c).usingLow?' · LOW–HIGH':' · MID–HIGH'}</span><strong>${valuationStatus(c) || `${money(fairTradeRange(c).bottom)} – ${money(fairTradeRange(c).high)}`}</strong></div>${!valuationStatus(c) && fairTradeRange(c).usingLow?'<div class="value-notice">Using low and high values due to missing midpoint.</div>':''}${alerts(c)}<div class="card-bottom"><span class="vin">VIN …${escape(c.vin.slice(-8))}</span><button class="view" data-view="${c.vin}">View car ↗</button></div>${note(c).bid || note(c).text ? '<div class="saved-tag">● Auction notes saved</div>':''}</div></article>`).join('');
+ $('grid').innerHTML=filtered.map(c=>`<article class="card"><div class="card-top"><span class="lot">${escape(c.lot || `CAR ${c.index+1}`)}</span><button class="star" data-save="${c.vin}" aria-label="Shortlist ${escape(c.make+' '+c.model)}" aria-pressed="${!!note(c).saved}">${note(c).saved?'★':'☆'}</button></div><div class="tile-photo" data-photo-vin="${c.vin}" data-photo-alt="${escape(c.year+' '+c.make+' '+c.model)}" aria-live="polite">Fetching images…</div><div class="card-body"><h3>${c.year} ${escape(c.make)} ${escape(c.model)}</h3><div class="trim">${escape(c.trim==='N/A'?c.f[47].replace(/ \(From .*\)/,''):c.trim)}</div><div class="specs"><span>${c.miles.toLocaleString('en-US')} mi</span><span>${escape(c.f[13])}</span><span>${escape(c.f[6])}</span></div><div class="value-line"><span>TRADE-IN · FAIR${valuationStatus(c)?'':fairTradeRange(c).usingLow?' · LOW–HIGH':' · MID–HIGH'}</span><strong>${valuationStatus(c) || `${money(fairTradeRange(c).bottom)} – ${money(fairTradeRange(c).high)}`}</strong></div>${!valuationStatus(c) && fairTradeRange(c).usingLow?'<div class="value-notice">Using low and high values due to missing midpoint.</div>':''}${alerts(c)}<div class="card-bottom"><span class="vin">VIN …${escape(c.vin.slice(-8))}</span><button class="view" data-view="${c.vin}">View car ↗</button></div>${note(c).bid || note(c).text ? '<div class="saved-tag">● Auction notes saved</div>':''}</div></article>`).join('');
+ loadTilePhotos();
 }
 function table(values,title,issue='') {return `<div><h3>${title}</h3><table><thead><tr><th>Condition</th><th>Low</th><th>Mid</th><th>High</th></tr></thead><tbody>${['Fair','Good','Very good','Excellent'].map((s,i)=>`<tr><td>${s}</td>${values.slice(i*3,i*3+3).map(v=>`<td>${money(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>${issue}</div>`;}
 function openCar(c) {
@@ -97,12 +98,33 @@ function openCar(c) {
  loadPhotos(c);
 }
 let photoIndexPromise=null, photoGeneration=0;
+function getPhotoIndex(refresh=false) {
+ if(refresh)photoIndexPromise=null;
+ if(!photoIndexPromise)photoIndexPromise=fetch('data/photos.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Photo index unavailable');return r.json();}).catch(e=>{photoIndexPromise=null;throw e;});
+ return photoIndexPromise;
+}
+function safePhotoUrl(url) {try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname);}catch{return false;}}
+async function loadTilePhotos(refresh=false) {
+ try {
+  const index=await getPhotoIndex(refresh);
+  for(const slot of $('grid').querySelectorAll('[data-photo-vin]')) {
+   const url=index.vehicles?.[slot.dataset.photoVin]?.images?.find(safePhotoUrl);
+   if(!url){if(!slot.querySelector('img'))slot.textContent=index.error?'Images temporarily unavailable':'No image';continue;}
+   if(slot.dataset.photoUrl===url)continue;
+   slot.dataset.photoUrl=url;slot.replaceChildren();
+   const label=document.createElement('span');label.textContent='Fetching images…';slot.append(label);
+   const image=new Image();image.alt=slot.dataset.photoAlt;image.referrerPolicy='no-referrer';image.decoding='async';image.hidden=true;
+   image.onload=()=>{label.remove();image.hidden=false;};
+   image.onerror=()=>{image.remove();label.textContent='No image';delete slot.dataset.photoUrl;};
+   slot.append(image);image.src=url;
+  }
+ }catch{for(const slot of $('grid').querySelectorAll('[data-photo-vin]'))if(!slot.querySelector('img'))slot.textContent='Images temporarily unavailable';}
+}
 async function loadPhotos(c) {
  const generation=++photoGeneration, gallery=$('vehicle-photos'), status=$('photo-status');
  gallery.replaceChildren();status.textContent='Fetching images…';
  try {
-  if(!photoIndexPromise)photoIndexPromise=fetch('data/photos.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Photo index unavailable');return r.json();}).catch(e=>{photoIndexPromise=null;throw e;});
-  const index=await photoIndexPromise;
+  const index=await getPhotoIndex();
   if(generation!==photoGeneration || active?.vin!==c.vin)return;
   if(index.error)throw new Error(index.error);
   const record=index.vehicles?.[c.vin], urls=[...new Set(record?.images || [])].filter(url=>{try{const u=new URL(url);return u.protocol==='https:' && /^file\d+\.autolookout\.net$/.test(u.hostname);}catch{return false;}});
@@ -231,6 +253,7 @@ $('scan-photo').onchange=async e=>{
  finally{URL.revokeObjectURL(url);e.target.value='';}
 };
 $('camera-select').onchange=()=>$('start-camera').click();
-document.addEventListener('visibilitychange',()=>{if(!$('scanner').open)return;if(document.hidden){stopScan();$('scan-status').textContent='Camera paused.';}else $('start-camera').click();});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadTilePhotos(true);if(!$('scanner').open)return;if(document.hidden){stopScan();$('scan-status').textContent='Camera paused.';}else $('start-camera').click();});
+setInterval(()=>{if(!document.hidden)loadTilePhotos(true);},60000);
 load();
 }

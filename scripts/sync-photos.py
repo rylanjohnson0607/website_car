@@ -2,6 +2,7 @@
 import concurrent.futures
 import datetime
 import json
+import http.cookiejar
 import pathlib
 import re
 import urllib.parse
@@ -11,10 +12,11 @@ from html.parser import HTMLParser
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIGIN = 'https://www.hwy515autoauction.com'
 LIST_URL = ORIGIN + '/components/report/current/presale/view/all'
+SESSION = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 
 def get_page(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'AuctionDesk photo index (+public presale)'})
-    with urllib.request.urlopen(req, timeout=25) as response:
+    with SESSION.open(req, timeout=25) as response:
         return response.read(5_000_000).decode('utf-8', errors='replace')
 
 def photo_url(value):
@@ -40,6 +42,7 @@ class AuctionParser(HTMLParser):
             self.row = {'text': '', 'images': [], 'source': ''}
         if tag == 'a' and self.row is not None and re.fullmatch(r'/components/vehicle/detail/\d+', a.get('href', '')):
             self.row['source'] = ORIGIN + a['href']
+            self.row['viewId'] = a.get('id', '')
         candidates = [a.get('data-zoom', ''), a.get('data-src', ''), a.get('src', '')] if tag == 'img' else [a.get('href', '')] if tag == 'a' else [a.get('content', '')] if tag == 'meta' and a.get('property') == 'og:image' else []
         for candidate in candidates:
             url = photo_url(candidate)
@@ -75,11 +78,16 @@ def main():
         inventory = (ROOT / 'data/inventory.txt').read_text(encoding='utf-8-sig')
         vins = {f[4].upper() for line in inventory.splitlines() if len(f := line.split(':')) > 4}
         rows = [row for row in parser.rows if row['vin'] in vins]
+        report_path = paths[0].replace('/ajax/', '/view/')
         def collect(row):
             images = list(row['images'])
             restricted = False
             if row['source']:
                 try:
+                    # The public View link carries report context. Keep it and the report
+                    # session; a standalone detail URL can redirect to a cover-only preview.
+                    backlink = report_path + ('#' + row['viewId'] if row.get('viewId') else '')
+                    row['source'] += '?' + urllib.parse.urlencode({'btr': backlink})
                     detail = AuctionParser()
                     detail.feed(get_page(row['source']))
                     images.extend(detail.images)

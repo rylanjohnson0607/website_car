@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {parseInventory,vehicleIssues,lotOrder}=require('./app.js');
+const {parseInventory,vehicleIssues,lotOrder,fairTradeRange}=require('./app.js');
 test('real auction export maps VIN, lot, specs and price groups',()=>{
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  assert.ok(cars.length>20);
@@ -30,4 +30,10 @@ test('alerts preserve recorded issues without flagging normal transmission descr
 test('next vehicle order uses numeric lots and leaves unassigned cars last',()=>{
  const cars=[{lot:'A10',index:0},{lot:'',index:1},{lot:'B1',index:2},{lot:'A2',index:3}];
  assert.deepEqual(cars.sort(lotOrder).map(c=>c.lot),['A2','A10','B1','']);
+});
+test('fair trade-in falls back to low only when midpoint is missing',()=>{
+ assert.deepEqual(fairTradeRange({trade:[600,-1,825]}),{bottom:600,high:825,usingLow:true});
+ assert.deepEqual(fairTradeRange({trade:[600,700,825]}),{bottom:700,high:825,usingLow:false});
+ assert.deepEqual(fairTradeRange({trade:[-1,-1,-1]}),{bottom:-1,high:-1,usingLow:false});
+ assert.deepEqual(fairTradeRange({trade:[0,0,100]}),{bottom:0,high:100,usingLow:false});
 });

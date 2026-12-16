@@ -1,5 +1,5 @@
 name: Refresh inventory and publish
-run-name: Auction rebuild ${{ inputs.refresh_request || github.run_id }}
+run-name: ${{ inputs.refresh_request && format('Auction rebuild {0}', inputs.refresh_request) || github.event.head_commit.message || format('Auction rebuild {0}', github.run_id) }}
 on:
   push:
     branches: [main]
@@ -35,10 +35,14 @@ jobs:
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.12'
+      - name: Detect inventory upload
+        env:
+          COMMIT_SUBJECT: ${{ github.event.head_commit.message }}
+        run: python scripts/prepare-refresh.py
       - name: Refresh Pastebin inventory
         run: python scripts/sync-feed.py
       - name: Clear generated photo indexes for full refresh
-        if: inputs.reset_photos
+        if: env.AUCTION_FULL_REFRESH == 'true'
         run: python scripts/reset-photo-indexes.py
       - name: Index public auction photos by VIN
         run: python scripts/sync-photos.py
@@ -47,13 +51,14 @@ jobs:
       - uses: actions/configure-pages@v6.0.0
       - name: Prepare public site
         env:
-          REFRESH_REQUEST: ${{ inputs.refresh_request }}
+          REFRESH_REQUEST: ${{ inputs.refresh_request || env.INVENTORY_REFRESH_REQUEST }}
         run: |
           python scripts/write-refresh-status.py
           mkdir _site
           cp index.html style.css app.js _site/
           cp -r data _site/
           cp -r vendor _site/
+          cp -r downloads _site/
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: _site

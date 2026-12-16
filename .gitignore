@@ -1,0 +1,5 @@
+__pycache__/
+*.obj
+scripts/inventory-uploader.exe
+scripts/test-inventory-upload.exe
+scripts/client-build/

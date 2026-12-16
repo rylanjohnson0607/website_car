@@ -4,6 +4,10 @@ A mobile-friendly GitHub Pages site for your colon-separated vehicle export. Sea
 
 ## Set the Pastebin link
 
+Alternatively, use **Import car list** on the website: choose a file or paste its text, provide a GitHub token with **Contents: write** access to this repository, and confirm. This replaces the shared inventory for everyone, disables Pastebin, and automatically starts a full photo rebuild. The current published site stays live until the new build succeeds. The token is sent only to GitHub and never saved. Local notes and bids remain on each device.
+
+Windows C++ programs can call `UploadAuctionInventory(filePath, token)` from [scripts/inventory-upload.h](scripts/inventory-upload.h). A ready-to-run executable and source are available in [downloads/inventory-uploader.zip](downloads/inventory-uploader.zip); see [uploader instructions](scripts/UPLOADER.md). Uploads from the executable and website use the same atomic GitHub commit and server rebuild.
+
 Edit **config.json** in this repository and put your Pastebin URL between the empty quotes for `pastebinUrl`, then commit. Example:
 
 ```json

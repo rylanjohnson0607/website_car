@@ -171,11 +171,11 @@ async function loadPhotos(c) {
 async function load() {
  $('refresh').disabled=true;
  try {
-  const response=await fetch(`data/inventory.txt?t=${Date.now()}`,{cache:'no-store'});if(!response.ok)throw new Error('Inventory download failed');
-  const text=await response.text(), parsed=parseInventory(text);if(!parsed.length)throw new Error('Inventory is empty');cars=parsed;
+  const response=await fetch(`data/inventory.txt?t=${Date.now()}`,{cache:'no-store'});if(!response.ok)throw new Error('Inventory download failed');const text=await response.text();
+  const parsed=parseInventory(text);if(!parsed.length)throw new Error('Inventory is empty');cars=parsed;
   const selected=$('make').value;$('make').innerHTML='<option value="">All makes</option>'+[...new Set(cars.map(c=>c.make))].sort().map(m=>`<option value="${escape(m)}">${escape(m)}</option>`).join('');$('make').value=selected;
   let updated='';try{const meta=await fetch('data/updated.json?t='+Date.now());if(meta.ok)updated=JSON.parse(await meta.text()).updatedAt;}catch{}
-  $('status').textContent=`${cars.length} cars loaded · ${updated?'Feed synced '+new Date(updated).toLocaleString():'Included inventory · Refresh checks for updates'}`;
+  $('status').textContent=`${cars.length} cars loaded · ${updated?'List updated '+new Date(updated).toLocaleString():'Shared inventory · Refresh checks for updates'}`;
   render();
  }catch(e){$('status').textContent=`${e.message}. ${cars.length?'Showing previous inventory.':'Check data/inventory.txt in your repository.'}`;}
  finally{$('refresh').disabled=false;}
@@ -281,8 +281,8 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadTilePh
 setInterval(()=>{if(!document.hidden)loadTilePhotos(true);},60000);
 let rebuildTimer=null;
 const rebuildApi='https://api.github.com/repos/rylanjohnson0607/website_car/actions';
-function endRebuild(message){clearTimeout(rebuildTimer);$('full-refresh-status').textContent=message;$('full-refresh').disabled=false;}
-async function watchRebuild(request,started) {
+function endRebuild(message){clearTimeout(rebuildTimer);$('full-refresh-status').textContent=message;$('full-refresh').disabled=false;$('import-list').disabled=false;}
+async function watchRebuild(request,started,event='workflow_dispatch') {
  try {
   const marker=await fetch('data/refresh-status.json?t='+Date.now(),{cache:'no-store'});
   if(marker.ok && (await marker.json()).request===request){
@@ -291,7 +291,7 @@ async function watchRebuild(request,started) {
   }
  }catch{}
  try {
-  const response=await fetch(`${rebuildApi}/workflows/pages.yml/runs?event=workflow_dispatch&per_page=20&t=${Date.now()}`,{cache:'no-store'});
+  const response=await fetch(`${rebuildApi}/workflows/pages.yml/runs?event=${event}&per_page=20&t=${Date.now()}`,{cache:'no-store'});
   if(response.ok){
    const run=(await response.json()).workflow_runs?.find(run=>run.display_title?.includes(request));
    if(run){
@@ -307,7 +307,7 @@ async function watchRebuild(request,started) {
   }
  }catch{}
  if(Date.now()-started>20*60*1000){endRebuild('Still waiting for completion. Check rebuild progress before starting another request.');return;}
- rebuildTimer=setTimeout(()=>watchRebuild(request,started),8000);
+ rebuildTimer=setTimeout(()=>watchRebuild(request,started,event),8000);
 }
 $('full-refresh').onclick=()=>{
  $('refresh-error').textContent='';$('refresh-ack').checked=false;$('refresh-token').value='';
@@ -320,7 +320,7 @@ $('refresh-form').onsubmit=async event=>{
  event.preventDefault();if(!$('refresh-form').reportValidity())return;
  const token=$('refresh-token').value.trim();if(!token){$('refresh-error').textContent='Enter a GitHub admin token.';return;}
  const request=crypto.randomUUID(),started=Date.now();
- $('refresh-token').value='';$('refresh-submit').disabled=true;$('refresh-cancel').disabled=true;$('full-refresh').disabled=true;
+ $('refresh-token').value='';$('refresh-submit').disabled=true;$('refresh-cancel').disabled=true;$('full-refresh').disabled=true;$('import-list').disabled=true;
  $('refresh-error').textContent='';$('full-refresh-status').textContent='Requesting server rebuild…';
  $('refresh-run').href='https://github.com/rylanjohnson0607/website_car/actions';$('refresh-run').hidden=false;
  try {
@@ -333,6 +333,49 @@ $('refresh-form').onsubmit=async event=>{
  }catch{
   $('refresh-confirm').close();$('full-refresh-status').textContent='Connection interrupted; checking whether GitHub accepted the request…';watchRebuild(request,started);
  }
+};
+$('import-list').onclick=()=>{$('import-message').textContent='';$('import-token').value='';lockBackground();$('import-dialog').showModal();};
+$('import-close').onclick=()=>$('import-dialog').close();
+$('import-dialog').addEventListener('close',()=>{$('import-token').value='';unlockBackground();});
+$('import-dialog').addEventListener('cancel',event=>{if($('import-apply').disabled)event.preventDefault();});
+$('import-file').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ if(file.size>5_000_000){$('import-message').textContent='Choose a text file under 5 MB.';return;}
+ try{$('import-text').value=await file.text();$('import-message').textContent=`Loaded ${file.name}. Check the text, then replace the shared list.`;}catch{$('import-message').textContent='Could not read that file.';}
+};
+$('import-apply').onclick=async()=>{
+ const text=$('import-text').value;let parsed;
+ try{if(new TextEncoder().encode(text).length>5_000_000)throw new Error('The list must be under 5 MB.');parsed=parseInventory(text);if(!parsed.length)throw new Error('The car list is empty.');}
+ catch(e){$('import-message').textContent=e.message;return;}
+ const token=$('import-token').value.trim();if(!token){$('import-message').textContent='Enter a GitHub token with Contents: write to replace the shared list.';return;}
+ if(!$('import-confirm').checked){$('import-message').textContent='Check the confirmation box to replace the shared list for everyone.';return;}
+ const request=crypto.randomUUID(),started=Date.now();
+ $('import-token').value='';$('import-apply').disabled=true;$('import-close').disabled=true;$('full-refresh').disabled=true;$('import-list').disabled=true;$('import-message').textContent=`Publishing ${parsed.length} cars…`;
+ const api='https://api.github.com/repos/rylanjohnson0607/website_car';
+ const call=async(path,method='GET',body)=>{
+  const response=await fetch(api+path,{method,headers:{Authorization:`Bearer ${token}`,Accept:'application/vnd.github+json','Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{})});
+  if(!response.ok)throw new Error(response.status===401||response.status===403?'GitHub rejected the token. It needs Contents: write access to website_car.':response.status===409||response.status===422?'The repository changed or GitHub rejected the update. Check the list and try again.':`GitHub request failed (HTTP ${response.status}).`);
+  return response.status===204?{}:response.json();
+ };
+ let publishing=false;
+ try {
+  const head=(await call('/git/ref/heads/main')).object.sha;
+  const commit=await call('/git/commits/'+head);
+  const configFile=await call('/contents/config.json?ref='+head);
+  const config=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(configFile.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));
+  config.pastebinUrl='';config.dataSource='upload';
+  const entries=[];
+  for(const [path,content] of [['data/inventory.txt',text],['config.json',JSON.stringify(config,null,2)+'\n'],['data/updated.json',JSON.stringify({updatedAt:new Date().toISOString(),vehicles:parsed.length,source:'upload'})]]){
+   const blob=await call('/git/blobs','POST',{content,encoding:'utf-8'});entries.push({path,mode:'100644',type:'blob',sha:blob.sha});
+  }
+  const tree=await call('/git/trees','POST',{base_tree:commit.tree.sha,tree:entries});
+  const next=await call('/git/commits','POST',{message:`[inventory-import] ${request}`,tree:tree.sha,parents:[head]});
+  publishing=true;await call('/git/refs/heads/main','PATCH',{sha:next.sha,force:false});
+  $('import-dialog').close();$('import-text').value='';$('import-file').value='';$('import-confirm').checked=false;
+  $('full-refresh').disabled=true;$('full-refresh-status').textContent=`Uploaded ${parsed.length} cars. Server rebuilding for everyone…`;
+  watchRebuild(request,started,'push');
+ }catch(e){$('full-refresh').disabled=false;$('import-list').disabled=false;$('import-message').textContent=publishing?`${e.message} If your connection dropped, check GitHub Actions before submitting again.`:e.message;}
+ finally{$('import-apply').disabled=false;$('import-close').disabled=false;}
 };
 load();
 }

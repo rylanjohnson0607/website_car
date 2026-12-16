@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {parseInventory,vehicleIssues,lotOrder,fairTradeRange}=require('./app.js');
+const {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus}=require('./app.js');
 test('real auction export maps VIN, lot, specs and price groups',()=>{
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  assert.ok(cars.length>20);
@@ -36,4 +36,14 @@ test('fair trade-in falls back to low only when midpoint is missing',()=>{
  assert.deepEqual(fairTradeRange({trade:[600,700,825]}),{bottom:700,high:825,usingLow:false});
  assert.deepEqual(fairTradeRange({trade:[-1,-1,-1]}),{bottom:-1,high:-1,usingLow:false});
  assert.deepEqual(fairTradeRange({trade:[0,0,100]}),{bottom:0,high:100,usingLow:false});
+});
+test('missing fair private-party values and entirely skipped prices have distinct labels',()=>{
+ assert.equal(valuationStatus({private:Array(12).fill(-1),trade:Array(12).fill(-1)}),'Skipped');
+ assert.equal(valuationStatus({private:[0,0,0,100,200,300],trade:[100,200,300]}),'Missing');
+ assert.equal(valuationStatus({private:[-1,-1,-1,100,200,300],trade:[100,200,300]}),'Missing');
+ assert.equal(valuationStatus({private:[100,200,300],trade:[100,-1,300]}),'');
+ const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
+ const skipped=cars.find(c=>c.lot==='A71');
+ assert.equal(valuationStatus(skipped),'Skipped');
+ assert.equal(vehicleIssues(skipped).length,0);
 });

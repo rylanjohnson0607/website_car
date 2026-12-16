@@ -9,7 +9,7 @@ function parseInventory(text) {
   });
 }
 function vehicleIssues(c) {
- const supplied = [...c.f.slice(8,10), ...c.f.slice(15,21), c.f[48]];
+ const supplied = [...c.f.slice(8,10), ...c.f.slice(15,21), c.f[48]].filter(s=>!s || !/^(?:valuation )?skipped(?: due to error)?$/i.test(s));
  return [...new Set(supplied.filter(s => s && !/^(N\/A|Pending|\d+|Not provided)$/i.test(s) && (/loss|salvage|rebuilt|damage|air\s?bag|shifts? hard|hard shift|arbitration|flood|odometer|not actual|warning|mechanical|inop|does not|won.t|leak|check engine|skipped due to error/i.test(s) || s === c.f[20] && s !== 'N/A')))];
 }
 function lotOrder(a,b) {return a.lot && b.lot ? a.lot.localeCompare(b.lot,undefined,{numeric:true,sensitivity:'base'}) || a.index-b.index : a.lot ? -1 : b.lot ? 1 : a.index-b.index;}
@@ -17,7 +17,13 @@ function fairTradeRange(c) {
  const [low,mid,high]=c.trade;
  return {bottom:mid>=0?mid:low,high,usingLow:mid<0 && low>=0};
 }
-if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange};
+function valuationStatus(c) {
+ if (![...c.private,...c.trade].some(v=>v>0)) return 'Skipped';
+ if (!c.private.slice(0,3).some(v=>v>0) && c.private.slice(3).some(v=>v>0)) return 'Missing';
+ const range=fairTradeRange(c);
+ return range.bottom>0 && range.high>0 ? '' : 'Missing';
+}
+if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus};
 if (typeof document !== 'undefined') {
 const $ = id => document.getElementById(id);
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -45,7 +51,7 @@ function render() {
  filtered.sort((a,b) => mode==='year' ? b.year-a.year : mode==='miles' ? a.miles-b.miles : mode==='value' ? (a.trade[1]<0?Infinity:a.trade[1])-(b.trade[1]<0?Infinity:b.trade[1]) : lotOrder(a,b));
  $('total').textContent=cars.length; $('saved-count').textContent=cars.filter(c=>note(c).saved).length;
  $('results').textContent=`${filtered.length} / ${cars.length}`; $('empty').hidden=filtered.length>0;
- $('grid').innerHTML=filtered.map(c=>`<article class="card"><div class="card-top"><span class="lot">${escape(c.lot || `CAR ${c.index+1}`)}</span><button class="star" data-save="${c.vin}" aria-label="Shortlist ${escape(c.make+' '+c.model)}" aria-pressed="${!!note(c).saved}">${note(c).saved?'★':'☆'}</button></div><div class="card-body"><h3>${c.year} ${escape(c.make)} ${escape(c.model)}</h3><div class="trim">${escape(c.trim==='N/A'?c.f[47].replace(/ \(From .*\)/,''):c.trim)}</div><div class="specs"><span>${c.miles.toLocaleString('en-US')} mi</span><span>${escape(c.f[13])}</span><span>${escape(c.f[6])}</span></div><div class="value-line"><span>TRADE-IN · FAIR · ${fairTradeRange(c).usingLow?'LOW–HIGH':'MID–HIGH'}</span><strong>${money(fairTradeRange(c).bottom)} – ${money(fairTradeRange(c).high)}</strong></div>${fairTradeRange(c).usingLow?'<div class="value-notice">Using low and high values due to missing midpoint.</div>':''}${alerts(c)}<div class="card-bottom"><span class="vin">VIN …${escape(c.vin.slice(-8))}</span><button class="view" data-view="${c.vin}">View car ↗</button></div>${note(c).bid || note(c).text ? '<div class="saved-tag">● Auction notes saved</div>':''}</div></article>`).join('');
+ $('grid').innerHTML=filtered.map(c=>`<article class="card"><div class="card-top"><span class="lot">${escape(c.lot || `CAR ${c.index+1}`)}</span><button class="star" data-save="${c.vin}" aria-label="Shortlist ${escape(c.make+' '+c.model)}" aria-pressed="${!!note(c).saved}">${note(c).saved?'★':'☆'}</button></div><div class="card-body"><h3>${c.year} ${escape(c.make)} ${escape(c.model)}</h3><div class="trim">${escape(c.trim==='N/A'?c.f[47].replace(/ \(From .*\)/,''):c.trim)}</div><div class="specs"><span>${c.miles.toLocaleString('en-US')} mi</span><span>${escape(c.f[13])}</span><span>${escape(c.f[6])}</span></div><div class="value-line"><span>TRADE-IN · FAIR${valuationStatus(c)?'':fairTradeRange(c).usingLow?' · LOW–HIGH':' · MID–HIGH'}</span><strong>${valuationStatus(c) || `${money(fairTradeRange(c).bottom)} – ${money(fairTradeRange(c).high)}`}</strong></div>${!valuationStatus(c) && fairTradeRange(c).usingLow?'<div class="value-notice">Using low and high values due to missing midpoint.</div>':''}${alerts(c)}<div class="card-bottom"><span class="vin">VIN …${escape(c.vin.slice(-8))}</span><button class="view" data-view="${c.vin}">View car ↗</button></div>${note(c).bid || note(c).text ? '<div class="saved-tag">● Auction notes saved</div>':''}</div></article>`).join('');
 }
 function table(values,title) {return `<div><h3>${title}</h3><table><thead><tr><th>Condition</th><th>Low</th><th>Mid</th><th>High</th></tr></thead><tbody>${['Fair','Good','Very good','Excellent'].map((s,i)=>`<tr><td>${s}</td>${values.slice(i*3,i*3+3).map(v=>`<td>${money(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;}
 function openCar(c) {

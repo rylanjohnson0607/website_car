@@ -25,6 +25,8 @@
 namespace AuctionInventory {
 using namespace winrt::Windows::Data::Json;
 using Transport = std::function<JsonObject(const std::wstring&,const std::wstring&,const JsonObject&)>;
+struct Receipt {std::wstring request,commit;};
+struct RebuildStatus {std::wstring status=L"waiting",conclusion,url;};
 inline std::wstring Wide(const std::string& bytes) {
     if(bytes.empty())return {};
     int size=MultiByteToWideChar(CP_UTF8,MB_ERR_INVALID_CHARS,bytes.data(),static_cast<int>(bytes.size()),nullptr,0);
@@ -79,7 +81,7 @@ inline std::wstring Read(const std::filesystem::path& file) {
     if(bytes.size()>5000000)throw std::runtime_error("The inventory must be under 5 MB.");
     auto text=Wide(bytes);if(!text.empty() && text.front()==0xFEFF)text.erase(0,1);return text;
 }
-inline void Publish(const std::filesystem::path& file,const std::wstring& token,Transport transport={}) {
+inline Receipt Publish(const std::filesystem::path& file,const std::wstring& token,Transport transport={}) {
     auto text=Read(file);auto count=Validate(text);
     if(token.empty() || token.find_first_of(L"\r\n")!=token.npos)throw std::runtime_error("A valid GitHub token is required.");
     if(!transport)transport=[&](const auto& path,const auto& method,const auto& payload){return Request(token,path,method,payload);};
@@ -106,6 +108,18 @@ inline void Publish(const std::filesystem::path& file,const std::wstring& token,
     JsonArray parents;parents.Append(JsonValue::CreateStringValue(head));nextPayload.SetNamedValue(L"parents",parents);
     auto next=call(L"/git/commits",L"POST",nextPayload);
     auto update=Object({{L"sha",std::wstring(next.GetNamedString(L"sha"))}});update.SetNamedValue(L"force",JsonValue::CreateBooleanValue(false));call(L"/git/refs/heads/main",L"PATCH",update);
+    return {request,std::wstring(next.GetNamedString(L"sha"))};
+}
+inline RebuildStatus CheckRebuild(const Receipt& receipt,const std::wstring& token,Transport transport={}) {
+    if(!transport)transport=[&](const auto& path,const auto& method,const auto& payload){return Request(token,path,method,payload);};
+    auto result=transport(L"/actions/workflows/pages.yml/runs?event=push&head_sha="+receipt.commit+L"&per_page=20&t="+std::to_wstring(GetTickCount64()),L"GET",JsonObject());
+    for(const auto& value:result.GetNamedArray(L"workflow_runs")) {
+        auto run=value.GetObject();
+        if(run.GetNamedString(L"head_sha",L"")!=receipt.commit || std::wstring(run.GetNamedString(L"display_title",L"")).find(receipt.request)==std::wstring::npos)continue;
+        auto conclusion=run.GetNamedValue(L"conclusion",JsonValue::CreateNullValue());
+        return {std::wstring(run.GetNamedString(L"status")),conclusion.ValueType()==JsonValueType::String?std::wstring(conclusion.GetString()):L"",std::wstring(run.GetNamedString(L"html_url",L""))};
+    }
+    return {};
 }
 }
 // Blocking call: 0 = uploaded and rebuild queued, 1 = failure. Run on a worker thread in GUI applications.

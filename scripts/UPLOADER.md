@@ -17,4 +17,6 @@ Each call validates the file, creates one atomic commit containing the inventory
 
 Run `inventory-uploader.exe --validate cars.txt` to validate a file without uploading or using a token.
 
+For applications that display progress, initialize a WinRT MTA on a worker thread and call `AuctionInventory::Publish(filePath, token)` to receive a receipt, then `AuctionInventory::CheckRebuild(receipt, token)` every eight seconds. The status is `waiting` until the matching run appears, then GitHub's `queued`, `in_progress`, or `completed`; a completed run's conclusion indicates success or failure. Matching uses both the commit SHA and request identifier, so another upload cannot be mistaken for yours. Status polling requires Actions read access to the repository.
+
 Build with an x64 Visual Studio Developer Command Prompt: `cl /nologo /std:c++20 /EHsc /MT inventory-uploader.cpp`. Requires Windows 10 or later, a recent Windows SDK with C++/WinRT, and HTTPS access to GitHub. The header links the required Windows libraries automatically. To rebuild the ZIP, run `build-uploader.ps1` from a Developer PowerShell. Source files are included in the ZIP.

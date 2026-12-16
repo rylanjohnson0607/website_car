@@ -26,7 +26,7 @@ function valuationStatus(c) {
 }
 function matchesInventory(c,query) {
  const q=query.trim().toLowerCase();
- const lotQuery=q.match(/^([a-z]+?)[ -]?(\d+|x+|\*)?$/i);
+ const lotQuery=q.match(/^([a-z]+)[ -]?(\d+)?$/i);
  if(lotQuery && (lotQuery[2] || lotQuery[1].length===1)) {
   const lot=c.lot.toLowerCase().replace(/[ -]/g,'');
   return lotQuery[2] && /^\d+$/.test(lotQuery[2]) ? lot===lotQuery[1]+lotQuery[2] : lot.startsWith(lotQuery[1]);

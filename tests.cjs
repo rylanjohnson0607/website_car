@@ -49,12 +49,12 @@ test('explicitly skipped, absent values, and missing fair trade-in ranges have d
  assert.equal(valuationStatus(skipped),'Skipped');
  assert.equal(vehicleIssues(skipped).length,0);
 });
-test('lot searches match exact lot numbers and lane wildcards',()=>{
+test('lot searches match exact lot numbers without XX wildcards',()=>{
  const cars=parseInventory(fs.readFileSync(__dirname+'/data/inventory.txt','utf8'));
  assert.deepEqual(cars.filter(c=>matchesInventory(c,'a27')).map(c=>c.lot),['A27']);
  assert.deepEqual(cars.filter(c=>matchesInventory(c,'A 27')).map(c=>c.lot),['A27']);
- assert.ok(cars.filter(c=>matchesInventory(c,'AXX')).length>50);
- assert.ok(cars.filter(c=>matchesInventory(c,'A*')).every(c=>c.lot.startsWith('A')));
+ assert.equal(cars.filter(c=>matchesInventory(c,'AXX')).length,0);
+ assert.equal(cars.filter(c=>matchesInventory(c,'A*')).length,0);
  assert.ok(cars.filter(c=>matchesInventory(c,'Toyota')).length>5);
 });
 test('scanner matches plain and embedded VINs but never partial or unknown VINs',()=>{

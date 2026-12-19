@@ -100,3 +100,22 @@ test('reference photos try multiple matching sources when an image is broken',()
  assert.equal(choices[1].image,reference.alternates[0].image);
  assert.ok(choices.every(p=>matchingReference(car,p.reference)));
 });
+test('unlisted records always follow assigned lots, even with stale or shifted AID fields',()=>{
+ const {inventoryOrder}=require('./app.js');
+ const base=fs.readFileSync(__dirname+'/data/inventory.txt','utf8').split(/\r?\n/)[0].split(':').slice(0,45);
+ const listed=base.join(':')+':AID:A27';
+ const loose=base.slice();loose[0]='2026';loose[5]='1';loose[34]='1';loose[4]='5XYKU4A73EG468399';
+ const divider='0:0:0:N/A:---NOT ON RUN LIST---:0';
+ const off=loose.join(':')+':AID:A1';
+ const cars=parseInventory([listed,divider,off].join('\n'));
+ assert.deepEqual(cars.map(c=>c.lot),['A27','']);
+ const all=parseInventory([divider,off,listed].join('\n'));
+ assert.equal(all.length,2);
+ assert.ok(all.every(c=>!c.lot));
+ for(const mode of ['lot','year','miles','value']){
+   assert.deepEqual([...cars].reverse().sort(inventoryOrder(mode)).map(c=>c.lot),['A27','']);
+   const sorted=[...all].sort(inventoryOrder(mode));
+   assert.equal(sorted.length,2);
+   if(mode!=='lot')assert.equal(sorted[0].year,2026);
+ }
+});

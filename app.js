@@ -1,18 +1,44 @@
 /* The export contains 21 vehicle fields, 24 values, then decoded options. */
 function parseInventory(text) {
   const decode = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
-  return text.replace(/^\uFEFF/, '').split(/\r?\n/).filter(s => s.trim() && !s.includes('---NOT ON RUN LIST---')).map((raw, i) => {
+  let offList = false;
+  return text.replace(/^\uFEFF/, '').split(/\r?\n/).map((raw, i) => {
+    if (!raw.trim()) return null;
     let f = raw.split(':').map(s => decode(s.trim()));
+    if (f[4] === '---NOT ON RUN LIST---' || raw.trim() === '---NOT ON RUN LIST---') {
+      offList = true;
+      return null;
+    }
+    const aid = f.lastIndexOf('AID');
+    const hasLotField = aid >= 22 && aid === f.length - 2;
+    const lot = !offList && hasLotField ? f[aid + 1] : '';
+    if (hasLotField) f.splice(aid);
+    if (f.length >= 45 || f[21] === 'SKIPPED DUE TO ERROR') {
+      const minFields = f[21] === 'SKIPPED DUE TO ERROR' ? 23 : 51;
+      while (f.length < minFields) f.push('N/A');
+    }
     if (f[21] === 'SKIPPED DUE TO ERROR') f = [...f.slice(0,21), ...Array(24).fill('-1'), 'N/A','N/A','N/A','Valuation skipped due to error','N/A',...f.slice(22)];
     if (f.length < 51 || !/^\d{4}$/.test(f[0]) || !/^[A-HJ-NPR-Z0-9]{17}$/i.test(f[4]) || !f.slice(21,45).every(s => /^-?\d+$/.test(s))) throw new Error(`Invalid vehicle record on non-empty line ${i + 1}. Expected the colon-separated car export.`);
-    return {raw, f, vin:f[4], year:+f[0], make:f[1], model:f[2], trim:f[3], miles:+f[5], private:f.slice(21,33).map(Number), trade:f.slice(33,45).map(Number), lot:f[52] || '', index:i};
-  });
+    return {raw, f, vin:f[4], year:+f[0], make:f[1], model:f[2], trim:f[3], miles:+f[5], private:f.slice(21,33).map(Number), trade:f.slice(33,45).map(Number), lot};
+  }).filter(Boolean).map((car,index)=>({...car,index}));
 }
 function vehicleIssues(c) {
  const supplied = [...c.f.slice(8,10), ...c.f.slice(15,21), c.f[48]].filter(s=>!s || !/^(?:valuation )?skipped(?: due to error)?$/i.test(s));
  return [...new Set(supplied.filter(s => s && !/^(N\/A|Pending|\d+|Not provided)$/i.test(s) && (/loss|salvage|rebuilt|damage|air\s?bag|shifts? hard|hard shift|arbitration|flood|odometer|not actual|warning|mechanical|inop|does not|won.t|leak|check engine|skipped due to error/i.test(s) || s === c.f[20] && s !== 'N/A')))];
 }
 function lotOrder(a,b) {return a.lot && b.lot ? a.lot.localeCompare(b.lot,undefined,{numeric:true,sensitivity:'base'}) || a.index-b.index : a.lot ? -1 : b.lot ? 1 : a.index-b.index;}
+function inventoryOrder(mode) {
+ return (a,b) => {
+  if (Boolean(a.lot) !== Boolean(b.lot)) return a.lot ? -1 : 1;
+  if (mode === 'year') return b.year - a.year || a.index - b.index;
+  if (mode === 'miles') return a.miles - b.miles || a.index - b.index;
+  if (mode === 'value') {
+   const price = c => c.trade[1] < 0 ? Infinity : c.trade[1];
+   return price(a) - price(b) || a.index - b.index;
+  }
+  return lotOrder(a,b);
+ };
+}
 function fairTradeRange(c) {
  const [low,mid,high]=c.trade;
  return {bottom:mid>=0?mid:low,high,usingLow:mid<0 && low>=0};
@@ -49,7 +75,7 @@ function tilePhotoChoices(c,auctionRecord,reference) {
  if(matchingReference(c,reference))for(const candidate of [reference,...(reference.alternates || []).map(a=>({...reference,...a}))])try{const u=new URL(candidate.image);if(u.protocol==='https:' && !/wikimedia\.org$/.test(u.hostname) && !choices.some(p=>p.image===candidate.image))choices.push({image:candidate.image,reference:candidate});}catch{}
  return choices;
 }
-if (typeof module !== 'undefined') module.exports = {parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget,matchingReference,tilePhotoChoices};
+if (typeof module !== 'undefined') module.exports = {inventoryOrder,parseInventory,vehicleIssues,lotOrder,fairTradeRange,valuationStatus,matchesInventory,matchScannedVin,findJumpTarget,matchingReference,tilePhotoChoices};
 if (typeof document !== 'undefined') {
 const $ = id => document.getElementById(id);
 function updateScrollTop() {
@@ -83,10 +109,10 @@ function render() {
  const query = $('search').value.toLowerCase().trim(), make = $('make').value;
  let filtered = cars.filter(c => (!make || c.make === make) && (!onlySaved || note(c).saved) && matchesInventory(c,query));
  const mode=$('sort').value;
- filtered.sort((a,b) => mode==='year' ? b.year-a.year : mode==='miles' ? a.miles-b.miles : mode==='value' ? (a.trade[1]<0?Infinity:a.trade[1])-(b.trade[1]<0?Infinity:b.trade[1]) : lotOrder(a,b));
+ filtered.sort(inventoryOrder(mode));
  $('total').textContent=cars.length; $('saved-count').textContent=cars.filter(c=>note(c).saved).length;
  $('results').textContent=`${filtered.length} / ${cars.length}`; $('empty').hidden=filtered.length>0;
- $('grid').innerHTML=filtered.map(c=>`<article class="card"><div class="card-top"><span class="lot">${escape(c.lot || `CAR ${c.index+1}`)}</span><button class="star" data-save="${c.vin}" aria-label="Shortlist ${escape(c.make+' '+c.model)}" aria-pressed="${!!note(c).saved}">${note(c).saved?'★':'☆'}</button></div><div class="tile-photo" data-photo-vin="${c.vin}" data-photo-alt="${escape(c.year+' '+c.make+' '+c.model)}" aria-live="polite">Fetching images…</div><div class="card-body"><h3>${c.year} ${escape(c.make)} ${escape(c.model)}</h3><div class="trim">${escape(c.trim==='N/A'?c.f[47].replace(/ \(From .*\)/,''):c.trim)}</div><div class="specs"><span>${c.miles.toLocaleString('en-US')} mi</span><span>${escape(c.f[13])}</span><span>${escape(c.f[6])}</span></div><div class="value-line"><span>TRADE-IN · FAIR${valuationStatus(c)?'':fairTradeRange(c).usingLow?' · LOW–HIGH':' · MID–HIGH'}</span><strong>${valuationStatus(c) || `${money(fairTradeRange(c).bottom)} – ${money(fairTradeRange(c).high)}`}</strong></div>${!valuationStatus(c) && fairTradeRange(c).usingLow?'<div class="value-notice">Using low and high values due to missing midpoint.</div>':''}${alerts(c)}<div class="card-bottom"><span class="vin">VIN …${escape(c.vin.slice(-8))}</span><button class="view" data-view="${c.vin}">View car ↗</button></div>${note(c).bid || note(c).text ? '<div class="saved-tag">● Auction notes saved</div>':''}</div></article>`).join('');
+ $('grid').innerHTML=filtered.map(c=>`<article class="card"><div class="card-top"><span class="lot">${escape(c.lot || 'NOT ON RUN LIST')}</span><button class="star" data-save="${c.vin}" aria-label="Shortlist ${escape(c.make+' '+c.model)}" aria-pressed="${!!note(c).saved}">${note(c).saved?'★':'☆'}</button></div><div class="tile-photo" data-photo-vin="${c.vin}" data-photo-alt="${escape(c.year+' '+c.make+' '+c.model)}" aria-live="polite">Fetching images…</div><div class="card-body"><h3>${c.year} ${escape(c.make)} ${escape(c.model)}</h3><div class="trim">${escape(c.trim==='N/A'?c.f[47].replace(/ \(From .*\)/,''):c.trim)}</div><div class="specs"><span>${c.miles.toLocaleString('en-US')} mi</span><span>${escape(c.f[13])}</span><span>${escape(c.f[6])}</span></div><div class="value-line"><span>TRADE-IN · FAIR${valuationStatus(c)?'':fairTradeRange(c).usingLow?' · LOW–HIGH':' · MID–HIGH'}</span><strong>${valuationStatus(c) || `${money(fairTradeRange(c).bottom)} – ${money(fairTradeRange(c).high)}`}</strong></div>${!valuationStatus(c) && fairTradeRange(c).usingLow?'<div class="value-notice">Using low and high values due to missing midpoint.</div>':''}${alerts(c)}<div class="card-bottom"><span class="vin">VIN …${escape(c.vin.slice(-8))}</span><button class="view" data-view="${c.vin}">View car ↗</button></div>${note(c).bid || note(c).text ? '<div class="saved-tag">● Auction notes saved</div>':''}</div></article>`).join('');
  loadTilePhotos();
 }
 function table(values,title,issue='') {return `<div><h3>${title}</h3><table><thead><tr><th>Condition</th><th>Low</th><th>Mid</th><th>High</th></tr></thead><tbody>${['Fair','Good','Very good','Excellent'].map((s,i)=>`<tr><td>${s}</td>${values.slice(i*3,i*3+3).map(v=>`<td>${money(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>${issue}</div>`;}
@@ -95,7 +121,7 @@ function openCar(c) {
  const ordered=[...cars].sort(lotOrder), next=ordered[ordered.findIndex(car=>car.vin===c.vin)+1];
  const labels=['Year','Make','Model','Trim','VIN','Mileage','Exterior','Interior','Field 9','Doors','Transmission','Engine (L)','Cylinders','Drivetrain','Fuel','Field 16','Status','Field 18','Field 19','Field 20','Field 21'];
  const facts=[...c.f.slice(0,21).map((v,i)=>[labels[i],clean(v)]),...c.f.slice(45).map((v,i)=>[['Engine detail','Transmission detail','Body / style','Additional info','Drive detail','Keys','Auction','Lot'][i] || `Extra field ${i+46}`,clean(v)])];
- $('detail-content').innerHTML=`<p class="eyebrow">${escape(c.lot || `CAR ${c.index+1}`)} · ${c.year}</p><h2>${c.year} ${escape(c.make+' '+c.model)}</h2>${alerts(c)}<section class="photo-section" aria-label="Vehicle photos"><p id="photo-status" role="status">Fetching images…</p><div id="vehicle-photos" class="photo-gallery" tabindex="0" aria-label="Vehicle photos, scroll sideways"></div><a id="photo-source" class="hint" target="_blank" rel="noopener noreferrer" hidden></a></section><p class="hint">${escape(c.vin)} <button id="copy-vin">Copy VIN</button></p><div class="facts">${facts.filter(([k,v])=>v!=='Not provided' || !k.startsWith('Field')).map(([k,v])=>`<div class="fact"><span>${escape(k)}</span>${escape(v)}</div>`).join('')}</div>${alerts(c)}<div class="tables">${table(c.private,'Private party')}${table(c.trade,'Trade-in',alerts(c))}</div><p class="hint">Values are from the imported export. A dash means unavailable. No valuation date was supplied.</p><div class="next-car-row"><button id="next-car" class="view" ${next?'':'disabled'}>${next ? `Next car: ${escape(next.lot || `Car ${next.index+1}`)} · ${next.year} ${escape(next.make+' '+next.model)} →` : 'End of lot — no next car'}</button></div><h3>Your auction plan</h3><div class="note-grid"><label class="field">Maximum bid ($)<input id="bid" type="number" min="0" step="1" value="${escape(note(c).bid || '')}"></label><label class="field">Auction result<select id="outcome">${['Watching','Bidding','Bought','Passed'].map(v=>`<option ${note(c).outcome===v?'selected':''}>${v}</option>`).join('')}</select></label></div><label class="field notes-label">Inspection & notes<textarea id="notes" placeholder="Condition, repairs, fees, things to check…">${escape(note(c).text || '')}</textarea></label><p class="hint" id="save-hint">${storageOK?'Saves automatically on this device.':'Storage unavailable. Export your notes before leaving.'}</p><details><summary>Original imported record</summary><pre>${escape(c.raw)}</pre></details>`;
+ $('detail-content').innerHTML=`<p class="eyebrow">${escape(c.lot || 'NOT ON RUN LIST')} · ${c.year}</p><h2>${c.year} ${escape(c.make+' '+c.model)}</h2>${alerts(c)}<section class="photo-section" aria-label="Vehicle photos"><p id="photo-status" role="status">Fetching images…</p><div id="vehicle-photos" class="photo-gallery" tabindex="0" aria-label="Vehicle photos, scroll sideways"></div><a id="photo-source" class="hint" target="_blank" rel="noopener noreferrer" hidden></a></section><p class="hint">${escape(c.vin)} <button id="copy-vin">Copy VIN</button></p><div class="facts">${facts.filter(([k,v])=>v!=='Not provided' || !k.startsWith('Field')).map(([k,v])=>`<div class="fact"><span>${escape(k)}</span>${escape(v)}</div>`).join('')}</div>${alerts(c)}<div class="tables">${table(c.private,'Private party')}${table(c.trade,'Trade-in',alerts(c))}</div><p class="hint">Values are from the imported export. A dash means unavailable. No valuation date was supplied.</p><div class="next-car-row"><button id="next-car" class="view" ${next?'':'disabled'}>${next ? `Next car: ${escape(next.lot || `Car ${next.index+1}`)} · ${next.year} ${escape(next.make+' '+next.model)} →` : 'End of lot — no next car'}</button></div><h3>Your auction plan</h3><div class="note-grid"><label class="field">Maximum bid ($)<input id="bid" type="number" min="0" step="1" value="${escape(note(c).bid || '')}"></label><label class="field">Auction result<select id="outcome">${['Watching','Bidding','Bought','Passed'].map(v=>`<option ${note(c).outcome===v?'selected':''}>${v}</option>`).join('')}</select></label></div><label class="field notes-label">Inspection & notes<textarea id="notes" placeholder="Condition, repairs, fees, things to check…">${escape(note(c).text || '')}</textarea></label><p class="hint" id="save-hint">${storageOK?'Saves automatically on this device.':'Storage unavailable. Export your notes before leaving.'}</p><details><summary>Original imported record</summary><pre>${escape(c.raw)}</pre></details>`;
  for(const id of ['bid','outcome','notes']) $(id).addEventListener('input',()=>{notes[c.vin]={...note(c),bid:$('bid').value,outcome:$('outcome').value,text:$('notes').value};persist();render();if(!storageOK)$('save-hint').textContent='Storage unavailable. Export notes before leaving.';});
  $('copy-vin').onclick=async()=>{try{await navigator.clipboard.writeText(c.vin);$('copy-vin').textContent='Copied';}catch{$('copy-vin').textContent='Select VIN above to copy';}};
  $('next-car').onclick=()=>{if(next)openCar(next);};

@@ -17,3 +17,15 @@ html{scrollbar-gutter:stable}body.detail-open{position:fixed;width:100%;overflow
 .reference-preview img{padding-bottom:0}.preview-credit{display:none}
 .admin-refresh{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap;padding-top:18px;font-size:12px}.admin-refresh button{font-size:12px}.admin-refresh a{color:inherit}.admin-refresh a[hidden]{display:none}#refresh-confirm p{font-size:14px;line-height:1.6}.refresh-check{display:flex;gap:10px;align-items:flex-start;margin:20px 0;font-size:14px}.refresh-check input{margin-top:3px}.refresh-buttons{display:flex;gap:12px;justify-content:flex-end}#refresh-error{color:#942b25}#refresh-token{border:1px solid var(--line);border-radius:6px;padding:12px;width:100%}
 #import-dialog p{font-size:14px;line-height:1.6}#import-text{width:100%;min-height:180px;resize:vertical;font:16px monospace}#import-token{width:100%;padding:12px;border:1px solid var(--line);border-radius:6px}#import-message{color:#942b25}#import-dialog a{color:inherit}
+
+/* Keep the dossier header outside the scrolling vehicle information. */
+#detail[open]{
+  position:fixed;inset:0;margin:auto;box-sizing:border-box;
+  display:flex;flex-direction:column;overflow:hidden;padding:0;
+  width:min(800px,92vw);height:86vh;height:86dvh;
+  max-height:calc(100dvh - 2 * max(16px,env(safe-area-inset-top),env(safe-area-inset-bottom)));
+  box-shadow:0 16px 60px #10282155;
+}
+#detail .dialog-top{flex:none;padding:6px clamp(12px,3vw,26px);border-bottom:1px solid #10282122}
+#detail #close{flex:none;min-width:44px;min-height:44px;display:grid;place-items:center;padding:0;font-size:20px}
+#detail-content{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;padding:12px clamp(12px,3vw,26px) 24px}

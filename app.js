@@ -136,7 +136,7 @@ function openCar(c) {
  $('next-car').onclick=()=>{if(next)openCar(next);};
  lockBackground();
  if(!$('detail').open) $('detail').showModal();
- $('detail').scrollTop=0;
+ $('detail-content').scrollTop=0;
  $('close').focus({preventScroll:true});
  loadPhotos(c);
 }

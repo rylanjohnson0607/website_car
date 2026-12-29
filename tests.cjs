@@ -119,3 +119,10 @@ test('unlisted records always follow assigned lots, even with stale or shifted A
    if(mode!=='lot')assert.equal(sorted[0].year,2026);
  }
 });
+test('model codes, punctuation, multiple terms and exact lots',()=>{
+ const car={f:['2022','Audi','SQ7','Premium','WA1VWBF79ND007110','62856','GRAY'],lot:'A270',vin:'WA1VWBF79ND007110'};
+ for(const q of ['SQ7','sq-7','SQ 7','sq7 Audi','2022 gray audi','007110','A270'])assert.ok(matchesInventory(car,q),q);
+ for(const q of ['A27','A 27','AXX','A*','SQ8'])assert.ok(!matchesInventory(car,q),q);
+ for(const model of ['F-150','RX 350','Q5','X3','CX-5'])assert.ok(matchesInventory({...car,f:[model]},model.replace(/[ -]/g,'')));
+ assert.equal(findJumpTarget('SQ-7',[car]),car);
+});

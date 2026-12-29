@@ -50,14 +50,23 @@ function valuationStatus(c) {
  const range=fairTradeRange(c);
  return range.bottom>0 && range.high>0 ? '' : 'Missing range';
 }
+function searchKey(text) {
+ return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+}
 function matchesInventory(c,query) {
  const q=query.trim().toLowerCase();
- const lotQuery=q.match(/^([a-z]+)[ -]?(\d+)?$/i);
- if(lotQuery && (lotQuery[2] || lotQuery[1].length===1)) {
-  const lot=c.lot.toLowerCase().replace(/[ -]/g,'');
-  return lotQuery[2] && /^\d+$/.test(lotQuery[2]) ? lot===lotQuery[1]+lotQuery[2] : lot.startsWith(lotQuery[1]);
- }
- return `${c.f.slice(0,21).join(' ')} ${c.lot}`.toLowerCase().includes(q);
+ if(!q)return true;
+ if(/[?*]/.test(q))return false;
+ const key=searchKey(q);
+ if(!key)return false;
+ const lot=searchKey(c.lot);
+ if(lot===key || (/^[a-z]$/.test(q) && lot.startsWith(key)))return true;
+ // Match model codes independently of lot syntax. Never substring-match the lot.
+ const fields=c.f.slice(0,21).map(searchKey);
+ if(fields.some(f=>f.includes(key)))return true;
+ if(/^[a-z][ -]+\d+$/.test(q))return false;
+ const words=q.split(/\s+/).map(searchKey).filter(Boolean);
+ return words.length>1 && words.every(w=>fields.some(f=>f.includes(w)) || lot===w);
 }
 function matchScannedVin(text,cars) {
  const normalized=String(text).toUpperCase().replace(/[^A-Z0-9]/g,'');
@@ -65,7 +74,7 @@ function matchScannedVin(text,cars) {
 }
 function findJumpTarget(text,cars) {
  const q=text.trim().toLowerCase();if(!q)return undefined;
- return matchScannedVin(text,cars) || cars.find(c=>c.lot.toLowerCase()===q.replace(/\s/g,'')) || [...cars].sort(lotOrder).find(c=>c.f.join(' ').toLowerCase().includes(q));
+ return matchScannedVin(text,cars) || cars.find(c=>c.lot && searchKey(c.lot)===searchKey(q)) || [...cars].sort(lotOrder).find(c=>matchesInventory(c,q) || c.f.join(' ').toLowerCase().includes(q));
 }
 function matchingReference(c,reference) {
  return !!reference && reference.verifiedYearModel===true && reference.matchedYear===c.year && reference.matchedMake===c.make && reference.matchedModel===c.model;
